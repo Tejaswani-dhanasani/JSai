@@ -4,9 +4,9 @@ JanaSeva AI is a bilingual (English & Telugu), mobile-first government-style wel
 
 ## Tech Stack
 
-- **Frontend (`client/`)**: React 19, Vite, React Router, Tailwind CSS, Lucide Icons
-- **Backend (`server/`)**: Node.js, Express, Mongoose (MongoDB), `@google/genai` (Gemini API)
-- **Database**: MongoDB 7 (auto-seeded on startup if empty, or manually via `server/seed.js`)
+- **Frontend (`client/`)**: React 19, Vite 6, React Router 7, Tailwind CSS 4, Lucide Icons
+- **Backend (`server/`)**: Node.js 22, Express 4, Mongoose 8 (MongoDB), `@google/genai` (Gemini API)
+- **Database**: MongoDB 7 (auto-seeded on startup if missing via `seedIfEmpty()`, or manually reset/seeded via `server/seed.js`)
 - **Containerization**: Docker & Docker Compose (`client`, `server`, `mongo`)
 
 ## Project Layout
@@ -19,17 +19,20 @@ janaseva-ai/
 │   │   ├── context/        # LanguageContext (English / Telugu)
 │   │   ├── data/           # schemes.json (offline reference fallback)
 │   │   ├── i18n/           # labels.js (EN / TE dictionary)
-│   │   ├── pages/          # Home, Schemes, SchemeDetail, Eligibility
-│   │   └── utils/          # api.js, categoryMeta.js
+│   │   ├── pages/          # Home, Schemes, SchemeDetail, Eligibility, AdminSchemes
+│   │   └── utils/          # api.js, categoryMeta.js, liveUpdates.js
+│   ├── .dockerignore
 │   ├── Dockerfile
 │   └── nginx.conf
 ├── server/
-│   ├── data/               # schemesData.js (14 AP & Central schemes)
+│   ├── data/               # schemesData.js (66 AP & Central schemes across 8 categories)
 │   ├── models/             # Scheme.js, Stat.js
 │   ├── routes/             # schemes.js, stats.js, eligibility.js, chat.js
 │   ├── scripts/            # testGemini.js, testChat30.js
 │   ├── tests/              # api.test.js
-│   ├── utils/              # eligibilityEngine.js, schemeMatcher.js
+│   ├── utils/              # eligibilityEngine.js, schemeMatcher.js, schemeInput.js
+│   ├── .dockerignore
+│   ├── .env.example
 │   ├── app.js
 │   ├── index.js
 │   ├── seed.js
@@ -38,42 +41,57 @@ janaseva-ai/
 │   └── PROJECT_DOCUMENT.md
 ├── docker-compose.yml
 ├── .env.example
+├── .gitignore
 └── README.md
 ```
 
 ## Environment Variables
 
-Copy `.env.example` to `.env` (and `server/.env.example` to `server/.env` if running locally without Docker):
+Copy `.env.example` to `.env` in the repository root for Docker Compose (and `server/.env.example` to `server/.env` if running locally without Docker):
 
-```env
-MONGO_URI=mongodb://localhost:27017/janaseva
-GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL=gemini-2.5-flash
-PORT=5000
-CLIENT_ORIGIN=http://localhost:5173
-ADMIN_SCHEME_SECRET=replace-with-a-unique-random-secret-at-least-32-characters
-```
+| Variable | Required | Default | Description |
+| --- | --- | --- | --- |
+| `MONGO_URI` | Yes | `mongodb://localhost:27017/janaseva` | MongoDB connection URI (`mongodb://mongo:27017/janaseva` inside Docker Compose) |
+| `GEMINI_API_KEY` | For Chatbot | — | Google Gemini API key (required for `POST /api/chat`) |
+| `GEMINI_MODEL` | No | `gemini-2.5-flash` | Gemini model ID used by `POST /api/chat` |
+| `PORT` | No | `5000` | Express API listening port |
+| `CLIENT_ORIGIN` | No | `http://localhost:3000,http://localhost:5173` | Allowed CORS origins (comma-separated) or `*` |
+| `ADMIN_SCHEME_SECRET` | For `/admin/schemes` | — | Minimum 32-character secret enabling `POST /api/schemes` |
+| `ADMIN_OFFICIAL_HOSTS` | No | — | Comma-separated approved official hosts outside `.gov.in`, `.nic.in`, `.gov` |
 
-> Never commit `.env` files or API keys. `.env` is ignored in `.gitignore`.
+> Never commit `.env` files or API keys. `.env`, `.env.local`, `.env.*.local`, `server/.env`, and `client/.env` are excluded in `.gitignore`.
 
-To enable in-website scheme management, set `ADMIN_SCHEME_SECRET` to a unique random value of at least 32 characters in the server environment. Optionally set `ADMIN_OFFICIAL_HOSTS` to a comma-separated list of exact official portal domains that do not end in `.gov.in`, `.nic.in`, or `.gov`. With Docker Compose, set these values in the root `.env`; locally, set them in `server/.env`.
+## Database & Seeding
 
-Open **/admin/schemes** and enter the admin key to add a scheme. Submissions require eligibility, benefits, documents, application steps, an HTTPS official portal URL, at least one official source URL, supported categories, and confirmation that the information was checked against official sources. The API rejects unapproved domains and duplicate scheme names. These checks reduce errors but cannot independently verify factual claims; an administrator must compare the submitted details with the official source. The admin key is not stored in the browser.
+- **Mongoose `Scheme` model (`server/models/Scheme.js`)**: Stores `name`, `category`, `description`, `benefit`, `deliveredBy`, `eligibility` (`[{ criteria, condition }]`), `documents`, `ineligibility`, `steps`, `officialLink`, `officialLinks`, `sources`, `lastUpdated`, `maxIncome`, and `categories`, with text and field indexes.
+- **Seed script (`server/seed.js`)**:
+  - On API startup (`server/index.js`), `seedIfEmpty()` idempotently upserts all 66 curated AP & Central schemes (without overwriting existing records) and initializes the global `Stat` counter.
+  - Running `npm run seed` inside `server/` clears `schemes` and re-inserts all 66 schemes from `server/data/schemesData.js`.
 
-Added schemes are saved directly to MongoDB, appear immediately in the directory after submission, and are included in the live dashboard counts. Open tabs receive an immediate browser update signal; directory pages and dashboard counts also refresh every 30 seconds and when a tab becomes active. The checked-in JSON file is only the offline fallback and is not modified by website submissions.
+### Protected In-Portal Scheme Management (`/admin/schemes`)
+
+To enable in-website scheme management, set `ADMIN_SCHEME_SECRET` to a unique random value of at least 32 characters in the server environment. Optionally set `ADMIN_OFFICIAL_HOSTS` to a comma-separated list of exact official portal domains that do not end in `.gov.in`, `.nic.in`, or `.gov`.
+
+Open **/admin/schemes** and enter the admin key to add a scheme. Submissions require eligibility, benefits, documents, application steps, an HTTPS official portal URL, at least one official source URL, supported categories, and confirmation that the information was checked against official sources. Added schemes are saved directly to MongoDB and appear immediately in the directory and live dashboard counts.
 
 ## Run with Docker Compose (Recommended)
 
-1. Create a root `.env` file containing your `GEMINI_API_KEY`:
+1. Create a root `.env` file from the template and add your `GEMINI_API_KEY`:
    ```bash
    cp .env.example .env
    ```
-2. Start MongoDB, Express API, and React Nginx frontend:
+2. Build and start MongoDB, the Express API, and the Nginx React frontend:
    ```bash
    docker compose up --build
    ```
-3. Open the portal at **http://localhost:3000** (API available at **http://localhost:5000**).
-   - On first startup, `server/index.js` automatically seeds the curated schemes if the `schemes` collection is empty.
+   - `mongo` starts with a `mongosh` healthcheck and persistent `mongo_data` volume.
+   - `server` waits for healthy `mongo`, auto-seeds MongoDB on startup, and exposes `/api/health`.
+   - `client` waits for healthy `server` and serves the built React app via Nginx on port `3000`, proxying `/api/*` to `server:5000`.
+3. Open the portal at **http://localhost:3000** (API health check at **http://localhost:5000/api/health**).
+4. To stop containers (add `-v` to wipe the MongoDB volume):
+   ```bash
+   docker compose down
+   ```
 
 ## Run Locally (Without Docker)
 
@@ -84,7 +102,7 @@ Ensure MongoDB is running locally on `mongodb://localhost:27017/janaseva`.
 cd server
 cp .env.example .env   # Add your GEMINI_API_KEY and ADMIN_SCHEME_SECRET
 npm install
-npm run seed           # Seeds curated AP & Central schemes
+npm run seed           # Seeds 66 curated AP & Central schemes
 npm run dev            # Starts Express on http://localhost:5000
 ```
 
