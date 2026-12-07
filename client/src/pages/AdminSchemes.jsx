@@ -4,6 +4,9 @@ import { AlertTriangle, ExternalLink, PlusCircle } from 'lucide-react';
 import { createScheme, fetchSchemeAdminStatus } from '../utils/api';
 import { CATEGORY_LIST } from '../utils/categoryMeta';
 import { publishSchemeUpdate } from '../utils/liveUpdates';
+import { useLanguage } from '../context/LanguageContext';
+import { parseEligibility, splitLines } from '../utils/schemeForm';
+import TranslationReviewPanel from '../components/TranslationReviewPanel';
 
 const BENEFICIARY_CATEGORIES = [
   'All',
@@ -33,38 +36,24 @@ const initialForm = {
   officialLinks: '',
   sources: '',
   maxIncome: '',
+  translations: {
+    te: { name: '', description: '', benefit: '', deliveredBy: '', eligibility: '', documents: '', ineligibility: '', steps: '' },
+    hi: { name: '', description: '', benefit: '', deliveredBy: '', eligibility: '', documents: '', ineligibility: '', steps: '' },
+  },
 };
 
-function splitLines(value) {
-  return value
-    .split('\n')
-    .map((item) => item.trim())
-    .filter(Boolean);
-}
-
-function parseEligibility(value) {
-  return splitLines(value).map((line, index) => {
-    const separator = line.indexOf('|');
-    if (separator < 1 || separator === line.length - 1) {
-      throw new Error(`Eligibility line ${index + 1} must use: Criterion | condition.`);
-    }
-    return {
-      criteria: line.slice(0, separator).trim(),
-      condition: line.slice(separator + 1).trim(),
-    };
-  });
-}
-
 const inputClass =
-  'w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-[#0B3B6E] focus:outline-none focus:ring-2 focus:ring-[#0B3B6E]/15';
+  'w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-[#1769AA] focus:outline-none focus:ring-2 focus:ring-blue-100';
 const labelClass = 'block text-sm font-bold text-slate-800 mb-1.5';
 
 export default function AdminSchemes() {
+  const { t, translateCategory, translateBeneficiary } = useLanguage();
   const navigate = useNavigate();
   const [adminSecret, setAdminSecret] = useState('');
   const [form, setForm] = useState(initialForm);
   const [selectedBeneficiaries, setSelectedBeneficiaries] = useState([]);
   const [confirmed, setConfirmed] = useState(false);
+  const [translationsConfirmed, setTranslationsConfirmed] = useState(false);
   const [adminEnabled, setAdminEnabled] = useState(null);
   const [statusError, setStatusError] = useState('');
   const [checkingStatus, setCheckingStatus] = useState(true);
@@ -78,7 +67,7 @@ export default function AdminSchemes() {
         if (active) setAdminEnabled(enabled);
       })
       .catch((err) => {
-        if (active) setStatusError(err.message || 'Could not check scheme-management status.');
+        if (active) setStatusError(`${t.adminStatusError}${err.status ? ` (${err.status})` : ''}`);
       })
       .finally(() => {
         if (active) setCheckingStatus(false);
@@ -86,11 +75,22 @@ export default function AdminSchemes() {
     return () => {
       active = false;
     };
-  }, []);
+  }, [t.adminStatusError]);
 
   function updateField(event) {
     const { name, value } = event.target;
     setForm((current) => ({ ...current, [name]: value }));
+  }
+
+  function updateTranslation(language, event) {
+    const { name, value } = event.target;
+    setForm((current) => ({
+      ...current,
+      translations: {
+        ...current.translations,
+        [language]: { ...current.translations[language], [name]: value },
+      },
+    }));
   }
 
   function toggleBeneficiary(category) {
@@ -107,7 +107,7 @@ export default function AdminSchemes() {
 
     let eligibility;
     try {
-      eligibility = parseEligibility(form.eligibility);
+      eligibility = parseEligibility(form.eligibility, t);
     } catch (err) {
       setError(err.message);
       return;
@@ -124,8 +124,24 @@ export default function AdminSchemes() {
           steps: splitLines(form.steps),
           officialLinks: splitLines(form.officialLinks),
           sources: splitLines(form.sources),
+          translations: Object.fromEntries(
+            ['te', 'hi'].map((language) => {
+              const content = form.translations[language];
+              return [
+                language,
+                {
+                  ...content,
+                  eligibility: parseEligibility(content.eligibility, t),
+                  documents: splitLines(content.documents),
+                  ineligibility: splitLines(content.ineligibility),
+                  steps: splitLines(content.steps),
+                },
+              ];
+            })
+          ),
           categories: selectedBeneficiaries,
           confirmedOfficialSources: confirmed,
+          confirmedTranslations: translationsConfirmed,
         },
         adminSecret
       );
@@ -134,66 +150,59 @@ export default function AdminSchemes() {
         state: { newSchemeName: created.name },
       });
     } catch (err) {
-      setError(err.message || 'The scheme could not be added.');
+      setError(err.status ? `${t.adminSaveError} (${err.status})` : err.message || t.adminSaveError);
     } finally {
       setSubmitting(false);
     }
   }
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8 space-y-6">
-      <nav aria-label="Breadcrumb" className="text-sm font-semibold text-slate-500">
-        Home <span className="mx-2">/</span>
-        <span className="text-[#0B3B6E]">Add a scheme</span>
+    <div className="portal-container page-enter max-w-4xl space-y-6 py-8">
+      <nav aria-label={t.breadcrumbLabel} className="text-sm font-semibold text-slate-500">
+        {t.breadcrumbHome} <span className="mx-2">/</span>
+        <span className="text-[#1769AA]">{t.adminBreadcrumb}</span>
       </nav>
 
-      <header className="bg-white border-t-4 border-[#0B3B6E] border-x border-b border-slate-200 p-6">
+      <header className="portal-panel p-6">
         <div className="flex items-center gap-3">
-          <PlusCircle className="w-8 h-8 text-[#0B3B6E]" />
+          <PlusCircle className="w-8 h-8 text-[#1769AA]" />
           <div>
-            <h1 className="text-2xl font-extrabold text-[#0B3B6E]">Add a government scheme</h1>
+            <h1 className="text-2xl font-extrabold text-[#12345A]">{t.adminTitle}</h1>
             <p className="text-sm text-slate-600 mt-1">
-              New entries require an admin key and verifiable official government sources.
+              {t.adminSubtitle}
             </p>
           </div>
         </div>
       </header>
 
-      {checkingStatus ? (
-        <div className="bg-white border border-slate-200 p-5 text-sm text-slate-600">
-          Checking whether scheme management is enabled…
-        </div>
-      ) : statusError ? (
+      {statusError ? (
         <p role="alert" className="border border-rose-200 bg-rose-50 p-4 text-sm text-rose-900">
-          Could not verify scheme-management status: {statusError}
+          {t.adminServiceUnavailable} {statusError}
         </p>
-      ) : adminEnabled === false ? (
+      ) : !checkingStatus && adminEnabled === false ? (
         <div className="flex items-start gap-3 border border-amber-300 bg-amber-50 p-5 text-amber-950">
           <AlertTriangle className="w-5 h-5 shrink-0 mt-0.5" />
           <div>
-            <h2 className="font-bold">Scheme management is disabled</h2>
+            <h2 className="font-bold">{t.adminDisabledTitle}</h2>
             <p className="text-sm mt-1">
-              The server administrator must configure <code>ADMIN_SCHEME_SECRET</code> before
-              schemes can be added.
+              {t.adminDisabledBody}
             </p>
           </div>
         </div>
-      ) : (
-        <form onSubmit={handleSubmit} className="bg-white border border-slate-200 p-5 sm:p-7 space-y-6">
+      ) : null}
+      <form onSubmit={handleSubmit} className="portal-panel space-y-6 p-5 sm:p-7">
           <div className="border border-blue-200 bg-blue-50 p-4 text-sm text-blue-950">
             <div className="flex gap-2 font-bold">
               <AlertTriangle className="w-5 h-5 shrink-0" />
-              Verify details before submission
+              {t.adminVerifyTitle}
             </div>
             <p className="mt-1">
-              The server checks required fields and HTTPS government-source domains. It cannot
-              independently prove that benefit or eligibility claims are accurate; compare every
-              claim with the official source before submitting.
+              {t.adminVerifyBody}
             </p>
           </div>
 
           <div>
-            <label htmlFor="adminSecret" className={labelClass}>Administrator key</label>
+            <label htmlFor="adminSecret" className={labelClass}>{t.adminSecret}</label>
             <input
               id="adminSecret"
               type="password"
@@ -203,38 +212,38 @@ export default function AdminSchemes() {
               className={inputClass}
               required
             />
-            <p className="text-xs text-slate-500 mt-1">The key is sent to the server only for this request and is not saved in the browser.</p>
+            <p className="text-xs text-slate-500 mt-1">{t.adminSecretPrivacy}</p>
           </div>
 
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
-              <label htmlFor="name" className={labelClass}>Scheme name</label>
+              <label htmlFor="name" className={labelClass}>{t.adminName}</label>
               <input id="name" name="name" value={form.name} onChange={updateField} className={inputClass} maxLength={140} required />
             </div>
             <div>
-              <label htmlFor="category" className={labelClass}>Category</label>
+              <label htmlFor="category" className={labelClass}>{t.adminCategory}</label>
               <select id="category" name="category" value={form.category} onChange={updateField} className={inputClass} required>
-                <option value="">Select category</option>
-                {CATEGORY_LIST.map((category) => <option key={category}>{category}</option>)}
+                <option value="">{t.adminSelectCategory}</option>
+                {CATEGORY_LIST.map((category) => <option key={category} value={category}>{translateCategory(category)}</option>)}
               </select>
             </div>
           </div>
 
           <div>
-            <label htmlFor="description" className={labelClass}>Description</label>
+            <label htmlFor="description" className={labelClass}>{t.adminDescription}</label>
             <textarea id="description" name="description" value={form.description} onChange={updateField} className={inputClass} rows={3} maxLength={1200} required />
           </div>
           <div>
-            <label htmlFor="benefit" className={labelClass}>Benefits</label>
+            <label htmlFor="benefit" className={labelClass}>{t.adminBenefits}</label>
             <textarea id="benefit" name="benefit" value={form.benefit} onChange={updateField} className={inputClass} rows={3} maxLength={1200} required />
           </div>
           <div>
-            <label htmlFor="deliveredBy" className={labelClass}>Implementing department</label>
+            <label htmlFor="deliveredBy" className={labelClass}>{t.adminDepartment}</label>
             <input id="deliveredBy" name="deliveredBy" value={form.deliveredBy} onChange={updateField} className={inputClass} maxLength={240} required />
           </div>
 
           <div>
-            <label htmlFor="eligibility" className={labelClass}>Eligibility criteria</label>
+            <label htmlFor="eligibility" className={labelClass}>{t.adminEligibility}</label>
             <textarea
               id="eligibility"
               name="eligibility"
@@ -242,63 +251,118 @@ export default function AdminSchemes() {
               onChange={updateField}
               className={inputClass}
               rows={4}
-              placeholder={'Age | Applicant must be 18 or older.\nIncome | Annual family income must be within the notified limit.'}
               required
             />
-            <p className="text-xs text-slate-500 mt-1">One criterion per line, formatted as: criterion | required condition</p>
+            <p className="text-xs text-slate-500 mt-1">{t.adminEligibilityHint}</p>
           </div>
 
           <div>
-            <label className={labelClass}>Beneficiary groups</label>
+            <label className={labelClass}>{t.adminBeneficiaries}</label>
             <div className="flex flex-wrap gap-2">
               {BENEFICIARY_CATEGORIES.map((category) => (
                 <label key={category} className="inline-flex items-center gap-2 border border-slate-200 px-3 py-2 text-sm rounded-md">
                   <input type="checkbox" checked={selectedBeneficiaries.includes(category)} onChange={() => toggleBeneficiary(category)} />
-                  {category}
+                  {translateBeneficiary(category)}
                 </label>
               ))}
             </div>
           </div>
 
           <div>
-            <label htmlFor="documents" className={labelClass}>Required documents</label>
-            <textarea id="documents" name="documents" value={form.documents} onChange={updateField} className={inputClass} rows={3} placeholder="One document per line" required />
+            <label htmlFor="documents" className={labelClass}>{t.adminDocuments}</label>
+            <textarea id="documents" name="documents" value={form.documents} onChange={updateField} className={inputClass} rows={3} placeholder={t.adminOneDocument} required />
           </div>
           <div>
-            <label htmlFor="ineligibility" className={labelClass}>Exclusions / ineligibility</label>
-            <textarea id="ineligibility" name="ineligibility" value={form.ineligibility} onChange={updateField} className={inputClass} rows={3} placeholder="One exclusion per line; leave blank if none are specified" />
+            <label htmlFor="ineligibility" className={labelClass}>{t.adminExclusions}</label>
+            <textarea id="ineligibility" name="ineligibility" value={form.ineligibility} onChange={updateField} className={inputClass} rows={3} placeholder={t.adminExclusionsPlaceholder} />
           </div>
           <div>
-            <label htmlFor="steps" className={labelClass}>Application steps</label>
-            <textarea id="steps" name="steps" value={form.steps} onChange={updateField} className={inputClass} rows={4} placeholder="One step per line" required />
+            <label htmlFor="steps" className={labelClass}>{t.adminSteps}</label>
+            <textarea id="steps" name="steps" value={form.steps} onChange={updateField} className={inputClass} rows={4} placeholder={t.adminOneStep} required />
           </div>
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
-              <label htmlFor="officialLinks" className={labelClass}>Official application portal URL(s)</label>
+              <label htmlFor="officialLinks" className={labelClass}>{t.adminOfficialUrls}</label>
               <textarea id="officialLinks" name="officialLinks" value={form.officialLinks} onChange={updateField} className={inputClass} rows={3} placeholder="https://department.gov.in/scheme" required />
             </div>
             <div>
-              <label htmlFor="sources" className={labelClass}>Official source URL(s) for facts</label>
-              <textarea id="sources" name="sources" value={form.sources} onChange={updateField} className={inputClass} rows={3} placeholder="Official guideline, notification, or scheme page URL" required />
+              <label htmlFor="sources" className={labelClass}>{t.adminSourceUrls}</label>
+              <textarea id="sources" name="sources" value={form.sources} onChange={updateField} className={inputClass} rows={3} placeholder={t.adminSourcePlaceholder} required />
             </div>
           </div>
           <div>
-            <label htmlFor="maxIncome" className={labelClass}>Maximum annual family income (optional)</label>
+            <label htmlFor="maxIncome" className={labelClass}>{t.adminMaxIncome}</label>
             <input id="maxIncome" name="maxIncome" type="number" min="0" value={form.maxIncome} onChange={updateField} className={inputClass} />
           </div>
 
+          <section className="space-y-4 border-t border-slate-200 pt-5">
+            <div>
+              <h2 className="text-lg font-extrabold text-[#12345A]">{t.adminTranslationTitle}</h2>
+              <p className="mt-1 text-sm text-slate-600">{t.adminTranslationHint}</p>
+            </div>
+            <div className="grid gap-5 lg:grid-cols-2">
+              {['te', 'hi'].map((language) => {
+                const content = form.translations[language];
+                const title = language === 'te' ? t.adminTelugu : t.adminHindi;
+                const update = (event) => updateTranslation(language, event);
+                return (
+                  <fieldset key={language} className="min-w-0 space-y-3 rounded-xl border border-slate-200 p-4">
+                    <legend className="px-2 font-bold text-slate-800">{title}</legend>
+                    <div>
+                      <label htmlFor={`${language}-name`} className={labelClass}>{t.adminName}</label>
+                      <input id={`${language}-name`} name="name" value={content.name} onChange={update} className={inputClass} maxLength={280} required />
+                    </div>
+                    <div>
+                      <label htmlFor={`${language}-description`} className={labelClass}>{t.adminDescription}</label>
+                      <textarea id={`${language}-description`} name="description" value={content.description} onChange={update} className={inputClass} rows={3} maxLength={2400} required />
+                    </div>
+                    <div>
+                      <label htmlFor={`${language}-benefit`} className={labelClass}>{t.adminBenefits}</label>
+                      <textarea id={`${language}-benefit`} name="benefit" value={content.benefit} onChange={update} className={inputClass} rows={3} maxLength={2400} required />
+                    </div>
+                    <div>
+                      <label htmlFor={`${language}-deliveredBy`} className={labelClass}>{t.adminDepartment}</label>
+                      <input id={`${language}-deliveredBy`} name="deliveredBy" value={content.deliveredBy} onChange={update} className={inputClass} maxLength={480} required />
+                    </div>
+                    <div>
+                      <label htmlFor={`${language}-eligibility`} className={labelClass}>{t.adminEligibility}</label>
+                      <textarea id={`${language}-eligibility`} name="eligibility" value={content.eligibility} onChange={update} className={inputClass} rows={4} required />
+                      <p className="mt-1 text-xs text-slate-500">{t.adminEligibilityHint}</p>
+                    </div>
+                    <div>
+                      <label htmlFor={`${language}-documents`} className={labelClass}>{t.adminDocuments}</label>
+                      <textarea id={`${language}-documents`} name="documents" value={content.documents} onChange={update} className={inputClass} rows={3} placeholder={t.adminOneDocument} required />
+                    </div>
+                    <div>
+                      <label htmlFor={`${language}-ineligibility`} className={labelClass}>{t.adminExclusions}</label>
+                      <textarea id={`${language}-ineligibility`} name="ineligibility" value={content.ineligibility} onChange={update} className={inputClass} rows={3} placeholder={t.adminExclusionsPlaceholder} />
+                    </div>
+                    <div>
+                      <label htmlFor={`${language}-steps`} className={labelClass}>{t.adminSteps}</label>
+                      <textarea id={`${language}-steps`} name="steps" value={content.steps} onChange={update} className={inputClass} rows={4} placeholder={t.adminOneStep} required />
+                    </div>
+                  </fieldset>
+                );
+              })}
+            </div>
+            <label className="flex items-start gap-3 border border-slate-300 p-4 text-sm text-slate-800">
+              <input type="checkbox" checked={translationsConfirmed} onChange={(event) => setTranslationsConfirmed(event.target.checked)} className="mt-0.5" required />
+              <span>{t.adminTranslationConfirm}</span>
+            </label>
+          </section>
+
           <label className="flex items-start gap-3 border border-slate-300 p-4 text-sm text-slate-800">
             <input type="checkbox" checked={confirmed} onChange={(event) => setConfirmed(event.target.checked)} className="mt-0.5" required />
-            <span>I checked the scheme’s benefits, eligibility, exclusions, documents, and process against the linked official source(s), and the details are accurate to those sources.</span>
+            <span>{t.adminSourceConfirm}</span>
           </label>
 
           {error && <p role="alert" className="border border-rose-200 bg-rose-50 p-3 text-sm text-rose-900">{error}</p>}
-          <button type="submit" disabled={submitting || !confirmed || selectedBeneficiaries.length === 0} className="inline-flex items-center gap-2 bg-[#0B3B6E] px-5 py-3 font-bold text-white disabled:opacity-50">
-            {submitting ? 'Validating and saving…' : 'Validate and add scheme'}
+          <button type="submit" disabled={submitting || !confirmed || !translationsConfirmed || selectedBeneficiaries.length === 0} className="inline-flex items-center gap-2 rounded-xl bg-[#1769AA] px-5 py-3 font-bold text-white disabled:opacity-50">
+            {submitting ? t.adminSubmitting : t.adminSubmit}
             <ExternalLink className="w-4 h-4" />
           </button>
-        </form>
-      )}
+      </form>
+      <TranslationReviewPanel adminSecret={adminSecret} />
     </div>
   );
 }

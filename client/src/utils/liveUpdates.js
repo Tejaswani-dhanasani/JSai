@@ -1,10 +1,39 @@
 const CHANNEL_NAME = 'janaseva-portal-updates';
 let channel;
+let eventSource;
+const listeners = new Set();
+const statsListeners = new Set();
 
 function getChannel() {
   if (typeof BroadcastChannel === 'undefined') return null;
-  channel ??= new BroadcastChannel(CHANNEL_NAME);
+  if (!channel) {
+    channel = new BroadcastChannel(CHANNEL_NAME);
+    channel.addEventListener('message', (event) => {
+      if (event.data?.type === 'schemes-updated') {
+        listeners.forEach((callback) => callback());
+      }
+    });
+  }
   return channel;
+}
+
+function startEventStream() {
+  if (typeof EventSource === 'undefined' || eventSource) return;
+  const apiBase = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
+  eventSource = new EventSource(`${apiBase}/api/schemes/updates`);
+  eventSource.addEventListener('schemes-updated', () => {
+    listeners.forEach((callback) => callback());
+  });
+  eventSource.addEventListener('stats-updated', () => {
+    statsListeners.forEach((callback) => callback());
+  });
+}
+
+function stopEventStreamIfUnused() {
+  if (listeners.size === 0 && statsListeners.size === 0 && eventSource) {
+    eventSource.close();
+    eventSource = null;
+  }
 }
 
 export function publishSchemeUpdate() {
@@ -12,12 +41,20 @@ export function publishSchemeUpdate() {
 }
 
 export function subscribeToSchemeUpdates(callback) {
-  const updatesChannel = getChannel();
-  if (!updatesChannel) return () => {};
-
-  const handleMessage = (event) => {
-    if (event.data?.type === 'schemes-updated') callback();
+  listeners.add(callback);
+  getChannel();
+  startEventStream();
+  return () => {
+    listeners.delete(callback);
+    stopEventStreamIfUnused();
   };
-  updatesChannel.addEventListener('message', handleMessage);
-  return () => updatesChannel.removeEventListener('message', handleMessage);
+}
+
+export function subscribeToStatsUpdates(callback) {
+  statsListeners.add(callback);
+  startEventStream();
+  return () => {
+    statsListeners.delete(callback);
+    stopEventStreamIfUnused();
+  };
 }

@@ -59,24 +59,27 @@ export function extractSearchTerms(message) {
  * Ranks MongoDB Scheme documents against a user message.
  * Returns up to `limit` best matching schemes with score > 0.
  */
-export function findMatchingSchemes(schemes, message, limit = 4) {
+export function findMatchingSchemes(schemes, message, limit = 4, lang = 'en') {
   const terms = extractSearchTerms(message);
   if (terms.length === 0) return [];
 
   const scored = schemes
     .map((scheme) => {
       let score = 0;
-      const name = (scheme.name || '').toLowerCase();
+      const localized = lang === 'en' ? null : scheme.translations?.[lang];
+      const content = localized || scheme;
+      const name = `${scheme.name || ''} ${content.name || ''}`.toLowerCase();
       const category = (scheme.category || '').toLowerCase();
       const cats = (scheme.categories || []).join(' ').toLowerCase();
-      const desc = (scheme.description || '').toLowerCase();
-      const benefit = (scheme.benefit || '').toLowerCase();
-      const deliveredBy = (scheme.deliveredBy || '').toLowerCase();
-      const docs = (scheme.documents || []).join(' ').toLowerCase();
-      const elig = (scheme.eligibility || [])
+      const desc = `${scheme.description || ''} ${content.description || ''}`.toLowerCase();
+      const benefit = `${scheme.benefit || ''} ${content.benefit || ''}`.toLowerCase();
+      const deliveredBy = `${scheme.deliveredBy || ''} ${content.deliveredBy || ''}`.toLowerCase();
+      const docs = [...(scheme.documents || []), ...(content.documents || [])].join(' ').toLowerCase();
+      const elig = [...(scheme.eligibility || []), ...(content.eligibility || [])]
         .map((e) => `${e.criteria} ${e.condition}`)
         .join(' ')
         .toLowerCase();
+      const steps = [...(scheme.steps || []), ...(content.steps || [])].join(' ').toLowerCase();
 
       for (const term of terms) {
         if (name.includes(term)) score += 6;
@@ -85,6 +88,7 @@ export function findMatchingSchemes(schemes, message, limit = 4) {
         if (benefit.includes(term)) score += 3;
         if (desc.includes(term)) score += 2;
         if (elig.includes(term)) score += 2;
+        if (steps.includes(term)) score += 1;
         if (docs.includes(term) || deliveredBy.includes(term)) score += 1;
       }
 

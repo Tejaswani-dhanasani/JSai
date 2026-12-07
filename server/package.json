@@ -8,6 +8,8 @@
     "start": "node index.js",
     "dev": "node --watch index.js",
     "seed": "node seed.js",
+    "import:schemes": "node scripts/importSchemesCsv.js",
+    "translate:schemes": "node scripts/translateSchemes.js",
     "test:gemini": "node scripts/testGemini.js",
     "test:chat30": "node scripts/testChat30.js",
     "test": "node --test tests/*.test.js"

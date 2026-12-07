@@ -8,7 +8,9 @@ export const SCHEME_CATEGORIES = [
   'Welfare & Pensions',
   'Housing',
   'Employment & Skill',
+  'Business & Entrepreneurship',
   'Financial Inclusion',
+  'Other',
 ];
 
 export const BENEFICIARY_CATEGORIES = [
@@ -65,6 +67,50 @@ function cleanEligibility(value) {
     criteria: cleanText(item?.criteria, `Eligibility criterion ${index + 1}`, 100),
     condition: cleanText(item?.condition, `Eligibility condition ${index + 1}`, 500),
   }));
+}
+
+function cleanLocalizedContent(value, language) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) {
+    throw new Error(`${language} translation details are required.`);
+  }
+  return {
+    name: cleanText(value.name, `${language} scheme name`, TEXT_LIMITS.name * 2),
+    description: cleanText(value.description, `${language} description`, TEXT_LIMITS.description * 2),
+    benefit: cleanText(value.benefit, `${language} benefits`, TEXT_LIMITS.benefit * 2),
+    deliveredBy: cleanText(value.deliveredBy, `${language} implementing department`, TEXT_LIMITS.deliveredBy * 2),
+    eligibility: cleanEligibility(value.eligibility),
+    documents: cleanStringList(value.documents, `${language} required documents`, {
+      required: true,
+      maxLength: 600,
+    }),
+    ineligibility: cleanStringList(value.ineligibility, `${language} exclusions`, {
+      maxLength: 600,
+    }),
+    steps: cleanStringList(value.steps, `${language} application steps`, {
+      required: true,
+      maxLength: 600,
+    }),
+  };
+}
+
+export function validateSchemeTranslations(input) {
+  if (!input || typeof input !== 'object' || Array.isArray(input)) {
+    throw new Error('Telugu and Hindi translation details are required.');
+  }
+  return {
+    te: cleanLocalizedContent(input.te, 'Telugu'),
+    hi: cleanLocalizedContent(input.hi, 'Hindi'),
+  };
+}
+
+function assertTranslationListLengths(translations, source) {
+  for (const language of ['te', 'hi']) {
+    for (const field of ['eligibility', 'documents', 'ineligibility', 'steps']) {
+      if (translations[language][field].length !== source[field].length) {
+        throw new Error(`${language} ${field} must have the same number of entries as the English scheme details.`);
+      }
+    }
+  }
 }
 
 function isApprovedOfficialHost(hostname) {
@@ -135,6 +181,18 @@ export function validateSchemeInput(input) {
   if (input.confirmedOfficialSources !== true) {
     throw new Error('Confirm that the listed facts were checked against the official sources.');
   }
+  if (input.confirmedTranslations !== true) {
+    throw new Error('Confirm that the Telugu and Hindi translations were reviewed.');
+  }
+
+  const translations = validateSchemeTranslations(input.translations);
+  const sourceLists = {
+    eligibility: cleanEligibility(input.eligibility),
+    documents: cleanStringList(input.documents, 'Required documents', { required: true }),
+    ineligibility: cleanStringList(input.ineligibility, 'Exclusions', { maxItems: 20 }),
+    steps: cleanStringList(input.steps, 'Application steps', { required: true }),
+  };
+  assertTranslationListLengths(translations, sourceLists);
 
   return {
     name,
@@ -142,10 +200,7 @@ export function validateSchemeInput(input) {
     description: cleanText(input.description, 'Description', TEXT_LIMITS.description),
     benefit: cleanText(input.benefit, 'Benefits', TEXT_LIMITS.benefit),
     deliveredBy: cleanText(input.deliveredBy, 'Implementing department', TEXT_LIMITS.deliveredBy),
-    eligibility: cleanEligibility(input.eligibility),
-    documents: cleanStringList(input.documents, 'Required documents', { required: true }),
-    ineligibility: cleanStringList(input.ineligibility, 'Exclusions', { maxItems: 20 }),
-    steps: cleanStringList(input.steps, 'Application steps', { required: true }),
+    ...sourceLists,
     officialLink: officialLinks[0],
     officialLinks: officialLinks.map((url) => ({
       label: new URL(url).hostname,
@@ -165,5 +220,7 @@ export function validateSchemeInput(input) {
               throw new Error('Maximum annual income must be a non-negative number.');
             })(),
     categories,
+    translations,
+    translationStatus: 'reviewed',
   };
 }

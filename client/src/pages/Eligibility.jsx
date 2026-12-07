@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   CheckCircle2,
@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { checkEligibility } from '../utils/api';
+import { fetchIndianStates } from '../utils/locations';
 
 const CITIZEN_CATEGORIES = [
   'Farmer',
@@ -23,34 +24,63 @@ const CITIZEN_CATEGORIES = [
   'Senior Citizen',
   'Worker',
   'Artisan',
-  'All',
 ];
 
 export default function Eligibility() {
-  const { t, translateCategory } = useLanguage();
+  const { lang, t, translateCategory, translateBeneficiary } = useLanguage();
   const [income, setIncome] = useState('180000');
   const [category, setCategory] = useState('Farmer');
   const [age, setAge] = useState('');
+  const [stateName, setStateName] = useState('');
+  const [resultState, setResultState] = useState('');
+  const [states, setStates] = useState([]);
+  const [statesLoading, setStatesLoading] = useState(true);
+  const [statesLoadFailed, setStatesLoadFailed] = useState(false);
+  const [statesRetryKey, setStatesRetryKey] = useState(0);
   const [results, setResults] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [filterMode, setFilterMode] = useState('all');
 
+  useEffect(() => {
+    let active = true;
+    setStatesLoading(true);
+    setStatesLoadFailed(false);
+    fetchIndianStates()
+      .then((items) => {
+        if (active) setStates(items);
+      })
+      .catch((loadError) => {
+        console.error('Unable to load eligibility state options.', loadError);
+        if (active) setStatesLoadFailed(true);
+      })
+      .finally(() => {
+        if (active) setStatesLoading(false);
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [statesRetryKey]);
+
   async function handleSubmit(e) {
     e.preventDefault();
     setError('');
     setLoading(true);
+    const selectedState = stateName;
     try {
       const payload = {
         income: Number(income),
         category,
+        lang,
       };
       if (age !== '') payload.age = Number(age);
 
       const data = await checkEligibility(payload);
       setResults(Array.isArray(data) ? data : []);
+      setResultState(selectedState);
     } catch (err) {
-      setError(err.message || 'Unable to verify eligibility right now.');
+      setError(err.message || t.eligibilityServiceError);
     } finally {
       setLoading(false);
     }
@@ -66,22 +96,25 @@ export default function Eligibility() {
     : [];
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-6">
+    <div className="portal-container page-enter space-y-6 py-8">
       {/* Checker Form Card */}
-      <div className="bg-white rounded-2xl border border-slate-200 shadow-xs p-6">
+      <div className="portal-panel p-6">
         <div className="flex items-center gap-3 mb-2">
-          <div className="w-11 h-11 rounded-xl bg-[#0B3B6E] text-white flex items-center justify-center shrink-0">
-            <Calculator className="w-6 h-6 text-amber-300" />
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#12345A] text-white">
+            <Calculator className="h-6 w-6 text-[#7CDAC5]" />
           </div>
           <div>
-            <h1 className="text-2xl sm:text-3xl font-extrabold text-[#0B3B6E]">
+            <h1 className="text-2xl font-extrabold text-[#12345A] sm:text-3xl">
               {t.eligTitle}
             </h1>
           </div>
         </div>
         <p className="text-sm sm:text-base text-slate-600 mb-6">{t.eligSub}</p>
+        <p className="mb-5 rounded-xl border border-blue-100 bg-blue-50 px-4 py-3 text-sm text-[#12345A]">
+          {t.preliminaryEligibilityNote}
+        </p>
 
-        <form onSubmit={handleSubmit} className="grid grid-cols-1 sm:grid-cols-4 gap-4 items-end">
+        <form onSubmit={handleSubmit} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end">
           <div>
             <label className="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">
               {t.labelIncome}
@@ -93,7 +126,7 @@ export default function Eligibility() {
               value={income}
               onChange={(e) => setIncome(e.target.value)}
               placeholder={t.incomePlaceholder}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:outline-none focus:border-[#0B3B6E] text-sm font-medium"
+              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium focus:border-[#1769AA] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -104,11 +137,32 @@ export default function Eligibility() {
             <select
               value={category}
               onChange={(e) => setCategory(e.target.value)}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:outline-none focus:border-[#0B3B6E] text-sm font-medium cursor-pointer"
+              className="w-full cursor-pointer rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium focus:border-[#1769AA] focus:bg-white focus:outline-none"
             >
               {CITIZEN_CATEGORIES.map((cat) => (
                 <option key={cat} value={cat}>
-                  {cat}
+                  {translateBeneficiary(cat)}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div>
+            <label htmlFor="eligibility-state" className="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">
+              {t.eligibilityStateLabel}
+            </label>
+            <select
+              id="eligibility-state"
+              value={stateName}
+              onChange={(e) => setStateName(e.target.value)}
+              className="w-full cursor-pointer rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium focus:border-[#1769AA] focus:bg-white focus:outline-none"
+            >
+              <option value="">
+                {statesLoading ? t.authLocationLoadingStates : t.authLocationSelectState}
+              </option>
+              {states.map((item) => (
+                <option key={item.code} value={item.name}>
+                  {item.name}
                 </option>
               ))}
             </select>
@@ -125,17 +179,32 @@ export default function Eligibility() {
               value={age}
               onChange={(e) => setAge(e.target.value)}
               placeholder={t.agePlaceholder}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:outline-none focus:border-[#0B3B6E] text-sm font-medium"
+              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium focus:border-[#1769AA] focus:bg-white focus:outline-none"
             />
           </div>
 
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-[#0E7C66] hover:bg-[#0A6250] disabled:opacity-60 text-white font-bold py-2.5 px-5 rounded-xl shadow-xs transition-colors cursor-pointer text-sm sm:text-base"
+            className="w-full rounded-xl bg-[#159B83] px-5 py-2.5 text-sm font-bold text-white shadow-xs transition-colors hover:bg-[#117A69] disabled:opacity-60 sm:text-base"
           >
             {loading ? t.checkingBtn : t.checkBtn}
           </button>
+          <p className="text-xs leading-relaxed text-slate-600 sm:col-span-2 lg:col-span-5">
+            {t.eligibilityStateNote}
+          </p>
+          {statesLoadFailed && (
+            <div role="alert" className="flex flex-wrap items-center gap-2 text-sm text-rose-800 sm:col-span-2 lg:col-span-5">
+              <span>{t.authLocationLoadError}</span>
+              <button
+                type="button"
+                onClick={() => setStatesRetryKey((current) => current + 1)}
+                className="font-bold underline"
+              >
+                {t.authLocationRetry}
+              </button>
+            </div>
+          )}
         </form>
 
         {error && (
@@ -159,6 +228,11 @@ export default function Eligibility() {
                 <XCircle className="w-4 h-4" />
                 <span>{t.summaryIneligible.replace('{count}', ineligibleCount)}</span>
               </span>
+              {resultState && (
+                <p className="basis-full text-xs leading-relaxed text-slate-600">
+                  {t.eligibilityResultsStateNote.replace('{state}', resultState)}
+                </p>
+              )}
             </div>
 
             <div className="flex gap-2">
@@ -167,7 +241,7 @@ export default function Eligibility() {
                 onClick={() => setFilterMode('all')}
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold border cursor-pointer ${
                   filterMode === 'all'
-                    ? 'bg-[#0B3B6E] text-white border-[#0B3B6E]'
+                    ? 'bg-[#1769AA] text-white border-[#1769AA]'
                     : 'bg-white text-slate-700 border-slate-300'
                 }`}
               >
@@ -178,7 +252,7 @@ export default function Eligibility() {
                 onClick={() => setFilterMode('eligible')}
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold border cursor-pointer ${
                   filterMode === 'eligible'
-                    ? 'bg-[#0E7C66] text-white border-[#0E7C66]'
+                    ? 'bg-[#159B83] text-white border-[#159B83]'
                     : 'bg-white text-slate-700 border-slate-300'
                 }`}
               >
@@ -200,12 +274,18 @@ export default function Eligibility() {
                     <span className="text-xs font-bold uppercase tracking-wide text-slate-500">
                       {translateCategory(item.category)}
                     </span>
-                    <h2 className="text-lg font-extrabold text-[#0B3B6E]">
+                    <h2 className="text-lg font-extrabold text-[#12345A]">
                       {item.name}
                     </h2>
                     <p className="text-sm font-semibold text-slate-700 mt-1">
                       {item.benefit}
                     </p>
+                    {item.translationState === 'missing' && (
+                      <p className="mt-1 text-xs text-amber-800">{t.missingTranslationNote}</p>
+                    )}
+                    {item.translationState === 'draft' && (
+                      <p className="mt-1 text-xs text-amber-800">{t.draftTranslationNote}</p>
+                    )}
                   </div>
 
                   <span
@@ -223,7 +303,7 @@ export default function Eligibility() {
                     ) : (
                       <>
                         <XCircle className="w-4 h-4" />
-                        <span>Not Eligible</span>
+                        <span>{t.notEligibleBadge}</span>
                       </>
                     )}
                   </span>
@@ -250,7 +330,7 @@ export default function Eligibility() {
                   {item.schemeId && (
                     <Link
                       to={`/schemes/${item.schemeId}`}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0B3B6E] hover:underline"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1769AA] hover:underline"
                     >
                       <span>{t.viewOfficialDetails}</span>
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -260,7 +340,7 @@ export default function Eligibility() {
                     href={item.officialLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0E7C66] hover:underline"
+                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#159B83] hover:underline"
                   >
                     <span>{t.visitOfficialPortal}</span>
                     <ExternalLink className="w-3.5 h-3.5" />

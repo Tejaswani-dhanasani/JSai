@@ -1,32 +1,53 @@
 import express from 'express';
 import cors from 'cors';
+import mongoose from 'mongoose';
 import schemesRouter from './routes/schemes.js';
 import statsRouter from './routes/stats.js';
 import eligibilityRouter from './routes/eligibility.js';
 import chatRouter from './routes/chat.js';
+import authRouter from './routes/auth.js';
+import accountRouter from './routes/account.js';
 
 export function createApp() {
   const app = express();
 
-  const allowedOrigin = process.env.CLIENT_ORIGIN || '*';
+  const allowedOrigins = new Set(
+    (process.env.CLIENT_ORIGIN || 'http://localhost:3000,http://localhost:5173')
+      .split(',')
+      .map((origin) => origin.trim())
+      .filter((origin) => origin && origin !== '*')
+  );
   app.use(
     cors({
-      origin: allowedOrigin === '*' ? true : allowedOrigin.split(',').map((o) => o.trim()),
-      methods: ['GET', 'POST', 'OPTIONS'],
+      origin(origin, callback) {
+        if (!origin || allowedOrigins.has(origin)) return callback(null, true);
+        return callback(null, false);
+      },
+      methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
       allowedHeaders: ['Content-Type', 'x-admin-key'],
+      credentials: true,
     })
   );
 
   app.use(express.json({ limit: '1mb' }));
 
   app.get('/api/health', (_req, res) => {
-    res.json({ status: 'ok', service: 'janaseva-api' });
+    const databaseConnected = mongoose.connection.readyState === 1;
+    res.status(databaseConnected ? 200 : 503).json({
+      status: databaseConnected ? 'ok' : 'degraded',
+      service: 'janaseva-api',
+      database: databaseConnected ? 'connected' : 'disconnected',
+      chat: process.env.GEMINI_API_KEY ? 'gemini-or-database-fallback' : 'database-fallback',
+      schemeManagement: (process.env.ADMIN_SCHEME_SECRET || '').length >= 32,
+    });
   });
 
   app.use('/api/schemes', schemesRouter);
   app.use('/api/stats', statsRouter);
   app.use('/api/eligibility', eligibilityRouter);
   app.use('/api/chat', chatRouter);
+  app.use('/api/auth', authRouter);
+  app.use('/api/account', accountRouter);
 
   // 404 handler for unknown routes
   app.use((req, res) => {

@@ -1,24 +1,151 @@
 import { useState, useRef, useEffect } from 'react';
-import { MessageSquareText, X, Send, ExternalLink, Bot, Sparkles } from 'lucide-react';
+import { MessageSquareText, X, Send, ExternalLink, Bot, Sparkles, Mic, MicOff, Volume2 } from 'lucide-react';
+import { useLocation } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import { sendChatMessage } from '../utils/api';
 
-export default function ChatWidget() {
+export default function ChatWidget({ embedded = false }) {
   const { lang, t } = useLanguage();
+  const location = useLocation();
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
   const [messages, setMessages] = useState([]);
+  const [listening, setListening] = useState(false);
+  const [voiceError, setVoiceError] = useState('');
   const bottomRef = useRef(null);
+  const recognitionRef = useRef(null);
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages, loading, open]);
 
+  useEffect(() => {
+    setMessages([]);
+    setInput('');
+    setVoiceError('');
+    stopVoiceInput();
+    window.speechSynthesis?.cancel();
+  }, [lang]);
+
+  useEffect(() => () => {
+    const recognition = recognitionRef.current;
+    recognitionRef.current = null;
+    if (recognition) {
+      recognition.onend = null;
+      recognition.onerror = null;
+      try {
+        recognition.stop();
+      } catch (error) {
+        console.error('Unable to stop voice input while closing the chat.', error);
+      }
+    }
+    window.speechSynthesis?.cancel();
+  }, []);
+
+  function stopVoiceInput() {
+    const recognition = recognitionRef.current;
+    recognitionRef.current = null;
+    setListening(false);
+    if (!recognition) return;
+
+    recognition.onend = null;
+    recognition.onerror = null;
+    try {
+      recognition.stop();
+    } catch (error) {
+      console.error('Unable to stop voice input.', error);
+      setVoiceError(t.chatVoiceError);
+    }
+  }
+
+  function startVoiceInput() {
+    if (listening) {
+      stopVoiceInput();
+      return;
+    }
+
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRecognition) {
+      setVoiceError(t.chatVoiceUnsupported);
+      return;
+    }
+
+    const recognition = new SpeechRecognition();
+    recognition.lang = lang === 'te' ? 'te-IN' : lang === 'hi' ? 'hi-IN' : 'en-IN';
+    recognition.continuous = false;
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 1;
+    recognition.onresult = (event) => {
+      const transcript = Array.from(event.results)
+        .map((result) => result[0]?.transcript || '')
+        .join(' ')
+        .trim();
+      if (transcript) {
+        setInput((current) => [current.trim(), transcript].filter(Boolean).join(' '));
+      }
+      setVoiceError('');
+    };
+    recognition.onerror = (event) => {
+      const permissionDenied = event.error === 'not-allowed' || event.error === 'service-not-allowed';
+      if (!permissionDenied && event.error !== 'no-speech') {
+        console.error('Voice recognition failed.', event.error);
+      }
+      setVoiceError(
+        permissionDenied
+          ? t.chatMicrophoneDenied
+          : event.error === 'no-speech'
+            ? t.chatNoSpeech
+            : t.chatVoiceError
+      );
+      setListening(false);
+      recognitionRef.current = null;
+    };
+    recognition.onend = () => {
+      setListening(false);
+      if (recognitionRef.current === recognition) recognitionRef.current = null;
+    };
+
+    recognitionRef.current = recognition;
+    setVoiceError('');
+    setListening(true);
+    try {
+      recognition.start();
+    } catch (error) {
+      console.error('Unable to start voice input.', error);
+      recognitionRef.current = null;
+      setListening(false);
+      setVoiceError(t.chatVoiceError);
+    }
+  }
+
+  function speakResponse(text) {
+    if (!('speechSynthesis' in window) || typeof window.SpeechSynthesisUtterance !== 'function') {
+      setVoiceError(t.chatSpeechUnsupported);
+      return;
+    }
+
+    window.speechSynthesis.cancel();
+    const utterance = new window.SpeechSynthesisUtterance(text);
+    utterance.lang = lang === 'te' ? 'te-IN' : lang === 'hi' ? 'hi-IN' : 'en-IN';
+    utterance.rate = 0.95;
+    utterance.onerror = (event) => {
+      if (event.error !== 'canceled' && event.error !== 'interrupted') {
+        console.error('Speech output failed.', event.error);
+        setVoiceError(t.chatSpeechError);
+      }
+    };
+    setVoiceError('');
+    window.speechSynthesis.speak(utterance);
+  }
+
   async function submitQuestion(text) {
     const trimmed = text.trim();
     if (!trimmed || loading) return;
 
+    stopVoiceInput();
+    window.speechSynthesis?.cancel();
+    setVoiceError('');
     const userMsg = { role: 'user', text: trimmed };
     setMessages((prev) => [...prev, userMsg]);
     setInput('');
@@ -39,9 +166,7 @@ export default function ChatWidget() {
         ...prev,
         {
           role: 'assistant',
-          text:
-            err.message ||
-            'Unable to reach JanaSeva AI right now. Please try again later.',
+          text: `${t.chatUnavailable}${err.status ? ` (${err.status})` : ''}`,
           officialLink: err.data?.officialLink || 'https://www.ap.gov.in/',
           isError: true,
         },
@@ -56,39 +181,41 @@ export default function ChatWidget() {
     submitQuestion(input);
   }
 
+  if (!embedded && location.pathname === '/assistant') return null;
+
   return (
-    <div className="fixed bottom-4 right-4 z-50">
-      {!open ? (
+    <div className={embedded ? 'w-full' : 'fixed bottom-4 right-4 z-50'}>
+      {!open && !embedded ? (
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="inline-flex items-center gap-2.5 bg-[#0B3B6E] hover:bg-[#082B52] text-white font-bold px-4 py-3.5 rounded-full shadow-xl border-2 border-amber-400 transition-transform hover:scale-105 cursor-pointer"
-          aria-label={t.chatTitle}
+          className="inline-flex items-center gap-2.5 rounded-full border border-[#159B83] bg-[#12345A] p-3 font-bold text-white shadow-xl transition-transform hover:scale-105 sm:px-4 sm:py-3.5"
+          aria-label={t.chatButtonLabel}
         >
-          <MessageSquareText className="w-6 h-6 text-amber-300" />
-          <span className="text-sm sm:text-base">{t.chatTitle}</span>
+          <MessageSquareText className="h-6 w-6 text-[#7CDAC5]" />
+          <span className="text-sm sm:text-base">{t.chatButtonLabel}</span>
         </button>
       ) : (
-        <div className="w-[calc(100vw-2rem)] sm:w-96 h-[540px] max-h-[82vh] bg-white rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
+        <div className={`chat-window-enter flex flex-col overflow-hidden border border-slate-200 bg-white shadow-xl ${embedded ? 'portal-panel h-[min(68vh,680px)] min-h-[480px] w-full rounded-2xl' : 'h-[540px] max-h-[82vh] w-[calc(100vw-2rem)] rounded-2xl sm:w-96'}`}>
           {/* Header */}
-          <div className="bg-[#0B3B6E] text-white px-4 py-3 flex items-center justify-between border-b-2 border-amber-500">
+          <div className="flex items-center justify-between border-b border-[#159B83] bg-[#12345A] px-4 py-3 text-white">
             <div className="flex items-center gap-2.5 min-w-0">
               <div className="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center shrink-0">
-                <Bot className="w-5 h-5 text-amber-300" />
+                <Bot className="h-5 w-5 text-[#7CDAC5]" />
               </div>
               <div className="truncate">
                 <div className="font-bold text-sm truncate">{t.chatTitle}</div>
                 <div className="text-[11px] text-slate-200 truncate">{t.chatSubtitle}</div>
               </div>
             </div>
-            <button
+            {!embedded && <button
               type="button"
               onClick={() => setOpen(false)}
               className="p-1.5 rounded-lg hover:bg-white/15 cursor-pointer"
-              aria-label="Close chat"
+              aria-label={t.closeChat}
             >
               <X className="w-5 h-5" />
-            </button>
+            </button>}
           </div>
 
           {/* Messages */}
@@ -111,7 +238,7 @@ export default function ChatWidget() {
                       key={q}
                       type="button"
                       onClick={() => submitQuestion(q)}
-                      className="text-left text-xs font-medium bg-white hover:bg-blue-50 text-[#0B3B6E] border border-blue-200 rounded-lg px-2.5 py-1.5 transition-colors cursor-pointer"
+                      className="cursor-pointer rounded-lg border border-blue-200 bg-white px-2.5 py-1.5 text-left text-xs font-medium text-[#1769AA] transition-colors hover:bg-blue-50"
                     >
                       {q}
                     </button>
@@ -130,13 +257,24 @@ export default function ChatWidget() {
                 <div
                   className={`max-w-[88%] rounded-xl px-3.5 py-2.5 text-sm leading-relaxed whitespace-pre-wrap ${
                     msg.role === 'user'
-                      ? 'bg-[#0B3B6E] text-white'
+                      ? 'bg-[#1769AA] text-white'
                       : msg.isError
                       ? 'bg-rose-50 border border-rose-200 text-rose-800'
                       : 'bg-white border border-slate-200 text-slate-800 shadow-2xs'
                   }`}
                 >
-                  {msg.text}
+                    <p>{msg.text}</p>
+                    {msg.role === 'assistant' && !msg.isError && (
+                      <button
+                        type="button"
+                        onClick={() => speakResponse(msg.text)}
+                        className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-[#1769AA] hover:text-[#12345A]"
+                        aria-label={t.chatReadAloud}
+                      >
+                        <Volume2 className="h-3.5 w-3.5" />
+                        {t.chatReadAloud}
+                      </button>
+                    )}
                 </div>
 
                 {msg.role === 'assistant' && msg.officialLink && (
@@ -144,7 +282,7 @@ export default function ChatWidget() {
                     href={msg.officialLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-1.5 inline-flex items-center gap-1.5 text-xs font-bold text-[#0E7C66] bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 rounded-lg px-2.5 py-1 transition-colors"
+                    className="mt-1.5 inline-flex items-center gap-1.5 rounded-lg border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-xs font-bold text-[#159B83] transition-colors hover:bg-emerald-100"
                   >
                     <span>{t.chatOfficialLink}</span>
                     <ExternalLink className="w-3.5 h-3.5" />
@@ -155,9 +293,9 @@ export default function ChatWidget() {
 
             {loading && (
               <div className="flex items-center gap-2 text-xs text-slate-500 px-2">
-                <span className="w-2 h-2 rounded-full bg-[#0B3B6E] animate-bounce" />
-                <span className="w-2 h-2 rounded-full bg-[#0B3B6E] animate-bounce [animation-delay:0.15s]" />
-                <span className="w-2 h-2 rounded-full bg-[#0B3B6E] animate-bounce [animation-delay:0.3s]" />
+                <span className="h-2 w-2 animate-bounce rounded-full bg-[#1769AA]" />
+                <span className="h-2 w-2 animate-bounce rounded-full bg-[#1769AA] [animation-delay:0.15s]" />
+                <span className="h-2 w-2 animate-bounce rounded-full bg-[#1769AA] [animation-delay:0.3s]" />
               </div>
             )}
 
@@ -165,21 +303,41 @@ export default function ChatWidget() {
           </div>
 
           {/* Input */}
+          {voiceError && (
+            <p role="status" className="border-t border-amber-100 bg-amber-50 px-3.5 py-2 text-xs text-amber-900">
+              {voiceError}
+            </p>
+          )}
           <form
             onSubmit={handleFormSubmit}
             className="p-2.5 bg-white border-t border-slate-200 flex items-center gap-2"
           >
+            <button
+              type="button"
+              onClick={listening ? stopVoiceInput : startVoiceInput}
+              disabled={loading}
+              title={t.chatVoicePrivacyNote}
+              aria-label={listening ? t.chatStopListening : t.chatVoiceInput}
+              className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border transition-colors disabled:opacity-50 ${
+                listening
+                  ? 'border-rose-200 bg-rose-50 text-rose-700'
+                  : 'border-slate-200 bg-white text-[#1769AA] hover:bg-blue-50'
+              }`}
+            >
+              {listening ? <MicOff className="h-4 w-4" /> : <Mic className="h-4 w-4" />}
+            </button>
             <input
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder={t.chatPlaceholder}
-              className="flex-1 text-sm px-3 py-2 rounded-lg border border-slate-300 focus:outline-none focus:border-[#0B3B6E]"
+              aria-label={t.chatPlaceholder}
+              className="flex-1 rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-[#1769AA] focus:outline-none"
             />
             <button
               type="submit"
               disabled={loading || !input.trim()}
-              className="inline-flex items-center justify-center bg-[#0B3B6E] hover:bg-[#082B52] disabled:opacity-50 text-white p-2.5 rounded-lg transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center rounded-lg bg-[#1769AA] p-2.5 text-white transition-colors hover:bg-[#12345A] disabled:opacity-50"
               aria-label={t.chatSend}
             >
               <Send className="w-4 h-4" />

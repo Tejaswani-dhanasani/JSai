@@ -17,21 +17,23 @@ export const CATEGORY_LIST = [
   'Welfare & Pensions',
   'Housing',
   'Employment & Skill',
+  'Business & Entrepreneurship',
   'Financial Inclusion',
+  'Other',
 ];
 
 export const CATEGORY_META = {
   Agriculture: {
     icon: Sprout,
-    bg: 'bg-emerald-50',
-    text: 'text-emerald-700',
-    border: 'border-emerald-200',
+    bg: 'bg-[#EAF7F3]',
+    text: 'text-[#12816D]',
+    border: 'border-emerald-100',
   },
   Education: {
     icon: GraduationCap,
-    bg: 'bg-blue-50',
-    text: 'text-blue-700',
-    border: 'border-blue-200',
+    bg: 'bg-[#EAF3FA]',
+    text: 'text-[#1769AA]',
+    border: 'border-blue-100',
   },
   Healthcare: {
     icon: HeartPulse,
@@ -53,11 +55,17 @@ export const CATEGORY_META = {
   },
   Housing: {
     icon: Home,
-    bg: 'bg-teal-50',
-    text: 'text-teal-700',
-    border: 'border-teal-200',
+    bg: 'bg-[#EAF7F3]',
+    text: 'text-[#12816D]',
+    border: 'border-emerald-100',
   },
   'Employment & Skill': {
+    icon: Briefcase,
+    bg: 'bg-indigo-50',
+    text: 'text-indigo-700',
+    border: 'border-indigo-200',
+  },
+  'Business & Entrepreneurship': {
     icon: Briefcase,
     bg: 'bg-indigo-50',
     text: 'text-indigo-700',
@@ -80,4 +88,16 @@ export function getCategoryMeta(category) {
       border: 'border-slate-200',
     }
   );
+}
+
+export function getCategoryCounts(schemes) {
+  const counts = new Map();
+  for (const scheme of schemes) {
+    if (scheme.category) {
+      counts.set(scheme.category, (counts.get(scheme.category) || 0) + 1);
+    }
+  }
+  return [...counts]
+    .map(([category, count]) => ({ category, count }))
+    .sort((a, b) => a.category.localeCompare(b.category));
 }

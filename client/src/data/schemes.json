@@ -7,16 +7,41 @@
     "benefit": "₹20,000 per year per farmer family via Direct Benefit Transfer (DBT).",
     "deliveredBy": "Department of Agriculture, Government of Andhra Pradesh",
     "eligibility": [
-      { "criteria": "Residency", "condition": "Permanent resident of Andhra Pradesh" },
-      { "criteria": "Annual Family Income", "condition": "Up to ₹3,00,000" }
+      {
+        "criteria": "Residency",
+        "condition": "Permanent resident of Andhra Pradesh"
+      },
+      {
+        "criteria": "Annual Family Income",
+        "condition": "Up to ₹3,00,000"
+      }
     ],
-    "documents": ["Aadhaar Card", "Pattadar Passbook", "Rice Card", "Bank Passbook"],
-    "ineligibility": ["Income tax payers", "Serving/retired regular government employees"],
-    "steps": ["Visit nearest Rythu Seva Kendra (RSK)", "Complete e-KYC", "Track status online"],
+    "documents": [
+      "Aadhaar Card",
+      "Pattadar Passbook",
+      "Rice Card",
+      "Bank Passbook"
+    ],
+    "ineligibility": [
+      "Income tax payers",
+      "Serving/retired regular government employees"
+    ],
+    "steps": [
+      "Visit nearest Rythu Seva Kendra (RSK)",
+      "Complete e-KYC",
+      "Track status online"
+    ],
     "officialLink": "https://annadathasukhibhava.ap.gov.in/",
     "lastUpdated": "2026-02-15",
     "maxIncome": 300000,
-    "categories": ["Farmer", "SC", "ST", "BC", "OC", "Minority"]
+    "categories": [
+      "Farmer",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority"
+    ]
   },
   {
     "_id": "offline-talliki",
@@ -26,16 +51,42 @@
     "benefit": "₹15,000 per year per eligible school-going child (Classes 1 to 12).",
     "deliveredBy": "Department of School Education, Government of Andhra Pradesh",
     "eligibility": [
-      { "criteria": "Student Enrollment", "condition": "Class 1 to 12 in recognized schools" },
-      { "criteria": "Attendance", "condition": "Minimum 75% attendance" }
+      {
+        "criteria": "Student Enrollment",
+        "condition": "Class 1 to 12 in recognized schools"
+      },
+      {
+        "criteria": "Attendance",
+        "condition": "Minimum 75% attendance"
+      }
     ],
-    "documents": ["Mother Aadhaar Card", "Child Aadhaar Card", "AP Rice Card", "Bank Passbook"],
-    "ineligibility": ["Income tax payers", "Students below 75% attendance"],
-    "steps": ["Update school UDISE details", "Verify Rice Card at Sachivalayam", "Receive DBT"],
+    "documents": [
+      "Mother Aadhaar Card",
+      "Child Aadhaar Card",
+      "AP Rice Card",
+      "Bank Passbook"
+    ],
+    "ineligibility": [
+      "Income tax payers",
+      "Students below 75% attendance"
+    ],
+    "steps": [
+      "Update school UDISE details",
+      "Verify Rice Card at Sachivalayam",
+      "Receive DBT"
+    ],
     "officialLink": "https://jnanabhumi.ap.gov.in/",
     "lastUpdated": "2026-02-10",
     "maxIncome": 250000,
-    "categories": ["Student", "Women", "SC", "ST", "BC", "OC", "Minority"]
+    "categories": [
+      "Student",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority"
+    ]
   },
   {
     "_id": "offline-pmmvy",
@@ -45,20 +96,52 @@
     "benefit": "₹5,000 in two instalments for the first living child and ₹6,000 for the second child if she is a girl. Combined with Janani Suraksha Yojana institutional delivery benefits, total support for a first child can reach around ₹6,000.",
     "deliveredBy": "Department of Women Development & Child Welfare, Andhra Pradesh and Ministry of Women & Child Development",
     "eligibility": [
-      { "criteria": "Target Group", "condition": "Pregnant women and lactating mothers aged 19 years and above" },
-      { "criteria": "Income / Priority", "condition": "Eligible priority and income categories under PMMVY guidelines" }
+      {
+        "criteria": "Target Group",
+        "condition": "Pregnant women and lactating mothers aged 19 years and above"
+      },
+      {
+        "criteria": "Income / Priority",
+        "condition": "Eligible priority and income categories under PMMVY guidelines"
+      }
     ],
-    "documents": ["Mother Aadhaar Card", "MCP Card", "Aadhaar-seeded bank or post office account", "Ration Card or income proof if applicable"],
-    "ineligibility": ["Women not meeting the scheme's pregnancy, child-order, and maternity exclusion conditions"],
-    "steps": ["Register pregnancy at an Anganwadi Centre or approved health facility", "Complete required antenatal and institutional delivery milestones", "Complete vaccination and birth registration requirements for later instalments"],
+    "documents": [
+      "Mother Aadhaar Card",
+      "MCP Card",
+      "Aadhaar-seeded bank or post office account",
+      "Ration Card or income proof if applicable"
+    ],
+    "ineligibility": [
+      "Women not meeting the scheme's pregnancy, child-order, and maternity exclusion conditions"
+    ],
+    "steps": [
+      "Register pregnancy at an Anganwadi Centre or approved health facility",
+      "Complete required antenatal and institutional delivery milestones",
+      "Complete vaccination and birth registration requirements for later instalments"
+    ],
     "officialLink": "https://web.umang.gov.in/landing/scheme/detail/pradhan-mantri-matru-vandana-yojana_pmmvy.html",
     "officialLinks": [
-      { "label": "UMANG Scheme Page", "url": "https://web.umang.gov.in/landing/scheme/detail/pradhan-mantri-matru-vandana-yojana_pmmvy.html" },
-      { "label": "PMMVY Official Portal", "url": "https://pmmvy.wcd.gov.in/" }
+      {
+        "label": "UMANG Scheme Page",
+        "url": "https://web.umang.gov.in/landing/scheme/detail/pradhan-mantri-matru-vandana-yojana_pmmvy.html"
+      },
+      {
+        "label": "PMMVY Official Portal",
+        "url": "https://pmmvy.wcd.gov.in/"
+      }
     ],
     "lastUpdated": "2026-12-06",
     "maxIncome": 800000,
-    "categories": ["Women", "SC", "ST", "BC", "OC", "Minority", "Farmer", "Worker"]
+    "categories": [
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Farmer",
+      "Worker"
+    ]
   },
   {
     "_id": "offline-ntr-vaidya",
@@ -68,16 +151,42 @@
     "benefit": "Cashless medical treatment up to ₹25,00,000 per family per year.",
     "deliveredBy": "Dr. NTR Vaidya Seva Trust, Govt. of AP",
     "eligibility": [
-      { "criteria": "Residency", "condition": "Resident of AP with Rice Card or Health Card" },
-      { "criteria": "Annual Income", "condition": "Up to ₹5,00,000" }
+      {
+        "criteria": "Residency",
+        "condition": "Resident of AP with Rice Card or Health Card"
+      },
+      {
+        "criteria": "Annual Income",
+        "condition": "Up to ₹5,00,000"
+      }
     ],
-    "documents": ["Health Card / AP Rice Card", "Aadhaar Card"],
-    "ineligibility": ["Families with annual income exceeding ₹5,00,000"],
-    "steps": ["Visit empaneled Network Hospital", "Meet Aarogyamitra helpdesk", "Avail cashless care"],
+    "documents": [
+      "Health Card / AP Rice Card",
+      "Aadhaar Card"
+    ],
+    "ineligibility": [
+      "Families with annual income exceeding ₹5,00,000"
+    ],
+    "steps": [
+      "Visit empaneled Network Hospital",
+      "Meet Aarogyamitra helpdesk",
+      "Avail cashless care"
+    ],
     "officialLink": "https://ntrvaidyaseva.ap.gov.in/",
     "lastUpdated": "2026-02-18",
     "maxIncome": 500000,
-    "categories": ["Farmer", "Student", "Women", "SC", "ST", "BC", "OC", "Minority", "Senior Citizen", "Worker"]
+    "categories": [
+      "Farmer",
+      "Student",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Senior Citizen",
+      "Worker"
+    ]
   },
   {
     "_id": "offline-pm-jandhan",
@@ -86,14 +195,25 @@
     "description": "National financial inclusion programme that helps unbanked households access basic banking services and related financial products.",
     "benefit": "Access to a basic savings bank account and eligible financial services through participating banks.",
     "deliveredBy": "Department of Financial Services, Ministry of Finance, Government of India",
-    "eligibility": [{ "criteria": "Applicant", "condition": "Individuals without a bank account may approach a participating bank or Bank Mitra." }],
-    "documents": ["Aadhaar Card or other accepted identity and address proof"],
+    "eligibility": [
+      {
+        "criteria": "Applicant",
+        "condition": "Individuals without a bank account may approach a participating bank or Bank Mitra."
+      }
+    ],
+    "documents": [
+      "Aadhaar Card or other accepted identity and address proof"
+    ],
     "ineligibility": [],
-    "steps": ["Visit a participating bank branch or Bank Mitra and request a PMJDY account."],
+    "steps": [
+      "Visit a participating bank branch or Bank Mitra and request a PMJDY account."
+    ],
     "officialLink": "https://pmjdy.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All"]
+    "categories": [
+      "All"
+    ]
   },
   {
     "_id": "offline-pm-mudra",
@@ -102,14 +222,31 @@
     "description": "Micro-credit scheme providing institutional loans to non-corporate, non-farm small and micro enterprises for income-generating activities.",
     "benefit": "Business loans through participating banks, NBFCs, and other financial institutions, subject to eligibility and lender appraisal.",
     "deliveredBy": "Department of Financial Services, Government of India, through participating lenders",
-    "eligibility": [{ "criteria": "Applicant", "condition": "Indian citizens with a viable non-farm micro-enterprise may apply through a participating lender." }],
-    "documents": ["Identity and address proof", "Business plan or project details", "Lender-required documents"],
+    "eligibility": [
+      {
+        "criteria": "Applicant",
+        "condition": "Indian citizens with a viable non-farm micro-enterprise may apply through a participating lender."
+      }
+    ],
+    "documents": [
+      "Identity and address proof",
+      "Business plan or project details",
+      "Lender-required documents"
+    ],
     "ineligibility": [],
-    "steps": ["Apply through a participating lender or an official government application channel."],
+    "steps": [
+      "Apply through a participating lender or an official government application channel."
+    ],
     "officialLink": "https://www.mudra.org.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Worker", "Artisan", "Women", "Farmer", "All"]
+    "categories": [
+      "Worker",
+      "Artisan",
+      "Women",
+      "Farmer",
+      "All"
+    ]
   },
   {
     "_id": "offline-pm-vishwakarma",
@@ -118,14 +255,30 @@
     "description": "Central Sector scheme supporting traditional artisans and craftspeople with recognition, skill training, toolkit assistance, and access to credit.",
     "benefit": "Eligible participants may receive training, toolkit support, and concessional credit under the scheme terms.",
     "deliveredBy": "Ministry of Micro, Small & Medium Enterprises, Government of India",
-    "eligibility": [{ "criteria": "Occupation", "condition": "Self-employed artisan or craftsperson in one of the scheme's recognized trades." }],
-    "documents": ["Aadhaar Card", "Ration Card", "Bank account details"],
+    "eligibility": [
+      {
+        "criteria": "Occupation",
+        "condition": "Self-employed artisan or craftsperson in one of the scheme's recognized trades."
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Bank account details"
+    ],
     "ineligibility": [],
-    "steps": ["Review eligibility and registration instructions on the official portal or visit a Common Service Centre."],
+    "steps": [
+      "Review eligibility and registration instructions on the official portal or visit a Common Service Centre."
+    ],
     "officialLink": "https://pmvishwakarma.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Artisan", "Worker", "Women", "All"]
+    "categories": [
+      "Artisan",
+      "Worker",
+      "Women",
+      "All"
+    ]
   },
   {
     "_id": "offline-pm-surya-ghar",
@@ -134,14 +287,26 @@
     "description": "Residential rooftop solar programme supporting households that install grid-connected rooftop solar systems.",
     "benefit": "Eligible households can apply for central financial assistance for rooftop solar installation through the official portal.",
     "deliveredBy": "Ministry of New and Renewable Energy, Government of India",
-    "eligibility": [{ "criteria": "Applicant", "condition": "Residential electricity consumers can review current scheme requirements on the official portal." }],
-    "documents": ["Electricity consumer account details", "Bank account details"],
+    "eligibility": [
+      {
+        "criteria": "Applicant",
+        "condition": "Residential electricity consumers can review current scheme requirements on the official portal."
+      }
+    ],
+    "documents": [
+      "Electricity consumer account details",
+      "Bank account details"
+    ],
     "ineligibility": [],
-    "steps": ["Register on the official portal and follow its application, installation, and verification instructions."],
+    "steps": [
+      "Register on the official portal and follow its application, installation, and verification instructions."
+    ],
     "officialLink": "https://pmsuryaghar.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All"]
+    "categories": [
+      "All"
+    ]
   },
   {
     "_id": "offline-pmay-central",
@@ -150,18 +315,37 @@
     "description": "Central housing programme with separate urban and rural components supporting eligible households under their respective guidelines.",
     "benefit": "Eligible beneficiaries may receive housing support according to the PMAY Urban or PMAY Gramin guidelines.",
     "deliveredBy": "Ministry of Housing and Urban Affairs and Ministry of Rural Development, Government of India",
-    "eligibility": [{ "criteria": "Applicant", "condition": "Eligibility is determined under the applicable PMAY Urban or PMAY Gramin guidelines." }],
-    "documents": ["Aadhaar Card", "Income and household details", "Other documents required by the relevant component"],
+    "eligibility": [
+      {
+        "criteria": "Applicant",
+        "condition": "Eligibility is determined under the applicable PMAY Urban or PMAY Gramin guidelines."
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Income and household details",
+      "Other documents required by the relevant component"
+    ],
     "ineligibility": [],
-    "steps": ["Use the official portal for the relevant urban or rural component to review eligibility and application instructions."],
+    "steps": [
+      "Use the official portal for the relevant urban or rural component to review eligibility and application instructions."
+    ],
     "officialLink": "https://pmaymis.gov.in/",
     "officialLinks": [
-      { "label": "PMAY Urban", "url": "https://pmaymis.gov.in/" },
-      { "label": "PMAY Gramin (Rural)", "url": "https://pmayg.nic.in/" }
+      {
+        "label": "PMAY Urban",
+        "url": "https://pmaymis.gov.in/"
+      },
+      {
+        "label": "PMAY Gramin (Rural)",
+        "url": "https://pmayg.nic.in/"
+      }
     ],
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All"]
+    "categories": [
+      "All"
+    ]
   },
   {
     "_id": "offline-pmkisan",
@@ -170,14 +354,28 @@
     "description": "Central Sector scheme providing income support to eligible landholding farmer families.",
     "benefit": "Eligible farmer families receive income support by direct benefit transfer under scheme rules.",
     "deliveredBy": "Ministry of Agriculture & Farmers Welfare, Government of India",
-    "eligibility": [{ "criteria": "Applicant", "condition": "Landholding farmer families may check scheme eligibility and exclusions on the official portal." }],
-    "documents": ["Aadhaar Card", "Land records", "Bank account details"],
+    "eligibility": [
+      {
+        "criteria": "Applicant",
+        "condition": "Landholding farmer families may check scheme eligibility and exclusions on the official portal."
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Land records",
+      "Bank account details"
+    ],
     "ineligibility": [],
-    "steps": ["Register and complete e-KYC through the official portal or an authorized service centre."],
+    "steps": [
+      "Register and complete e-KYC through the official portal or an authorized service centre."
+    ],
     "officialLink": "https://pmkisan.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "All"]
+    "categories": [
+      "Farmer",
+      "All"
+    ]
   },
   {
     "_id": "offline-pmjjby",
@@ -186,14 +384,26 @@
     "description": "Government-backed renewable life insurance scheme offered through participating banks and post offices.",
     "benefit": "Provides life insurance cover to enrolled members subject to the scheme terms and conditions.",
     "deliveredBy": "Department of Financial Services, Ministry of Finance, Government of India",
-    "eligibility": [{ "criteria": "Age", "condition": "Eligible bank or post office account holders aged 18 to 50 may enroll, subject to scheme rules." }],
-    "documents": ["Savings bank or post office account details", "Consent for auto-debit"],
+    "eligibility": [
+      {
+        "criteria": "Age",
+        "condition": "Eligible bank or post office account holders aged 18 to 50 may enroll, subject to scheme rules."
+      }
+    ],
+    "documents": [
+      "Savings bank or post office account details",
+      "Consent for auto-debit"
+    ],
     "ineligibility": [],
-    "steps": ["Enroll through a participating bank, post office, or its approved digital channel."],
+    "steps": [
+      "Enroll through a participating bank, post office, or its approved digital channel."
+    ],
     "officialLink": "https://jansuraksha.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All"]
+    "categories": [
+      "All"
+    ]
   },
   {
     "_id": "offline-pmsby",
@@ -202,14 +412,26 @@
     "description": "Government-backed renewable accident insurance scheme available through participating banks and post offices.",
     "benefit": "Provides accident-related insurance cover to enrolled members subject to scheme terms and conditions.",
     "deliveredBy": "Department of Financial Services, Ministry of Finance, Government of India",
-    "eligibility": [{ "criteria": "Age", "condition": "Eligible bank or post office account holders aged 18 to 70 may enroll, subject to scheme rules." }],
-    "documents": ["Savings bank or post office account details", "Consent for auto-debit"],
+    "eligibility": [
+      {
+        "criteria": "Age",
+        "condition": "Eligible bank or post office account holders aged 18 to 70 may enroll, subject to scheme rules."
+      }
+    ],
+    "documents": [
+      "Savings bank or post office account details",
+      "Consent for auto-debit"
+    ],
     "ineligibility": [],
-    "steps": ["Enroll through a participating bank, post office, or its approved digital channel."],
+    "steps": [
+      "Enroll through a participating bank, post office, or its approved digital channel."
+    ],
     "officialLink": "https://jansuraksha.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All"]
+    "categories": [
+      "All"
+    ]
   },
   {
     "_id": "offline-apy",
@@ -218,14 +440,27 @@
     "description": "Voluntary pension scheme for eligible subscribers, administered through banks and other authorized channels.",
     "benefit": "Offers a minimum monthly pension based on the subscriber's contribution and selected pension amount, subject to scheme rules.",
     "deliveredBy": "Pension Fund Regulatory and Development Authority through participating banks",
-    "eligibility": [{ "criteria": "Age", "condition": "Indian citizens aged 18 to 40 can join, subject to current scheme rules." }],
-    "documents": ["Savings bank account details", "Aadhaar and mobile number for account linkage"],
+    "eligibility": [
+      {
+        "criteria": "Age",
+        "condition": "Indian citizens aged 18 to 40 can join, subject to current scheme rules."
+      }
+    ],
+    "documents": [
+      "Savings bank account details",
+      "Aadhaar and mobile number for account linkage"
+    ],
     "ineligibility": [],
-    "steps": ["Contact a participating bank or use its approved digital channel to enroll."],
+    "steps": [
+      "Contact a participating bank or use its approved digital channel to enroll."
+    ],
     "officialLink": "https://www.npscra.nsdl.co.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Worker", "All"]
+    "categories": [
+      "Worker",
+      "All"
+    ]
   },
   {
     "_id": "offline-pm-viksit-bharat-rozgar",
@@ -234,18 +469,37 @@
     "description": "Employment-linked incentive programme administered through EPFO to encourage formal job creation and support eligible employees and employers.",
     "benefit": "Eligible employees and employers may receive incentives under the programme, subject to official conditions.",
     "deliveredBy": "Ministry of Labour and Employment and Employees' Provident Fund Organisation, Government of India",
-    "eligibility": [{ "criteria": "Applicant", "condition": "Eligibility depends on employee and employer conditions published on the official portals." }],
-    "documents": ["Aadhaar-linked Universal Account Number (UAN)", "Bank account details linked with Aadhaar"],
+    "eligibility": [
+      {
+        "criteria": "Applicant",
+        "condition": "Eligibility depends on employee and employer conditions published on the official portals."
+      }
+    ],
+    "documents": [
+      "Aadhaar-linked Universal Account Number (UAN)",
+      "Bank account details linked with Aadhaar"
+    ],
     "ineligibility": [],
-    "steps": ["Review the scheme rules and registration instructions on either official portal."],
+    "steps": [
+      "Review the scheme rules and registration instructions on either official portal."
+    ],
     "officialLink": "https://pmvbry.epfindia.gov.in/",
     "officialLinks": [
-      { "label": "EPFO PM-VBRY Portal", "url": "https://pmvbry.epfindia.gov.in/" },
-      { "label": "Labour Ministry PM-VBRY Portal", "url": "https://pmvbry.labour.gov.in/" }
+      {
+        "label": "EPFO PM-VBRY Portal",
+        "url": "https://pmvbry.epfindia.gov.in/"
+      },
+      {
+        "label": "Labour Ministry PM-VBRY Portal",
+        "url": "https://pmvbry.labour.gov.in/"
+      }
     ],
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Worker", "All"]
+    "categories": [
+      "Worker",
+      "All"
+    ]
   },
   {
     "_id": "offline-mission-shakti",
@@ -254,18 +508,46 @@
     "description": "Integrated programme for women's safety, security, and empowerment through Sambal and Samarthya interventions, including One Stop Centres (Sakhi), Women Helpline 181, BBBP, working women hostels, and rehabilitation support.",
     "benefit": "Access to helpline, emergency, counselling, shelter, rehabilitation, hostel, livelihood, and empowerment services under the applicable Mission Shakti components.",
     "deliveredBy": "Ministry of Women & Child Development, Government of India",
-    "eligibility": [{ "criteria": "Beneficiary", "condition": "Women and girls needing safety, emergency, counselling, shelter, rehabilitation, or empowerment services." }],
-    "documents": ["Aadhaar or identity proof", "Case or service-specific documents requested by the implementing agency"],
-    "ineligibility": ["Component-specific residence, age, occupation, or documentation conditions not met"],
-    "steps": ["Call Women Helpline 181 or contact the nearest One Stop Centre / Sakhi", "Approach the District Mission Shakti or Women & Child Development office", "Submit required documents and complete the component-specific assessment"],
+    "eligibility": [
+      {
+        "criteria": "Beneficiary",
+        "condition": "Women and girls needing safety, emergency, counselling, shelter, rehabilitation, or empowerment services."
+      }
+    ],
+    "documents": [
+      "Aadhaar or identity proof",
+      "Case or service-specific documents requested by the implementing agency"
+    ],
+    "ineligibility": [
+      "Component-specific residence, age, occupation, or documentation conditions not met"
+    ],
+    "steps": [
+      "Call Women Helpline 181 or contact the nearest One Stop Centre / Sakhi",
+      "Approach the District Mission Shakti or Women & Child Development office",
+      "Submit required documents and complete the component-specific assessment"
+    ],
     "officialLink": "https://wcd.gov.in/schemes/mission-shakti/",
     "officialLinks": [
-      { "label": "Mission Shakti", "url": "https://wcd.gov.in/schemes/mission-shakti/" },
-      { "label": "Sambal Components", "url": "https://wcd.gov.in/schemes/mission-shakti/sambal/" }
+      {
+        "label": "Mission Shakti",
+        "url": "https://wcd.gov.in/schemes/mission-shakti/"
+      },
+      {
+        "label": "Sambal Components",
+        "url": "https://wcd.gov.in/schemes/mission-shakti/sambal/"
+      }
     ],
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Women", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-mission-vatsalya",
@@ -274,18 +556,48 @@
     "description": "Central child protection programme supporting vulnerable children through institutional and non-institutional care, foster care, adoption support, rehabilitation, sponsorship, and Child Helpline 1098.",
     "benefit": "Children in need of care and protection may receive counselling, sponsorship, foster or institutional care, rehabilitation, and protection services.",
     "deliveredBy": "Ministry of Women & Child Development and State Child Protection Services",
-    "eligibility": [{ "criteria": "Beneficiary", "condition": "Children in need of care and protection and eligible foster or sponsoring families." }],
-    "documents": ["Child identity and family documents", "Child welfare or district child protection case documents", "Case-specific proof"],
-    "ineligibility": ["Applicants must meet component-specific care, sponsorship, foster care, or adoption conditions"],
-    "steps": ["Call Child Helpline 1098 or contact the nearest Child Welfare Committee", "Request assessment and referral to an applicable Mission Vatsalya service", "Complete verification and follow the care or rehabilitation plan"],
+    "eligibility": [
+      {
+        "criteria": "Beneficiary",
+        "condition": "Children in need of care and protection and eligible foster or sponsoring families."
+      }
+    ],
+    "documents": [
+      "Child identity and family documents",
+      "Child welfare or district child protection case documents",
+      "Case-specific proof"
+    ],
+    "ineligibility": [
+      "Applicants must meet component-specific care, sponsorship, foster care, or adoption conditions"
+    ],
+    "steps": [
+      "Call Child Helpline 1098 or contact the nearest Child Welfare Committee",
+      "Request assessment and referral to an applicable Mission Vatsalya service",
+      "Complete verification and follow the care or rehabilitation plan"
+    ],
     "officialLink": "https://wcd.gov.in/schemes/mission-vatsalya/",
     "officialLinks": [
-      { "label": "Mission Vatsalya", "url": "https://wcd.gov.in/schemes/mission-vatsalya/" },
-      { "label": "Child Helpline 1098", "url": "https://1098childline.in/" }
+      {
+        "label": "Mission Vatsalya",
+        "url": "https://wcd.gov.in/schemes/mission-vatsalya/"
+      },
+      {
+        "label": "Child Helpline 1098",
+        "url": "https://1098childline.in/"
+      }
     ],
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Student", "Women", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Student",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-stand-up-india",
@@ -295,16 +607,41 @@
     "benefit": "Composite bank loans from ₹10 lakh to ₹1 crore for eligible greenfield enterprises, subject to project approval and bank terms. The scheme has been extended through March 31, 2031.",
     "deliveredBy": "Small Industries Development Bank of India through scheduled commercial banks",
     "eligibility": [
-      { "criteria": "Applicant", "condition": "At least 51% ownership and management by an eligible woman or SC/ST entrepreneur." },
-      { "criteria": "Enterprise", "condition": "First-time greenfield enterprise in manufacturing, services, trading, or eligible allied activity." }
+      {
+        "criteria": "Applicant",
+        "condition": "At least 51% ownership and management by an eligible woman or SC/ST entrepreneur."
+      },
+      {
+        "criteria": "Enterprise",
+        "condition": "First-time greenfield enterprise in manufacturing, services, trading, or eligible allied activity."
+      }
     ],
-    "documents": ["Aadhaar and identity proof", "Caste or category certificate where applicable", "Business project report", "Bank and enterprise documents"],
-    "ineligibility": ["Existing non-greenfield businesses", "Applications not meeting 51% eligible-owner and first-time-enterprise conditions"],
-    "steps": ["Prepare a project report for a qualifying greenfield enterprise", "Register on the Stand-Up India portal and connect with a participating bank", "Submit documents for bank appraisal and sanction"],
+    "documents": [
+      "Aadhaar and identity proof",
+      "Caste or category certificate where applicable",
+      "Business project report",
+      "Bank and enterprise documents"
+    ],
+    "ineligibility": [
+      "Existing non-greenfield businesses",
+      "Applications not meeting 51% eligible-owner and first-time-enterprise conditions"
+    ],
+    "steps": [
+      "Prepare a project report for a qualifying greenfield enterprise",
+      "Register on the Stand-Up India portal and connect with a participating bank",
+      "Submit documents for bank appraisal and sanction"
+    ],
     "officialLink": "https://www.standupmitra.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Women", "SC", "ST", "Worker", "Artisan", "All"]
+    "categories": [
+      "Women",
+      "SC",
+      "ST",
+      "Worker",
+      "Artisan",
+      "All"
+    ]
   },
   {
     "_id": "offline-pm-svanidhi",
@@ -314,16 +651,41 @@
     "benefit": "Collateral-free working capital loans with digital-payment incentives under PM SVANidhi rules.",
     "deliveredBy": "Ministry of Housing and Urban Affairs",
     "eligibility": [
-      { "criteria": "Occupation", "condition": "Vendor holding a ULB identity card or included in the ULB vendor survey." },
-      { "criteria": "Registration", "condition": "Vendor must register through the official PM SVANidhi process." }
+      {
+        "criteria": "Occupation",
+        "condition": "Vendor holding a ULB identity card or included in the ULB vendor survey."
+      },
+      {
+        "criteria": "Registration",
+        "condition": "Vendor must register through the official PM SVANidhi process."
+      }
     ],
-    "documents": ["Aadhaar Card", "ULB vendor identity or survey certificate", "Bank account details"],
-    "ineligibility": ["Vendors not covered by ULB identity or survey records"],
-    "steps": ["Register on the PM SVANidhi portal or through a CSC/ULB helpdesk", "Apply through a participating lending institution", "Use the loan and claim eligible digital-payment incentives"],
+    "documents": [
+      "Aadhaar Card",
+      "ULB vendor identity or survey certificate",
+      "Bank account details"
+    ],
+    "ineligibility": [
+      "Vendors not covered by ULB identity or survey records"
+    ],
+    "steps": [
+      "Register on the PM SVANidhi portal or through a CSC/ULB helpdesk",
+      "Apply through a participating lending institution",
+      "Use the loan and claim eligible digital-payment incentives"
+    ],
     "officialLink": "https://pmsvanidhi.mohua.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Worker", "Women", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Worker",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-jal-jeevan",
@@ -332,14 +694,38 @@
     "description": "National mission providing safe drinking water through household tap connections in rural areas.",
     "benefit": "Household tap connection infrastructure and potable water service support.",
     "deliveredBy": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti",
-    "eligibility": [{ "criteria": "Beneficiary", "condition": "Rural households in participating states and union territories under village implementation plans." }],
-    "documents": ["Household and village records", "Identity proof if requested locally"],
-    "ineligibility": ["Coverage determined by approved village and state plans"],
-    "steps": ["Contact the Gram Panchayat or village water committee", "Verify coverage in the local functional tap connection plan", "Apply through the local implementation channel"],
+    "eligibility": [
+      {
+        "criteria": "Beneficiary",
+        "condition": "Rural households in participating states and union territories under village implementation plans."
+      }
+    ],
+    "documents": [
+      "Household and village records",
+      "Identity proof if requested locally"
+    ],
+    "ineligibility": [
+      "Coverage determined by approved village and state plans"
+    ],
+    "steps": [
+      "Contact the Gram Panchayat or village water committee",
+      "Verify coverage in the local functional tap connection plan",
+      "Apply through the local implementation channel"
+    ],
     "officialLink": "https://jaljeevanmission.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "Worker", "Women", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Farmer",
+      "Worker",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-pm-kusum",
@@ -349,16 +735,41 @@
     "benefit": "Central and state support for eligible off-grid solar pumps and solar plants under applicable components.",
     "deliveredBy": "Ministry of New and Renewable Energy and State Renewable Energy Departments",
     "eligibility": [
-      { "criteria": "Beneficiary", "condition": "Eligible individual farmers or farmer groups under the relevant PM-KUSUM component." },
-      { "criteria": "Project", "condition": "Project must meet component, capacity, land, and DISCOM requirements." }
+      {
+        "criteria": "Beneficiary",
+        "condition": "Eligible individual farmers or farmer groups under the relevant PM-KUSUM component."
+      },
+      {
+        "criteria": "Project",
+        "condition": "Project must meet component, capacity, land, and DISCOM requirements."
+      }
     ],
-    "documents": ["Aadhaar Card", "Land documents", "Electricity consumer number", "Bank account details"],
-    "ineligibility": ["Projects outside capacity or component eligibility"],
-    "steps": ["Review state/component rules", "Apply through the state or DISCOM portal", "Complete technical verification and installation"],
+    "documents": [
+      "Aadhaar Card",
+      "Land documents",
+      "Electricity consumer number",
+      "Bank account details"
+    ],
+    "ineligibility": [
+      "Projects outside capacity or component eligibility"
+    ],
+    "steps": [
+      "Review state/component rules",
+      "Apply through the state or DISCOM portal",
+      "Complete technical verification and installation"
+    ],
     "officialLink": "https://pmkusum.mnre.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Farmer",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-pm-sym",
@@ -368,17 +779,47 @@
     "benefit": "Assured ₹3,000 monthly pension after age 60 with regular contributions.",
     "deliveredBy": "Ministry of Labour and Employment",
     "eligibility": [
-      { "criteria": "Age", "condition": "18 to 40 years." },
-      { "criteria": "Occupation", "condition": "Unorganized worker earning ₹15,000 or less per month." },
-      { "criteria": "Exclusion", "condition": "Not an income-tax payer or EPFO, ESIC, or NPS member." }
+      {
+        "criteria": "Age",
+        "condition": "18 to 40 years."
+      },
+      {
+        "criteria": "Occupation",
+        "condition": "Unorganized worker earning ₹15,000 or less per month."
+      },
+      {
+        "criteria": "Exclusion",
+        "condition": "Not an income-tax payer or EPFO, ESIC, or NPS member."
+      }
     ],
-    "documents": ["Aadhaar Card", "Savings or Jan Dhan bank account", "Mobile number"],
-    "ineligibility": ["Income-tax payers", "EPFO, ESIC, or NPS subscribers", "Applicants outside age or income limits"],
-    "steps": ["Visit a CSC or maandhan portal", "Provide Aadhaar and bank details", "Complete enrolment and contribution setup"],
+    "documents": [
+      "Aadhaar Card",
+      "Savings or Jan Dhan bank account",
+      "Mobile number"
+    ],
+    "ineligibility": [
+      "Income-tax payers",
+      "EPFO, ESIC, or NPS subscribers",
+      "Applicants outside age or income limits"
+    ],
+    "steps": [
+      "Visit a CSC or maandhan portal",
+      "Provide Aadhaar and bank details",
+      "Complete enrolment and contribution setup"
+    ],
     "officialLink": "https://maandhan.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": 180000,
-    "categories": ["Worker", "Farmer", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Worker",
+      "Farmer",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-pm-ujjwala",
@@ -388,16 +829,42 @@
     "benefit": "Eligible women may receive an LPG connection and applicable targeted benefits.",
     "deliveredBy": "Ministry of Petroleum and Natural Gas through LPG distributors",
     "eligibility": [
-      { "criteria": "Applicant", "condition": "Adult woman from an eligible poor or low-income household." },
-      { "criteria": "Household", "condition": "Household must not already have an LPG connection and must meet active Ujjwala rules." }
+      {
+        "criteria": "Applicant",
+        "condition": "Adult woman from an eligible poor or low-income household."
+      },
+      {
+        "criteria": "Household",
+        "condition": "Household must not already have an LPG connection and must meet active Ujjwala rules."
+      }
     ],
-    "documents": ["Aadhaar Card", "Bank account", "Ration Card or beneficiary declaration", "Address proof"],
-    "ineligibility": ["Households already possessing an LPG connection"],
-    "steps": ["Apply through the official portal or LPG distributor", "Complete KYC and household verification", "Receive the connection after approval"],
+    "documents": [
+      "Aadhaar Card",
+      "Bank account",
+      "Ration Card or beneficiary declaration",
+      "Address proof"
+    ],
+    "ineligibility": [
+      "Households already possessing an LPG connection"
+    ],
+    "steps": [
+      "Apply through the official portal or LPG distributor",
+      "Complete KYC and household verification",
+      "Receive the connection after approval"
+    ],
     "officialLink": "https://www.pmuy.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Women", "Farmer", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Women",
+      "Farmer",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-pmfby",
@@ -407,16 +874,42 @@
     "benefit": "Crop cover with farmer premium capped by policy and subsidies subject to notification.",
     "deliveredBy": "Ministry of Agriculture & Farmers Welfare",
     "eligibility": [
-      { "criteria": "Farmers", "condition": "Loanee or non-loanee farmers growing notified crops in notified areas." },
-      { "criteria": "Enrollment", "condition": "Enrollment within the applicable seasonal deadline." }
+      {
+        "criteria": "Farmers",
+        "condition": "Loanee or non-loanee farmers growing notified crops in notified areas."
+      },
+      {
+        "criteria": "Enrollment",
+        "condition": "Enrollment within the applicable seasonal deadline."
+      }
     ],
-    "documents": ["Aadhaar Card", "Land or tenant record", "Bank account", "Sowing declaration"],
-    "ineligibility": ["Crops or areas not notified", "Applications after deadline"],
-    "steps": ["Check crop and area notifications", "Enroll through a bank, insurer, CSC, or portal", "Report losses within the insurer's reporting period"],
+    "documents": [
+      "Aadhaar Card",
+      "Land or tenant record",
+      "Bank account",
+      "Sowing declaration"
+    ],
+    "ineligibility": [
+      "Crops or areas not notified",
+      "Applications after deadline"
+    ],
+    "steps": [
+      "Check crop and area notifications",
+      "Enroll through a bank, insurer, CSC, or portal",
+      "Report losses within the insurer's reporting period"
+    ],
     "officialLink": "https://pmfby.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Farmer",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-sukanya",
@@ -426,16 +919,41 @@
     "benefit": "Government-notified interest and maturity benefits under active scheme rules.",
     "deliveredBy": "Department of Posts and participating banks",
     "eligibility": [
-      { "criteria": "Child", "condition": "Girl child below 10 years, subject to account limits." },
-      { "criteria": "Guardian", "condition": "Natural or legal guardian may open and operate the account." }
+      {
+        "criteria": "Child",
+        "condition": "Girl child below 10 years, subject to account limits."
+      },
+      {
+        "criteria": "Guardian",
+        "condition": "Natural or legal guardian may open and operate the account."
+      }
     ],
-    "documents": ["Girl child's birth certificate", "Guardian identity and address proof", "Initial deposit"],
-    "ineligibility": ["Account limits or guardian/KYC rules not met"],
-    "steps": ["Visit a post office or participating bank", "Submit documents and initial deposit", "Maintain and operate under scheme rules"],
+    "documents": [
+      "Girl child's birth certificate",
+      "Guardian identity and address proof",
+      "Initial deposit"
+    ],
+    "ineligibility": [
+      "Account limits or guardian/KYC rules not met"
+    ],
+    "steps": [
+      "Visit a post office or participating bank",
+      "Submit documents and initial deposit",
+      "Maintain and operate under scheme rules"
+    ],
     "officialLink": "https://www.india.gov.in/spotlight/sukanya-samriddhi-yojana",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Women", "Student", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Women",
+      "Student",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-pmegp",
@@ -445,17 +963,49 @@
     "benefit": "Margin-money subsidy against bank loans for eligible new manufacturing or service projects.",
     "deliveredBy": "KVIC through KVIB, DIC, and participating banks",
     "eligibility": [
-      { "criteria": "Age", "condition": "Applicant must be at least 18 years old." },
-      { "criteria": "Education", "condition": "VIII-pass is required for larger manufacturing or service projects as specified in PMEGP rules." },
-      { "criteria": "Enterprise", "condition": "A new eligible micro-enterprise only." }
+      {
+        "criteria": "Age",
+        "condition": "Applicant must be at least 18 years old."
+      },
+      {
+        "criteria": "Education",
+        "condition": "VIII-pass is required for larger manufacturing or service projects as specified in PMEGP rules."
+      },
+      {
+        "criteria": "Enterprise",
+        "condition": "A new eligible micro-enterprise only."
+      }
     ],
-    "documents": ["Aadhaar Card", "Education proof if applicable", "Caste certificate if applicable", "Project report", "Bank documents"],
-    "ineligibility": ["Existing units", "Ineligible or already subsidized projects"],
-    "steps": ["Prepare a project report", "Register on the PMEGP e-portal", "Attend EDP training and obtain bank sanction"],
+    "documents": [
+      "Aadhaar Card",
+      "Education proof if applicable",
+      "Caste certificate if applicable",
+      "Project report",
+      "Bank documents"
+    ],
+    "ineligibility": [
+      "Existing units",
+      "Ineligible or already subsidized projects"
+    ],
+    "steps": [
+      "Prepare a project report",
+      "Register on the PMEGP e-portal",
+      "Attend EDP training and obtain bank sanction"
+    ],
     "officialLink": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Worker", "Artisan", "Women", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Worker",
+      "Artisan",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-pmkvy",
@@ -465,16 +1015,43 @@
     "benefit": "Training, assessment, certification, and placement support through approved PMKVY centres.",
     "deliveredBy": "Ministry of Skill Development and Entrepreneurship",
     "eligibility": [
-      { "criteria": "Applicant", "condition": "Indian youth meeting course age and qualification prerequisites." },
-      { "criteria": "Course", "condition": "Enrollment in an approved PMKVY job role." }
+      {
+        "criteria": "Applicant",
+        "condition": "Indian youth meeting course age and qualification prerequisites."
+      },
+      {
+        "criteria": "Course",
+        "condition": "Enrollment in an approved PMKVY job role."
+      }
     ],
-    "documents": ["Aadhaar Card", "Bank account", "Education or prior-learning documents", "Photograph"],
-    "ineligibility": ["Applicants not meeting approved job-role eligibility"],
-    "steps": ["Find an approved PMKVY course", "Register with Aadhaar and education details", "Complete training and assessment"],
+    "documents": [
+      "Aadhaar Card",
+      "Bank account",
+      "Education or prior-learning documents",
+      "Photograph"
+    ],
+    "ineligibility": [
+      "Applicants not meeting approved job-role eligibility"
+    ],
+    "steps": [
+      "Find an approved PMKVY course",
+      "Register with Aadhaar and education details",
+      "Complete training and assessment"
+    ],
     "officialLink": "https://www.pmkvyofficial.org/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Student", "Worker", "Women", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Student",
+      "Worker",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-swachh-bharat",
@@ -484,16 +1061,43 @@
     "benefit": "Household and community sanitation support under applicable rural or urban rules.",
     "deliveredBy": "Central ministries and State/Local Governments",
     "eligibility": [
-      { "criteria": "Household", "condition": "Eligible rural or urban household without a functional sanitation facility." },
-      { "criteria": "Local verification", "condition": "The household must be identified through the local survey or application process." }
+      {
+        "criteria": "Household",
+        "condition": "Eligible rural or urban household without a functional sanitation facility."
+      },
+      {
+        "criteria": "Local verification",
+        "condition": "The household must be identified through the local survey or application process."
+      }
     ],
-    "documents": ["Aadhaar or household identity", "Bank account", "Local verification records"],
-    "ineligibility": ["Households with functional toilets", "Unverified applications"],
-    "steps": ["Register through the Gram Panchayat or ULB", "Complete field verification", "Submit completion and geo-tag records where required"],
+    "documents": [
+      "Aadhaar or household identity",
+      "Bank account",
+      "Local verification records"
+    ],
+    "ineligibility": [
+      "Households with functional toilets",
+      "Unverified applications"
+    ],
+    "steps": [
+      "Register through the Gram Panchayat or ULB",
+      "Complete field verification",
+      "Submit completion and geo-tag records where required"
+    ],
     "officialLink": "https://swachhbharatmission.ddws.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "Worker", "Women", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Farmer",
+      "Worker",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-jsy",
@@ -503,16 +1107,44 @@
     "benefit": "Cash assistance for eligible institutional deliveries under state and JSY benefit rules.",
     "deliveredBy": "Ministry of Health & Family Welfare through State NHM units",
     "eligibility": [
-      { "criteria": "Pregnancy", "condition": "Pregnant woman delivering at an accredited public or designated private facility." },
-      { "criteria": "Category", "condition": "Eligibility and assistance vary by age, delivery, category, residence, and state rules." }
+      {
+        "criteria": "Pregnancy",
+        "condition": "Pregnant woman delivering at an accredited public or designated private facility."
+      },
+      {
+        "criteria": "Category",
+        "condition": "Eligibility and assistance vary by age, delivery, category, residence, and state rules."
+      }
     ],
-    "documents": ["MCP Card", "Identity proof", "Bank or post office account", "Institutional delivery documents"],
-    "ineligibility": ["Deliveries outside eligible institutions", "Benefit exclusions under applicable state rules"],
-    "steps": ["Register pregnancy at a health facility or Anganwadi", "Complete antenatal care", "Deliver at an accredited facility and submit documents"],
+    "documents": [
+      "MCP Card",
+      "Identity proof",
+      "Bank or post office account",
+      "Institutional delivery documents"
+    ],
+    "ineligibility": [
+      "Deliveries outside eligible institutions",
+      "Benefit exclusions under applicable state rules"
+    ],
+    "steps": [
+      "Register pregnancy at a health facility or Anganwadi",
+      "Complete antenatal care",
+      "Deliver at an accredited facility and submit documents"
+    ],
     "officialLink": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=841&lid=270",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Women", "SC", "ST", "BC", "OC", "Minority", "Farmer", "Worker", "All"]
+    "categories": [
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Farmer",
+      "Worker",
+      "All"
+    ]
   },
   {
     "_id": "offline-nsap",
@@ -522,16 +1154,43 @@
     "benefit": "Central pension assistance plus applicable state top-ups under NSAP components.",
     "deliveredBy": "Ministry of Rural Development and State Social Welfare Departments",
     "eligibility": [
-      { "criteria": "Category", "condition": "Applicant must qualify for an elderly, widow, or disability pension component." },
-      { "criteria": "Age and income", "condition": "Age, poverty, residence, and income criteria apply by component." }
+      {
+        "criteria": "Category",
+        "condition": "Applicant must qualify for an elderly, widow, or disability pension component."
+      },
+      {
+        "criteria": "Age and income",
+        "condition": "Age, poverty, residence, and income criteria apply by component."
+      }
     ],
-    "documents": ["Aadhaar Card", "Age or family certificate", "Income or poverty certificate", "Disability certificate if applicable", "Bank account"],
-    "ineligibility": ["Applicants outside component-specific age, poverty, residence, or disability rules"],
-    "steps": ["Apply through the Panchayat, municipality, or Social Welfare Department", "Submit category and age/income documents", "Complete verification and DBT linkage"],
+    "documents": [
+      "Aadhaar Card",
+      "Age or family certificate",
+      "Income or poverty certificate",
+      "Disability certificate if applicable",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Applicants outside component-specific age, poverty, residence, or disability rules"
+    ],
+    "steps": [
+      "Apply through the Panchayat, municipality, or Social Welfare Department",
+      "Submit category and age/income documents",
+      "Complete verification and DBT linkage"
+    ],
     "officialLink": "https://nsap.nic.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Senior Citizen", "Women", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Senior Citizen",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-deepam",
@@ -541,16 +1200,43 @@
     "benefit": "Three free domestic LPG cylinder refills every year to eligible households, subject to active connection and state rules.",
     "deliveredBy": "Government of Andhra Pradesh",
     "eligibility": [
-      { "criteria": "Residency", "condition": "Resident household of Andhra Pradesh." },
-      { "criteria": "Household", "condition": "Active domestic LPG connection and qualifying beneficiary status." }
+      {
+        "criteria": "Residency",
+        "condition": "Resident household of Andhra Pradesh."
+      },
+      {
+        "criteria": "Household",
+        "condition": "Active domestic LPG connection and qualifying beneficiary status."
+      }
     ],
-    "documents": ["Aadhaar Card", "LPG consumer number", "Rice Card or beneficiary record", "Bank account"],
-    "ineligibility": ["Households outside beneficiary lists"],
-    "steps": ["Verify beneficiary status at the local Sachivalayam", "Ensure Aadhaar and bank linkage", "Receive eligible refills under the notified schedule"],
+    "documents": [
+      "Aadhaar Card",
+      "LPG consumer number",
+      "Rice Card or beneficiary record",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Households outside beneficiary lists"
+    ],
+    "steps": [
+      "Verify beneficiary status at the local Sachivalayam",
+      "Ensure Aadhaar and bank linkage",
+      "Receive eligible refills under the notified schedule"
+    ],
     "officialLink": "https://apcivilsupplies.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Women", "Farmer", "Worker", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Women",
+      "Farmer",
+      "Worker",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-stree-shakti",
@@ -559,14 +1245,36 @@
     "description": "Andhra Pradesh zero-fare travel scheme for eligible women and transgender passengers on specified APSRTC buses.",
     "benefit": "Free travel on eligible APSRTC bus services subject to route and identity rules.",
     "deliveredBy": "Andhra Pradesh State Road Transport Corporation",
-    "eligibility": [{ "criteria": "Resident", "condition": "Resident woman, girl, or transgender person of Andhra Pradesh traveling on an eligible APSRTC service." }],
-    "documents": ["Aadhaar or approved government identity proof"],
-    "ineligibility": ["Passengers outside eligible identity or route rules"],
-    "steps": ["Carry approved identity proof", "Board an eligible APSRTC service", "Show the pass or identity credential if required"],
+    "eligibility": [
+      {
+        "criteria": "Resident",
+        "condition": "Resident woman, girl, or transgender person of Andhra Pradesh traveling on an eligible APSRTC service."
+      }
+    ],
+    "documents": [
+      "Aadhaar or approved government identity proof"
+    ],
+    "ineligibility": [
+      "Passengers outside eligible identity or route rules"
+    ],
+    "steps": [
+      "Carry approved identity proof",
+      "Board an eligible APSRTC service",
+      "Show the pass or identity credential if required"
+    ],
     "officialLink": "https://www.apsrtconline.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Women", "Student", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Women",
+      "Student",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-p4",
@@ -575,14 +1283,40 @@
     "description": "Public-Private-People Partnership programme identifying poor households and linking them to targeted welfare and livelihood support.",
     "benefit": "Household-specific support through government, mentor, and community partnerships.",
     "deliveredBy": "Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "Household", "condition": "Households identified through the P4 poverty assessment process." }],
-    "documents": ["Aadhaar Card", "Rice Card or household record", "Income and livelihood records"],
-    "ineligibility": ["Households not included in the active P4 target list"],
-    "steps": ["Participate in local P4 household assessment", "Complete mentor mapping", "Track referrals through the local implementation mechanism"],
+    "eligibility": [
+      {
+        "criteria": "Household",
+        "condition": "Households identified through the P4 poverty assessment process."
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Rice Card or household record",
+      "Income and livelihood records"
+    ],
+    "ineligibility": [
+      "Households not included in the active P4 target list"
+    ],
+    "steps": [
+      "Participate in local P4 household assessment",
+      "Complete mentor mapping",
+      "Track referrals through the local implementation mechanism"
+    ],
     "officialLink": "https://zeropovertyp4.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "Worker", "Women", "SC", "ST", "BC", "OC", "Minority", "Senior Citizen", "All"]
+    "categories": [
+      "Farmer",
+      "Worker",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Senior Citizen",
+      "All"
+    ]
   },
   {
     "_id": "offline-jnanabhumi",
@@ -592,16 +1326,42 @@
     "benefit": "Tuition fee reimbursement and maintenance fee assistance subject to category and course rules.",
     "deliveredBy": "Andhra Pradesh Welfare Departments",
     "eligibility": [
-      { "criteria": "Residency", "condition": "Student resident of Andhra Pradesh." },
-      { "criteria": "Category and course", "condition": "Eligible category, recognized course, income limit, and required attendance." }
+      {
+        "criteria": "Residency",
+        "condition": "Student resident of Andhra Pradesh."
+      },
+      {
+        "criteria": "Category and course",
+        "condition": "Eligible category, recognized course, income limit, and required attendance."
+      }
     ],
-    "documents": ["Aadhaar Card", "Caste and income certificates", "Previous marks", "Admission and bonafide certificates", "Bank account"],
-    "ineligibility": ["Management/NRI quota, excluded course mode, or income/attendance limits not met"],
-    "steps": ["Register on Jnanabhumi", "Submit course and welfare documents", "Complete college and welfare verification"],
+    "documents": [
+      "Aadhaar Card",
+      "Caste and income certificates",
+      "Previous marks",
+      "Admission and bonafide certificates",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Management/NRI quota, excluded course mode, or income/attendance limits not met"
+    ],
+    "steps": [
+      "Register on Jnanabhumi",
+      "Submit course and welfare documents",
+      "Complete college and welfare verification"
+    ],
     "officialLink": "https://jnanabhumi.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": 250000,
-    "categories": ["Student", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Student",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-vidya-mitra",
@@ -610,14 +1370,37 @@
     "description": "Support supplying eligible government school students with learning kits and related materials.",
     "benefit": "School kits, learning materials, and applicable supplies under state distribution schedules.",
     "deliveredBy": "Department of School Education, Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "Student", "condition": "Student enrolled in a covered government or aided school." }],
-    "documents": ["Student UDISE/ID record", "Aadhaar Card", "Parent or guardian proof if required"],
-    "ineligibility": ["Students outside covered classes or schools"],
-    "steps": ["Maintain enrollment and UDISE details", "Confirm inclusion in the distribution list", "Collect kits through the school"],
+    "eligibility": [
+      {
+        "criteria": "Student",
+        "condition": "Student enrolled in a covered government or aided school."
+      }
+    ],
+    "documents": [
+      "Student UDISE/ID record",
+      "Aadhaar Card",
+      "Parent or guardian proof if required"
+    ],
+    "ineligibility": [
+      "Students outside covered classes or schools"
+    ],
+    "steps": [
+      "Maintain enrollment and UDISE details",
+      "Confirm inclusion in the distribution list",
+      "Collect kits through the school"
+    ],
     "officialLink": "https://apscert.org/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Student", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Student",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-ntr-vidya-lakshmi",
@@ -627,16 +1410,42 @@
     "benefit": "Guidance and state-supported education-loan assistance subject to admission and lender rules.",
     "deliveredBy": "Government of Andhra Pradesh and participating banks",
     "eligibility": [
-      { "criteria": "Student", "condition": "Resident student admitted to an eligible higher-education course." },
-      { "criteria": "Admission", "condition": "Valid recognized admission or assistance approval." }
+      {
+        "criteria": "Student",
+        "condition": "Resident student admitted to an eligible higher-education course."
+      },
+      {
+        "criteria": "Admission",
+        "condition": "Valid recognized admission or assistance approval."
+      }
     ],
-    "documents": ["Aadhaar Card", "Admission letter", "Academic records", "Income certificate", "Bank account"],
-    "ineligibility": ["Unrecognized courses or applicants outside assistance rules"],
-    "steps": ["Apply through the designated state education or bank channel", "Submit admission and income records", "Complete bank appraisal"],
+    "documents": [
+      "Aadhaar Card",
+      "Admission letter",
+      "Academic records",
+      "Income certificate",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Unrecognized courses or applicants outside assistance rules"
+    ],
+    "steps": [
+      "Apply through the designated state education or bank channel",
+      "Submit admission and income records",
+      "Complete bank appraisal"
+    ],
     "officialLink": "https://vidyalakshmi.co.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Student", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Student",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-videshi-vidya",
@@ -646,16 +1455,43 @@
     "benefit": "Financial assistance for tuition and approved overseas-study costs under the state notification.",
     "deliveredBy": "Andhra Pradesh Higher Education Department",
     "eligibility": [
-      { "criteria": "Residency", "condition": "Applicant meets Andhra Pradesh residency and category/income eligibility." },
-      { "criteria": "Admission", "condition": "Admission to a qualifying recognized foreign university/course." }
+      {
+        "criteria": "Residency",
+        "condition": "Applicant meets Andhra Pradesh residency and category/income eligibility."
+      },
+      {
+        "criteria": "Admission",
+        "condition": "Admission to a qualifying recognized foreign university/course."
+      }
     ],
-    "documents": ["Aadhaar and residence proof", "Admission offer", "University evidence", "Income/caste certificates", "Bank account", "Passport"],
-    "ineligibility": ["Universities or courses outside the notified eligibility"],
-    "steps": ["Confirm course and university eligibility", "Apply through Jnanabhumi or the higher education channel", "Submit international admission documents"],
+    "documents": [
+      "Aadhaar and residence proof",
+      "Admission offer",
+      "University evidence",
+      "Income/caste certificates",
+      "Bank account",
+      "Passport"
+    ],
+    "ineligibility": [
+      "Universities or courses outside the notified eligibility"
+    ],
+    "steps": [
+      "Confirm course and university eligibility",
+      "Apply through Jnanabhumi or the higher education channel",
+      "Submit international admission documents"
+    ],
     "officialLink": "https://jnanabhumi.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": 800000,
-    "categories": ["Student", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Student",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-bharati",
@@ -665,16 +1501,37 @@
     "benefit": "Category-specific education assistance under the active Andhra Pradesh notification.",
     "deliveredBy": "Andhra Pradesh Brahmin Welfare Board",
     "eligibility": [
-      { "criteria": "Category", "condition": "Eligible Brahmin community recognized under state welfare rules." },
-      { "criteria": "Residency and study", "condition": "Resident of Andhra Pradesh in an eligible course or level." }
+      {
+        "criteria": "Category",
+        "condition": "Eligible Brahmin community recognized under state welfare rules."
+      },
+      {
+        "criteria": "Residency and study",
+        "condition": "Resident of Andhra Pradesh in an eligible course or level."
+      }
     ],
-    "documents": ["Aadhaar Card", "Community and income certificates", "Admission and marks certificates", "Bank account"],
-    "ineligibility": ["Applicants outside recognized category, residency, income, or course conditions"],
-    "steps": ["Apply through the Brahmin Welfare Board channel", "Submit identity and education documents", "Complete verification"],
+    "documents": [
+      "Aadhaar Card",
+      "Community and income certificates",
+      "Admission and marks certificates",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Applicants outside recognized category, residency, income, or course conditions"
+    ],
+    "steps": [
+      "Apply through the Brahmin Welfare Board channel",
+      "Submit identity and education documents",
+      "Complete verification"
+    ],
     "officialLink": "https://apbrahminwelfare.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Student", "OC", "All"]
+    "categories": [
+      "Student",
+      "OC",
+      "All"
+    ]
   },
   {
     "_id": "offline-veda-vyasa",
@@ -684,16 +1541,37 @@
     "benefit": "Stipend or education support for eligible Vedic students under state sanction.",
     "deliveredBy": "Andhra Pradesh Brahmin Welfare Board",
     "eligibility": [
-      { "criteria": "Category", "condition": "Eligible Brahmin student admitted to a recognized Vedic institution." },
-      { "criteria": "Residency", "condition": "Resident of Andhra Pradesh." }
+      {
+        "criteria": "Category",
+        "condition": "Eligible Brahmin student admitted to a recognized Vedic institution."
+      },
+      {
+        "criteria": "Residency",
+        "condition": "Resident of Andhra Pradesh."
+      }
     ],
-    "documents": ["Aadhaar Card", "Community and income certificates", "Vedic institution admission proof", "Bank account"],
-    "ineligibility": ["Institutions or applicants outside approved criteria"],
-    "steps": ["Apply through the Brahmin Welfare Board", "Submit institution and identity documents", "Complete verification"],
+    "documents": [
+      "Aadhaar Card",
+      "Community and income certificates",
+      "Vedic institution admission proof",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Institutions or applicants outside approved criteria"
+    ],
+    "steps": [
+      "Apply through the Brahmin Welfare Board",
+      "Submit institution and identity documents",
+      "Complete verification"
+    ],
     "officialLink": "https://apbrahminwelfare.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Student", "OC", "All"]
+    "categories": [
+      "Student",
+      "OC",
+      "All"
+    ]
   },
   {
     "_id": "offline-ntr-jala-siri",
@@ -703,16 +1581,41 @@
     "benefit": "State assistance for approved borewell drilling and pump-set installation.",
     "deliveredBy": "Department of Agriculture/Horticulture and District Irrigation Authorities",
     "eligibility": [
-      { "criteria": "Applicant", "condition": "Eligible small or marginal farmer or agricultural household." },
-      { "criteria": "Land and water", "condition": "Valid cultivable land and groundwater feasibility." }
+      {
+        "criteria": "Applicant",
+        "condition": "Eligible small or marginal farmer or agricultural household."
+      },
+      {
+        "criteria": "Land and water",
+        "condition": "Valid cultivable land and groundwater feasibility."
+      }
     ],
-    "documents": ["Aadhaar Card", "Pattadar Passbook or land record", "Farmer Registry/e-Crop record", "Bank account"],
-    "ineligibility": ["Land or groundwater outside approved feasibility limits"],
-    "steps": ["Apply through Rythu Seva Kendra", "Complete feasibility approval", "Install and undergo verification"],
+    "documents": [
+      "Aadhaar Card",
+      "Pattadar Passbook or land record",
+      "Farmer Registry/e-Crop record",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Land or groundwater outside approved feasibility limits"
+    ],
+    "steps": [
+      "Apply through Rythu Seva Kendra",
+      "Complete feasibility approval",
+      "Install and undergo verification"
+    ],
     "officialLink": "https://horticulture.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Farmer",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-matsyakara",
@@ -722,16 +1625,42 @@
     "benefit": "₹20,000 annual financial relief and eligible diesel support under state notification.",
     "deliveredBy": "Department of Fisheries, Government of Andhra Pradesh",
     "eligibility": [
-      { "criteria": "Occupation", "condition": "Registered active marine fisherman or fisher household." },
-      { "criteria": "Residency", "condition": "Resident of Andhra Pradesh included in the fisheries database." }
+      {
+        "criteria": "Occupation",
+        "condition": "Registered active marine fisherman or fisher household."
+      },
+      {
+        "criteria": "Residency",
+        "condition": "Resident of Andhra Pradesh included in the fisheries database."
+      }
     ],
-    "documents": ["Aadhaar Card", "Fishermen identity or registration certificate", "Bank account", "Rice Card if applicable"],
-    "ineligibility": ["Unregistered or ineligible fishing households"],
-    "steps": ["Verify fisheries registration", "Complete Aadhaar and bank linkage", "Receive benefits through DBT"],
+    "documents": [
+      "Aadhaar Card",
+      "Fishermen identity or registration certificate",
+      "Bank account",
+      "Rice Card if applicable"
+    ],
+    "ineligibility": [
+      "Unregistered or ineligible fishing households"
+    ],
+    "steps": [
+      "Verify fisheries registration",
+      "Complete Aadhaar and bank linkage",
+      "Receive benefits through DBT"
+    ],
     "officialLink": "https://apfisheries.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "Worker", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Farmer",
+      "Worker",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-dkrishi",
@@ -740,14 +1669,38 @@
     "description": "Aadhaar-enabled agricultural service for seed distribution and farmer crop/ procurement records.",
     "benefit": "Transparent seed distribution, crop registration, insurance, and procurement support.",
     "deliveredBy": "Department of Agriculture, Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "Farmer", "condition": "Registered in the Andhra Pradesh Farmer Registry/e-Crop system." }],
-    "documents": ["Aadhaar Card", "Land or tenant record", "Mobile number", "Bank account"],
-    "ineligibility": ["Farmers not in the approved state farmer database"],
-    "steps": ["Complete Aadhaar, land, and crop registration", "Visit Rythu Seva Kendra", "Use D-Krishi services"],
+    "eligibility": [
+      {
+        "criteria": "Farmer",
+        "condition": "Registered in the Andhra Pradesh Farmer Registry/e-Crop system."
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Land or tenant record",
+      "Mobile number",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Farmers not in the approved state farmer database"
+    ],
+    "steps": [
+      "Complete Aadhaar, land, and crop registration",
+      "Visit Rythu Seva Kendra",
+      "Use D-Krishi services"
+    ],
     "officialLink": "https://apfr.agristack.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Farmer",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-vb-g-ram-g",
@@ -757,16 +1710,43 @@
     "benefit": "Up to 125 days of work per household each financial year at notified wage rates.",
     "deliveredBy": "Gram Panchayats and Rural Development Department",
     "eligibility": [
-      { "criteria": "Household", "condition": "Adult rural household members may apply for work." },
-      { "criteria": "Residence", "condition": "Applicant lives in the local rural gram-panchayat jurisdiction." }
+      {
+        "criteria": "Household",
+        "condition": "Adult rural household members may apply for work."
+      },
+      {
+        "criteria": "Residence",
+        "condition": "Applicant lives in the local rural gram-panchayat jurisdiction."
+      }
     ],
-    "documents": ["Aadhaar Card", "Job card", "Bank account", "Residence proof"],
-    "ineligibility": ["Requests outside approved work or allocation rules"],
-    "steps": ["Request a job card", "Submit application for work", "Complete approved work and receive DBT wages"],
+    "documents": [
+      "Aadhaar Card",
+      "Job card",
+      "Bank account",
+      "Residence proof"
+    ],
+    "ineligibility": [
+      "Requests outside approved work or allocation rules"
+    ],
+    "steps": [
+      "Request a job card",
+      "Submit application for work",
+      "Complete approved work and receive DBT wages"
+    ],
     "officialLink": "https://nrega.nic.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "Worker", "Women", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Farmer",
+      "Worker",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-stree-nidhi",
@@ -776,16 +1756,44 @@
     "benefit": "Timely group or individual credit support linked to thrift and repayment records.",
     "deliveredBy": "AP State Cooperative Federation for Women",
     "eligibility": [
-      { "criteria": "Membership", "condition": "Member of an affiliated women SHG or SHG federation." },
-      { "criteria": "Repayment", "condition": "Approved group meeting and repayment records." }
+      {
+        "criteria": "Membership",
+        "condition": "Member of an affiliated women SHG or SHG federation."
+      },
+      {
+        "criteria": "Repayment",
+        "condition": "Approved group meeting and repayment records."
+      }
     ],
-    "documents": ["Aadhaar Card", "SHG membership", "Bank account", "Loan purpose"],
-    "ineligibility": ["Women outside affiliated SHGs", "Groups failing credit discipline"],
-    "steps": ["Contact the local SHG federation", "Submit group loan application", "Complete appraisal and receive sanctioned funds"],
+    "documents": [
+      "Aadhaar Card",
+      "SHG membership",
+      "Bank account",
+      "Loan purpose"
+    ],
+    "ineligibility": [
+      "Women outside affiliated SHGs",
+      "Groups failing credit discipline"
+    ],
+    "steps": [
+      "Contact the local SHG federation",
+      "Submit group loan application",
+      "Complete appraisal and receive sanctioned funds"
+    ],
     "officialLink": "https://www.apstrcen.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Women", "Worker", "SC", "ST", "BC", "OC", "Minority", "Farmer", "All"]
+    "categories": [
+      "Women",
+      "Worker",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Farmer",
+      "All"
+    ]
   },
   {
     "_id": "offline-pravasandhra",
@@ -795,16 +1803,43 @@
     "benefit": "Insurance assistance or compensation under the migrant-worker scheme notification.",
     "deliveredBy": "Government of Andhra Pradesh and partner insurers",
     "eligibility": [
-      { "criteria": "Worker", "condition": "Registered Andhra Pradesh migrant worker." },
-      { "criteria": "Incident", "condition": "Accidental incident within policy coverage and claim period." }
+      {
+        "criteria": "Worker",
+        "condition": "Registered Andhra Pradesh migrant worker."
+      },
+      {
+        "criteria": "Incident",
+        "condition": "Accidental incident within policy coverage and claim period."
+      }
     ],
-    "documents": ["Aadhaar Card", "Migration or registration proof", "Employer/work record", "Incident report", "Bank account"],
-    "ineligibility": ["Unregistered workers", "Incidents outside policy coverage"],
-    "steps": ["Register as a migrant worker", "Report an eligible incident", "Submit documents and complete claim verification"],
+    "documents": [
+      "Aadhaar Card",
+      "Migration or registration proof",
+      "Employer/work record",
+      "Incident report",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Unregistered workers",
+      "Incidents outside policy coverage"
+    ],
+    "steps": [
+      "Register as a migrant worker",
+      "Report an eligible incident",
+      "Submit documents and complete claim verification"
+    ],
     "officialLink": "https://apdwdwelfare.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Worker", "SC", "ST", "BC", "OC", "Minority", "All"]
+    "categories": [
+      "Worker",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "All"
+    ]
   },
   {
     "_id": "offline-garuda",
@@ -814,16 +1849,43 @@
     "benefit": "Funeral expense support or assistance amount under the active state notification.",
     "deliveredBy": "Andhra Pradesh welfare departments and local administrations",
     "eligibility": [
-      { "criteria": "Beneficiary", "condition": "Eligible vulnerable family or notified category." },
-      { "criteria": "Claim", "condition": "Death and kinship details verified within the claim period." }
+      {
+        "criteria": "Beneficiary",
+        "condition": "Eligible vulnerable family or notified category."
+      },
+      {
+        "criteria": "Claim",
+        "condition": "Death and kinship details verified within the claim period."
+      }
     ],
-    "documents": ["Aadhaar Card", "Death certificate", "Applicant identity and kinship proof", "Bank account"],
-    "ineligibility": ["Applicants outside notified category or claim requirements"],
-    "steps": ["Report the death locally", "Submit beneficiary and death documents", "Complete verification"],
+    "documents": [
+      "Aadhaar Card",
+      "Death certificate",
+      "Applicant identity and kinship proof",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Applicants outside notified category or claim requirements"
+    ],
+    "steps": [
+      "Report the death locally",
+      "Submit beneficiary and death documents",
+      "Complete verification"
+    ],
     "officialLink": "https://gsws-nbm.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Senior Citizen", "Women", "SC", "ST", "BC", "OC", "Minority", "Worker", "All"]
+    "categories": [
+      "Senior Citizen",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Worker",
+      "All"
+    ]
   },
   {
     "_id": "offline-108",
@@ -832,14 +1894,39 @@
     "description": "Emergency ambulance service for accidents, trauma, maternity, and urgent medical care.",
     "benefit": "Emergency response and pre-hospital transport to an appropriate facility.",
     "deliveredBy": "Dr. GVK EMRI and Andhra Pradesh health authorities",
-    "eligibility": [{ "criteria": "Emergency", "condition": "Any person experiencing a covered medical or emergency situation in a service area." }],
-    "documents": ["No advance documents required for emergency response"],
-    "ineligibility": ["Scheduled or non-emergency transport may need another service"],
-    "steps": ["Call 108", "Provide location and emergency details", "Wait for ambulance guidance"],
+    "eligibility": [
+      {
+        "criteria": "Emergency",
+        "condition": "Any person experiencing a covered medical or emergency situation in a service area."
+      }
+    ],
+    "documents": [
+      "No advance documents required for emergency response"
+    ],
+    "ineligibility": [
+      "Scheduled or non-emergency transport may need another service"
+    ],
+    "steps": [
+      "Call 108",
+      "Provide location and emergency details",
+      "Wait for ambulance guidance"
+    ],
     "officialLink": "https://ap108.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "Student", "Women", "SC", "ST", "BC", "OC", "Minority", "Senior Citizen", "Worker", "All"]
+    "categories": [
+      "Farmer",
+      "Student",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Senior Citizen",
+      "Worker",
+      "All"
+    ]
   },
   {
     "_id": "offline-ap-ai-assistant",
@@ -848,14 +1935,32 @@
     "description": "Official Andhra Pradesh AI-assisted citizen information and service portal.",
     "benefit": "Helps residents access information about government services and initiatives.",
     "deliveredBy": "Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "User", "condition": "Open to residents seeking official citizen information." }],
-    "documents": ["No documents required for general information access"],
-    "ineligibility": ["Scheme-specific eligibility applies to linked services"],
-    "steps": ["Open the portal", "Search or ask for a service", "Follow the official linked instructions"],
+    "eligibility": [
+      {
+        "criteria": "User",
+        "condition": "Open to residents seeking official citizen information."
+      }
+    ],
+    "documents": [
+      "No documents required for general information access"
+    ],
+    "ineligibility": [
+      "Scheme-specific eligibility applies to linked services"
+    ],
+    "steps": [
+      "Open the portal",
+      "Search or ask for a service",
+      "Follow the official linked instructions"
+    ],
     "officialLink": "https://search.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All", "Student", "Worker", "Women"]
+    "categories": [
+      "All",
+      "Student",
+      "Worker",
+      "Women"
+    ]
   },
   {
     "_id": "offline-ap-agentspace",
@@ -864,14 +1969,30 @@
     "description": "Government digital agentspace portal for departmental and programmatic services.",
     "benefit": "Provides authorized access to participating departmental applications.",
     "deliveredBy": "Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "User", "condition": "Availability depends on departmental role or authorized account access." }],
-    "documents": ["Department-issued login or identity credentials"],
-    "ineligibility": ["Unauthorized users or roles"],
-    "steps": ["Open the portal", "Sign in using an authorized account", "Use the departmental application"],
+    "eligibility": [
+      {
+        "criteria": "User",
+        "condition": "Availability depends on departmental role or authorized account access."
+      }
+    ],
+    "documents": [
+      "Department-issued login or identity credentials"
+    ],
+    "ineligibility": [
+      "Unauthorized users or roles"
+    ],
+    "steps": [
+      "Open the portal",
+      "Sign in using an authorized account",
+      "Use the departmental application"
+    ],
     "officialLink": "https://dept.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All", "Worker"]
+    "categories": [
+      "All",
+      "Worker"
+    ]
   },
   {
     "_id": "offline-ap-farmer-registry",
@@ -880,14 +2001,38 @@
     "description": "State farmer registry and digital agricultural record platform.",
     "benefit": "Maintains farmer, land, crop, Aadhaar, and beneficiary records for agricultural services.",
     "deliveredBy": "Department of Agriculture, Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "Farmer", "condition": "Farmer or cultivator with verifiable land or tenant records." }],
-    "documents": ["Aadhaar Card", "Pattadar Passbook or tenant record", "Mobile number", "Bank account"],
-    "ineligibility": ["Applicants without verifiable cultivation records"],
-    "steps": ["Open the registry", "Complete Aadhaar and cultivation verification", "Update land and bank details"],
+    "eligibility": [
+      {
+        "criteria": "Farmer",
+        "condition": "Farmer or cultivator with verifiable land or tenant records."
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Pattadar Passbook or tenant record",
+      "Mobile number",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Applicants without verifiable cultivation records"
+    ],
+    "steps": [
+      "Open the registry",
+      "Complete Aadhaar and cultivation verification",
+      "Update land and bank details"
+    ],
     "officialLink": "https://apfr.agristack.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "All", "SC", "ST", "BC", "OC", "Minority"]
+    "categories": [
+      "Farmer",
+      "All",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority"
+    ]
   },
   {
     "_id": "offline-ap-energy-mission",
@@ -896,14 +2041,30 @@
     "description": "Mission promoting energy efficiency and conservation across Andhra Pradesh.",
     "benefit": "Technical guidance, awareness, and conservation programs for institutions and participating consumers.",
     "deliveredBy": "Andhra Pradesh State Energy Conservation Mission",
-    "eligibility": [{ "criteria": "Participant", "condition": "Eligible public institutions, industries, communities, or participating consumers." }],
-    "documents": ["Entity or consumer details for a mission program"],
-    "ineligibility": ["Sector-specific participation limits"],
-    "steps": ["Open the mission portal", "Review initiatives", "Apply or participate"],
+    "eligibility": [
+      {
+        "criteria": "Participant",
+        "condition": "Eligible public institutions, industries, communities, or participating consumers."
+      }
+    ],
+    "documents": [
+      "Entity or consumer details for a mission program"
+    ],
+    "ineligibility": [
+      "Sector-specific participation limits"
+    ],
+    "steps": [
+      "Open the mission portal",
+      "Review initiatives",
+      "Apply or participate"
+    ],
     "officialLink": "https://www.apsecm.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All", "Worker"]
+    "categories": [
+      "All",
+      "Worker"
+    ]
   },
   {
     "_id": "offline-ap-beneficiary-management",
@@ -912,18 +2073,46 @@
     "description": "Integrated beneficiary management system for welfare identification, verification, and DBT tracking.",
     "benefit": "Allows eligible beneficiaries and departments to verify records and track welfare benefits.",
     "deliveredBy": "GSWS and NBM, Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "Beneficiary", "condition": "Person included in an eligible household or welfare database." }],
-    "documents": ["Aadhaar Card", "Rice Card or beneficiary ID", "Bank account"],
-    "ineligibility": ["Applicants outside verified beneficiary records"],
-    "steps": ["Open the portal", "Search or sign in using approved details", "Verify records"],
+    "eligibility": [
+      {
+        "criteria": "Beneficiary",
+        "condition": "Person included in an eligible household or welfare database."
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Rice Card or beneficiary ID",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Applicants outside verified beneficiary records"
+    ],
+    "steps": [
+      "Open the portal",
+      "Search or sign in using approved details",
+      "Verify records"
+    ],
     "officialLink": "https://gsws-nbm.ap.gov.in/NBM/Home/Main",
     "officialLinks": [
-      { "label": "Beneficiary Management Portal", "url": "https://gsws-nbm.ap.gov.in/NBM/Home/Main" },
-      { "label": "GSWS / NBM", "url": "https://gsws-nbm.ap.gov.in/" }
+      {
+        "label": "Beneficiary Management Portal",
+        "url": "https://gsws-nbm.ap.gov.in/NBM/Home/Main"
+      },
+      {
+        "label": "GSWS / NBM",
+        "url": "https://gsws-nbm.ap.gov.in/"
+      }
     ],
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All", "Farmer", "Student", "Women", "Senior Citizen", "Worker"]
+    "categories": [
+      "All",
+      "Farmer",
+      "Student",
+      "Women",
+      "Senior Citizen",
+      "Worker"
+    ]
   },
   {
     "_id": "offline-ap-bhunaksha",
@@ -932,14 +2121,31 @@
     "description": "Digital cadastral map and land-record viewing portal.",
     "benefit": "Provides access to land parcel maps and cadastral information.",
     "deliveredBy": "Revenue Department, Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "User", "condition": "Open to citizens seeking available property or land parcel information." }],
-    "documents": ["Survey number or property details"],
-    "ineligibility": ["Records may be unavailable during survey or revision"],
-    "steps": ["Open BhuNaksha", "Select district, mandal, village, and survey details", "View or download maps"],
+    "eligibility": [
+      {
+        "criteria": "User",
+        "condition": "Open to citizens seeking available property or land parcel information."
+      }
+    ],
+    "documents": [
+      "Survey number or property details"
+    ],
+    "ineligibility": [
+      "Records may be unavailable during survey or revision"
+    ],
+    "steps": [
+      "Open BhuNaksha",
+      "Select district, mandal, village, and survey details",
+      "View or download maps"
+    ],
     "officialLink": "https://bhunaksha.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All", "Farmer", "Worker"]
+    "categories": [
+      "All",
+      "Farmer",
+      "Worker"
+    ]
   },
   {
     "_id": "offline-ap-citizen-services",
@@ -948,14 +2154,33 @@
     "description": "Integrated online portal for selected Andhra Pradesh citizen services.",
     "benefit": "Provides online access to participating applications and citizen-service information.",
     "deliveredBy": "Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "User", "condition": "Eligibility varies by the selected citizen service." }],
-    "documents": ["Documents vary by selected service"],
-    "ineligibility": ["Individual service eligibility must be met"],
-    "steps": ["Open the portal", "Select the required service", "Submit the application"],
+    "eligibility": [
+      {
+        "criteria": "User",
+        "condition": "Eligibility varies by the selected citizen service."
+      }
+    ],
+    "documents": [
+      "Documents vary by selected service"
+    ],
+    "ineligibility": [
+      "Individual service eligibility must be met"
+    ],
+    "steps": [
+      "Open the portal",
+      "Select the required service",
+      "Submit the application"
+    ],
     "officialLink": "https://vswsonline.ap.gov.in/#/home",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All", "Farmer", "Student", "Women", "Worker"]
+    "categories": [
+      "All",
+      "Farmer",
+      "Student",
+      "Women",
+      "Worker"
+    ]
   },
   {
     "_id": "offline-ap-dkrishi-seed",
@@ -964,14 +2189,37 @@
     "description": "Aadhaar-enabled seed distribution and subsidy system for Andhra Pradesh farmers.",
     "benefit": "Verifies eligible farmers and manages seed distribution and subsidy transactions.",
     "deliveredBy": "Department of Agriculture, Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "Farmer", "condition": "Registered in the state farmer/crop database with a seed entitlement." }],
-    "documents": ["Aadhaar Card", "Farmer Registry/e-Crop record", "Bank account"],
-    "ineligibility": ["Farmers without an approved seed entitlement"],
-    "steps": ["Visit an authorized seed point", "Complete Aadhaar verification", "Receive the entitlement"],
+    "eligibility": [
+      {
+        "criteria": "Farmer",
+        "condition": "Registered in the state farmer/crop database with a seed entitlement."
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Farmer Registry/e-Crop record",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Farmers without an approved seed entitlement"
+    ],
+    "steps": [
+      "Visit an authorized seed point",
+      "Complete Aadhaar verification",
+      "Receive the entitlement"
+    ],
     "officialLink": "https://eseed.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "All", "SC", "ST", "BC", "OC", "Minority"]
+    "categories": [
+      "Farmer",
+      "All",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority"
+    ]
   },
   {
     "_id": "offline-ap-ecabinet",
@@ -980,14 +2228,30 @@
     "description": "Electronic cabinet and official government decision-management system.",
     "benefit": "Supports secure digital cabinet workflows and official decisions.",
     "deliveredBy": "Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "Authorized user", "condition": "Access limited to authorized government officials." }],
-    "documents": ["Government identity and authorized account credentials"],
-    "ineligibility": ["Public and unauthorized users"],
-    "steps": ["Open eCabinet", "Sign in with an authorized account", "Use cabinet workflows"],
+    "eligibility": [
+      {
+        "criteria": "Authorized user",
+        "condition": "Access limited to authorized government officials."
+      }
+    ],
+    "documents": [
+      "Government identity and authorized account credentials"
+    ],
+    "ineligibility": [
+      "Public and unauthorized users"
+    ],
+    "steps": [
+      "Open eCabinet",
+      "Sign in with an authorized account",
+      "Use cabinet workflows"
+    ],
     "officialLink": "https://ecabinet.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All", "Worker"]
+    "categories": [
+      "All",
+      "Worker"
+    ]
   },
   {
     "_id": "offline-ap-ayush",
@@ -996,14 +2260,33 @@
     "description": "Integrated portal for AYUSH services, information, and state programs.",
     "benefit": "Provides access to AYUSH department services and participating institutions.",
     "deliveredBy": "Department of AYUSH, Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "User", "condition": "Open to residents seeking available AYUSH services." }],
-    "documents": ["Aadhaar or identity proof for an individual service if required"],
-    "ineligibility": ["Program-specific age, residence, or treatment criteria"],
-    "steps": ["Open the AYUSH portal", "Select a service or institution", "Complete booking or application"],
+    "eligibility": [
+      {
+        "criteria": "User",
+        "condition": "Open to residents seeking available AYUSH services."
+      }
+    ],
+    "documents": [
+      "Aadhaar or identity proof for an individual service if required"
+    ],
+    "ineligibility": [
+      "Program-specific age, residence, or treatment criteria"
+    ],
+    "steps": [
+      "Open the AYUSH portal",
+      "Select a service or institution",
+      "Complete booking or application"
+    ],
     "officialLink": "https://online.ayush.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All", "Senior Citizen", "Women", "Farmer", "Worker"]
+    "categories": [
+      "All",
+      "Senior Citizen",
+      "Women",
+      "Farmer",
+      "Worker"
+    ]
   },
   {
     "_id": "offline-ap-paddy",
@@ -1012,14 +2295,38 @@
     "description": "System for paddy procurement, farmers, mills, and procurement centers.",
     "benefit": "Supports traceable paddy procurement for registered farmers.",
     "deliveredBy": "Civil Supplies and procurement authorities",
-    "eligibility": [{ "criteria": "Farmer", "condition": "Registered farmer with eligible paddy and crop/procurement records." }],
-    "documents": ["Aadhaar Card", "Land or tenant record", "Farmer/e-Crop record", "Bank account"],
-    "ineligibility": ["Produce or farmers outside procurement rules"],
-    "steps": ["Register crop and procurement information", "Choose an authorized center", "Complete weighing and payment verification"],
+    "eligibility": [
+      {
+        "criteria": "Farmer",
+        "condition": "Registered farmer with eligible paddy and crop/procurement records."
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Land or tenant record",
+      "Farmer/e-Crop record",
+      "Bank account"
+    ],
+    "ineligibility": [
+      "Produce or farmers outside procurement rules"
+    ],
+    "steps": [
+      "Register crop and procurement information",
+      "Choose an authorized center",
+      "Complete weighing and payment verification"
+    ],
     "officialLink": "https://www.paddyprocurement.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["Farmer", "All", "SC", "ST", "BC", "OC", "Minority"]
+    "categories": [
+      "Farmer",
+      "All",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority"
+    ]
   },
   {
     "_id": "offline-ap-pgrs",
@@ -1028,14 +2335,35 @@
     "description": "Public grievance submission and monitoring system for citizen complaints.",
     "benefit": "Submit, track, and escalate grievances against government services.",
     "deliveredBy": "Government of Andhra Pradesh",
-    "eligibility": [{ "criteria": "Complainant", "condition": "Resident or user with a valid grievance against an official service." }],
-    "documents": ["Identity proof if required", "Complaint evidence"],
-    "ineligibility": ["Out-of-jurisdiction or false/duplicate complaints"],
-    "steps": ["Open PGRS", "Submit the grievance", "Track its status"],
+    "eligibility": [
+      {
+        "criteria": "Complainant",
+        "condition": "Resident or user with a valid grievance against an official service."
+      }
+    ],
+    "documents": [
+      "Identity proof if required",
+      "Complaint evidence"
+    ],
+    "ineligibility": [
+      "Out-of-jurisdiction or false/duplicate complaints"
+    ],
+    "steps": [
+      "Open PGRS",
+      "Submit the grievance",
+      "Track its status"
+    ],
     "officialLink": "https://pgrs.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All", "Farmer", "Student", "Women", "Senior Citizen", "Worker"]
+    "categories": [
+      "All",
+      "Farmer",
+      "Student",
+      "Women",
+      "Senior Citizen",
+      "Worker"
+    ]
   },
   {
     "_id": "offline-ap-ttd",
@@ -1044,13 +2372,1394 @@
     "description": "Official portal for Tirumala Tirupati Devasthanams darshan and pilgrim services.",
     "benefit": "Provides darshan, seva, accommodation, donation, and pilgrim-service information.",
     "deliveredBy": "Tirumala Tirupati Devasthanams",
-    "eligibility": [{ "criteria": "Pilgrim", "condition": "Open to pilgrims subject to the selected service rules." }],
-    "documents": ["Government identity proof may be required"],
-    "ineligibility": ["Quota, age, health, availability, or event restrictions"],
-    "steps": ["Open the TTD portal", "Choose a service", "Complete booking and verification"],
+    "eligibility": [
+      {
+        "criteria": "Pilgrim",
+        "condition": "Open to pilgrims subject to the selected service rules."
+      }
+    ],
+    "documents": [
+      "Government identity proof may be required"
+    ],
+    "ineligibility": [
+      "Quota, age, health, availability, or event restrictions"
+    ],
+    "steps": [
+      "Open the TTD portal",
+      "Choose a service",
+      "Complete booking and verification"
+    ],
     "officialLink": "https://ttdevasthanams.ap.gov.in/",
     "lastUpdated": "2026-12-06",
     "maxIncome": null,
-    "categories": ["All", "Senior Citizen", "Women", "Student"]
+    "categories": [
+      "All",
+      "Senior Citizen",
+      "Women",
+      "Student"
+    ]
+  },
+  {
+    "_id": "offline-ap-post-matric-scholarship",
+    "name": "AP Post-Matric Scholarship (Jnanabhumi / ePASS)",
+    "category": "Education",
+    "description": "State-sponsored higher education scholarship covering full tuition fee reimbursement and maintenance allowance for students pursuing Polytechnic, ITI, Degree, PG, and Professional courses in Andhra Pradesh.",
+    "benefit": "100% Tuition Fee Reimbursement (RTF) plus annual Maintenance Fee (MTF) of ₹10,000 to ₹20,000 depending on course.",
+    "deliveredBy": "Social Welfare, BC, ST & Minority Welfare Departments via Jnanabhumi Portal, Govt. of AP",
+    "eligibility": [
+      {
+        "criteria": "Social Category",
+        "condition": "SC, ST, BC, EBC/OC (Kapu/EWS), Minority, or Differently Abled students of AP"
+      },
+      {
+        "criteria": "Course Level",
+        "condition": "Admitted to recognized post-matric courses (ITI, Polytechnic, UG, PG, PhD)"
+      },
+      {
+        "criteria": "Attendance",
+        "condition": "Minimum 75% aggregate attendance each semester"
+      },
+      {
+        "criteria": "Annual Family Income",
+        "condition": "Not exceeding ₹2,50,000 per annum"
+      }
+    ],
+    "documents": [
+      "Aadhaar Card of Student and Mother",
+      "Integrated Caste and Income Certificate (MeeSeva)",
+      "SSC & Previous Qualifying Exam Marks Memos",
+      "College Admission / Allotment Order & Bonafide Certificate",
+      "Bank Account Passbook (Mother/Student as applicable)"
+    ],
+    "ineligibility": [
+      "Students pursuing courses via distance education or correspondence mode",
+      "Students admitted under management/NRI quota",
+      "Families owning agricultural land above prescribed ceiling or paying income tax"
+    ],
+    "steps": [
+      "Register on the Jnanabhumi portal (jnanabhumi.ap.gov.in) through your college login.",
+      "Submit biometric authentication at the college or Grama Sachivalayam.",
+      "Upload caste, income, and admission documents for verification by Welfare Assistant.",
+      "Track sanction and disbursement status online on Jnanabhumi."
+    ],
+    "officialLink": "https://jnanabhumi.ap.gov.in/",
+    "lastUpdated": "2026-01-28",
+    "maxIncome": 250000,
+    "categories": [
+      "Student",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority"
+    ]
+  },
+  {
+    "_id": "offline-ab-pm-jay",
+    "name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+    "category": "Healthcare",
+    "description": "National public health assurance scheme providing portable cashless secondary and tertiary hospitalization coverage at public and empaneled private hospitals across India.",
+    "benefit": "Health cover of ₹5,00,000 per family per year (plus additional ₹5,00,000 top-up for Senior Citizens aged 70+ under Vaya Vandana).",
+    "deliveredBy": "National Health Authority (NHA) & State Health Agency, Andhra Pradesh",
+    "eligibility": [
+      {
+        "criteria": "Target Households",
+        "condition": "SECC 2011 deprived families, Ration Card holders mapped by State, or any Senior Citizen aged 70+"
+      },
+      {
+        "criteria": "Family Size Limit",
+        "condition": "No cap on family size or age"
+      },
+      {
+        "criteria": "Pre-existing Conditions",
+        "condition": "Covered from Day 1 of policy activation"
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Ration Card / PM-JAY Family ID",
+      "Active Mobile Number for Ayushman Card e-KYC"
+    ],
+    "ineligibility": [
+      "Households outside SECC/State eligible beneficiary lists (except 70+ Senior Citizens)"
+    ],
+    "steps": [
+      "Check eligibility at beneficiary.nha.gov.in or via the Ayushman App using mobile/Aadhaar.",
+      "Complete Aadhaar e-KYC and download your Ayushman Card.",
+      "Present the Ayushman Card at any empaneled hospital across India for cashless treatment."
+    ],
+    "officialLink": "https://pmjay.gov.in/",
+    "lastUpdated": "2026-02-01",
+    "maxIncome": 300000,
+    "categories": [
+      "Senior Citizen",
+      "Worker",
+      "Farmer",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority"
+    ]
+  },
+  {
+    "_id": "offline-ntr-bharosa-pension",
+    "name": "NTR Bharosa Social Security Pension Scheme",
+    "category": "Welfare & Pensions",
+    "description": "Monthly social security pension delivered at the doorstep by the Government of Andhra Pradesh to support senior citizens, widows, persons with disabilities, single women, weavers, fishermen, and chronic patients.",
+    "benefit": "₹4,000/month for Old Age, Widow, Weaver & Toddy Tapper pensions; ₹6,000/month for Persons with Disabilities; up to ₹15,000/month for severe bedridden/dialysis cases.",
+    "deliveredBy": "Society for Elimination of Rural Poverty (SERP) & Grama/Ward Sachivalayam, Govt. of AP",
+    "eligibility": [
+      {
+        "criteria": "Age / Condition",
+        "condition": "Senior Citizens 60+ (50+ for STs/Artisans), Widows, Divyangjan (40%+ disability), or listed vulnerable groups"
+      },
+      {
+        "criteria": "Residency & Ration",
+        "condition": "Permanent resident of AP with valid Rice Card"
+      },
+      {
+        "criteria": "Annual Family Income",
+        "condition": "Below ₹1,20,000 in rural areas / ₹1,44,000 in urban areas"
+      }
+    ],
+    "documents": [
+      "Aadhaar Card with Age Proof",
+      "AP Rice Card",
+      "SADAREM Certificate (for Divyangjan) / Death Certificate (for Widow pension)",
+      "Bank Passbook / Doorstep Disbursement Verification"
+    ],
+    "ineligibility": [
+      "Income tax payers or government employees/pensioners in the family",
+      "Families owning four-wheelers or exceeding prescribed urban property/electricity limits"
+    ],
+    "steps": [
+      "Submit pension application at your Grama or Ward Sachivalayam with supporting certificates.",
+      "Digital Assistant & Welfare Assistant verify eligibility through field inspection.",
+      "Upon MPDO/Municipal Commissioner approval, pension ID is generated.",
+      "Receive monthly pension directly at your doorstep on the 1st of every month."
+    ],
+    "officialLink": "https://sspensions.ap.gov.in/",
+    "lastUpdated": "2026-02-20",
+    "maxIncome": 144000,
+    "categories": [
+      "Senior Citizen",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Worker"
+    ]
+  },
+  {
+    "_id": "offline-deepam-2",
+    "name": "Deepam 2.0 (Free LPG Cylinders Scheme)",
+    "category": "Women & Child",
+    "description": "Clean cooking fuel welfare scheme in Andhra Pradesh providing three free domestic LPG cylinder refills per year to eligible women-headed households to promote smoke-free kitchens.",
+    "benefit": "3 free 14.2 kg LPG cylinder refills every year (1 cylinder every 4 months), reimbursed directly within 48 hours of delivery.",
+    "deliveredBy": "Department of Consumer Affairs, Food & Civil Supplies, Government of Andhra Pradesh",
+    "eligibility": [
+      {
+        "criteria": "Applicant",
+        "condition": "Woman head of household holding an active domestic LPG connection"
+      },
+      {
+        "criteria": "Ration Card",
+        "condition": "Valid AP White Ration Card / Rice Card"
+      },
+      {
+        "criteria": "Annual Family Income",
+        "condition": "Below ₹2,50,000 per annum"
+      }
+    ],
+    "documents": [
+      "Aadhaar Card of Woman Beneficiary",
+      "AP White Ration Card / Rice Card",
+      "Active LPG Consumer Book / SV Document (HPCL/BPCL/IOCL)",
+      "Aadhaar-seeded Bank Account"
+    ],
+    "ineligibility": [
+      "Commercial LPG connection holders",
+      "Households without a valid AP Rice Card or with income above welfare limits"
+    ],
+    "steps": [
+      "Ensure your LPG connection is linked with Aadhaar and your AP Rice Card (e-KYC with gas agency).",
+      "Book your LPG refill normally via your distributor (Indane, Bharatgas, or HP Gas).",
+      "Pay on delivery; the full cylinder cost subsidy is credited directly to your Aadhaar-linked bank account within 48 hours."
+    ],
+    "officialLink": "https://civilsupplies.ap.gov.in/",
+    "lastUpdated": "2026-02-05",
+    "maxIncome": 250000,
+    "categories": [
+      "Women",
+      "Farmer",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Worker"
+    ]
+  },
+  {
+    "_id": "offline-ap-shg-sunna-vaddi",
+    "name": "AP SHG Interest-Free Loan Scheme (DWCRA / Sunna Vaddi)",
+    "category": "Women & Child",
+    "description": "Financial empowerment scheme for rural and urban Women Self-Help Groups (SHGs/DWCRA) in Andhra Pradesh, reimbursing bank loan interest to promote micro-enterprises and livelihood independence.",
+    "benefit": "Zero-interest bank linkage loans up to ₹10,00,000 per SHG group through annual interest reimbursement.",
+    "deliveredBy": "SERP (Rural) & MEPMA (Urban), Department of Panchayat Raj & Municipal Administration, AP",
+    "eligibility": [
+      {
+        "criteria": "Membership",
+        "condition": "Active member of a registered Women SHG (DWCRA) under SERP or MEPMA"
+      },
+      {
+        "criteria": "Repayment Record",
+        "condition": "Regular and timely repayment of existing bank linkage loans (non-NPA)"
+      },
+      {
+        "criteria": "Annual Household Income",
+        "condition": "Up to ₹3,00,000 per annum"
+      }
+    ],
+    "documents": [
+      "SHG Group Registration ID & Resolution Copy",
+      "Aadhaar Cards of SHG Members",
+      "SHG Bank Loan Account Statement",
+      "AP Rice Card"
+    ],
+    "ineligibility": [
+      "SHGs classified as Non-Performing Assets (NPA) or defaulting on bank installments",
+      "Unregistered informal groups"
+    ],
+    "steps": [
+      "Maintain active SHG savings and timely monthly loan repayments with your linked bank.",
+      "Bookkeepers/VOs (Village Organizations) upload repayment data on the SERP/MEPMA portal.",
+      "Verify group eligibility at the Mandal Mahila Samakhya or Ward Sachivalayam.",
+      "Interest reimbursement is credited directly to the SHG savings account."
+    ],
+    "officialLink": "https://serp.ap.gov.in/",
+    "lastUpdated": "2026-01-18",
+    "maxIncome": 300000,
+    "categories": [
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Farmer",
+      "Worker"
+    ]
+  },
+  {
+    "_id": "offline-ntr-housing-pmay",
+    "name": "NTR Housing & PMAY (Pedalandariki Illu)",
+    "category": "Housing",
+    "description": "Affordable pucca housing programme by the Government of Andhra Pradesh converged with Pradhan Mantri Awas Yojana (PMAY) to provide house sites and construction subsidies to houseless poor families.",
+    "benefit": "Financial assistance of ₹1,80,000 to ₹2,50,000 (plus free house site / ₹50,000–₹75,000 top-up for SC/ST/BC beneficiaries) for pucca house construction.",
+    "deliveredBy": "AP State Housing Corporation Limited (APSHCL) & Ministry of Housing and Urban Affairs",
+    "eligibility": [
+      {
+        "criteria": "Housing Status",
+        "condition": "Family must not own a pucca house anywhere in India"
+      },
+      {
+        "criteria": "Residency",
+        "condition": "Permanent resident of Andhra Pradesh with valid Rice Card"
+      },
+      {
+        "criteria": "Annual Family Income",
+        "condition": "Up to ₹3,00,000 (EWS category)"
+      }
+    ],
+    "documents": [
+      "Aadhaar Card of Applicant (preferably Woman head)",
+      "House Site Patta / Land Possession Certificate",
+      "AP Rice Card & Income Certificate",
+      "Bank Account Passbook & Geo-tagged Site Photo"
+    ],
+    "ineligibility": [
+      "Families already owning a pucca residential house",
+      "Beneficiaries who previously availed central/state housing subsidy"
+    ],
+    "steps": [
+      "Apply at the Grama or Ward Sachivalayam along with house site patta and Rice Card.",
+      "Engineering Assistant completes site inspection and geo-tagging.",
+      "Once sanctioned on APSHCL portal, stage-wise construction payments (basement, lintel, roof, completion) are released via DBT."
+    ],
+    "officialLink": "https://housing.ap.gov.in/",
+    "officialLinks": [
+      {
+        "label": "PMAY Urban",
+        "url": "https://pmaymis.gov.in/"
+      },
+      {
+        "label": "PMAY Gramin (Rural)",
+        "url": "https://pmayg.nic.in/"
+      },
+      {
+        "label": "AP State Housing Portal",
+        "url": "https://housing.ap.gov.in/"
+      }
+    ],
+    "lastUpdated": "2026-02-12",
+    "maxIncome": 300000,
+    "categories": [
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Farmer",
+      "Worker",
+      "Senior Citizen"
+    ]
+  },
+  {
+    "_id": "offline-apssdc-skill-hub",
+    "name": "APSSDC Skill Hub & Youth Employment Training",
+    "category": "Employment & Skill",
+    "description": "Free industry-aligned vocational, IT, healthcare, EV, and manufacturing skill training and placement facilitation across all 26 districts of Andhra Pradesh by AP State Skill Development Corporation.",
+    "benefit": "100% free certified skill training (2–6 months), training kit, assessment certification, and campus placement drives with partner employers.",
+    "deliveredBy": "Andhra Pradesh State Skill Development Corporation (APSSDC)",
+    "eligibility": [
+      {
+        "criteria": "Age",
+        "condition": "Unemployed youth aged 18 to 35 years residing in Andhra Pradesh"
+      },
+      {
+        "criteria": "Qualification",
+        "condition": "SSC / Intermediate / ITI / Diploma / Degree (varies by job role)"
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Educational Qualification Certificates (SSC/ITI/Degree)",
+      "Passport-size Photographs",
+      "Active Mobile Number & Email"
+    ],
+    "ineligibility": [
+      "Candidates below 18 years of age",
+      "Full-time regular salaried employees"
+    ],
+    "steps": [
+      "Visit apssdc.in or your nearest Constituency Skill Hub / Polytechnic / Degree College Skill Centre.",
+      "Register online with Aadhaar and select a domain (IT/ITeS, Automotive, Healthcare, Retail, BFSI, Electronics).",
+      "Attend counseling, complete free classroom + hands-on training, and participate in APSSDC Job Melas."
+    ],
+    "officialLink": "https://www.apssdc.in/",
+    "lastUpdated": "2026-02-08",
+    "maxIncome": null,
+    "categories": [
+      "Student",
+      "Worker",
+      "Women",
+      "SC",
+      "ST",
+      "BC",
+      "OC",
+      "Minority",
+      "Artisan"
+    ]
+  },
+  {
+    "_id": "offline-mota-emrs",
+    "name": "Eklavya Model Residential Schools (EMRS)",
+    "category": "Education",
+    "description": "Residential schools providing quality middle and secondary education to Scheduled Tribe students in tribal areas.",
+    "benefit": "Residential schooling, academic support, and related facilities at EMRS campuses, subject to current admission guidelines.",
+    "deliveredBy": "National Education Society for Tribal Students (NESTS), Ministry of Tribal Affairs",
+    "eligibility": [
+      {
+        "criteria": "Student",
+        "condition": "Scheduled Tribe students who meet the current school and admission guidelines."
+      }
+    ],
+    "documents": [
+      "Scheduled Tribe certificate",
+      "Age, class, and academic records required by the admission notice"
+    ],
+    "ineligibility": [
+      "Applicants who do not meet the notified admission rules or for whom no seat is available."
+    ],
+    "steps": [
+      "Check the current admission notice through the Ministry EMRS division.",
+      "Contact the listed school or local Tribal Welfare Department and submit the required application."
+    ],
+    "officialLink": "https://tribal.gov.in/about/divisions/emrs",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "Student",
+      "ST"
+    ],
+    "translations": {
+      "te": {
+        "name": "ఏకలవ్య మోడల్ నివాస పాఠశాలలు (EMRS)",
+        "description": "గిరిజన ప్రాంతాల్లో షెడ్యూల్డ్ తెగల విద్యార్థులకు నాణ్యమైన మధ్య మరియు మాధ్యమిక విద్య అందించే నివాస పాఠశాలలు.",
+        "benefit": "ప్రస్తుత ప్రవేశ మార్గదర్శకాల ప్రకారం EMRS పాఠశాలల్లో నివాస విద్య, విద్యా సహాయం మరియు సంబంధిత సదుపాయాలు.",
+        "deliveredBy": "నేషనల్ ఎడ్యుకేషన్ సొసైటీ ఫర్ ట్రైబల్ స్టూడెంట్స్ (NESTS), గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ",
+        "eligibility": [
+          {
+            "criteria": "విద్యార్థి",
+            "condition": "ప్రస్తుత పాఠశాల మరియు ప్రవేశ మార్గదర్శకాలను పాటించే షెడ్యూల్డ్ తెగల విద్యార్థులు."
+          }
+        ],
+        "documents": [
+          "షెడ్యూల్డ్ తెగ ధృవీకరణ పత్రం",
+          "ప్రవేశ ప్రకటన కోరిన వయస్సు, తరగతి మరియు విద్యా రికార్డులు"
+        ],
+        "ineligibility": [
+          "ప్రకటించిన ప్రవేశ నియమాలను పాటించని లేదా సీటు అందుబాటులో లేని దరఖాస్తుదారులు."
+        ],
+        "steps": [
+          "గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ EMRS విభాగంలోని తాజా ప్రవేశ ప్రకటనను చూడండి.",
+          "సూచించిన పాఠశాల లేదా స్థానిక గిరిజన సంక్షేమ శాఖను సంప్రదించి అవసరమైన దరఖాస్తు సమర్పించండి."
+        ]
+      },
+      "hi": {
+        "name": "एकलव्य मॉडल आवासीय विद्यालय (EMRS)",
+        "description": "जनजातीय क्षेत्रों में अनुसूचित जनजाति के विद्यार्थियों को गुणवत्तापूर्ण मध्य और माध्यमिक शिक्षा देने वाले आवासीय विद्यालय।",
+        "benefit": "वर्तमान प्रवेश दिशानिर्देशों के अनुसार EMRS परिसरों में आवासीय शिक्षा, शैक्षणिक सहायता और संबंधित सुविधाएँ।",
+        "deliveredBy": "नेशनल एजुकेशन सोसाइटी फॉर ट्राइबल स्टूडेंट्स (NESTS), जनजातीय कार्य मंत्रालय",
+        "eligibility": [
+          {
+            "criteria": "विद्यार्थी",
+            "condition": "वर्तमान विद्यालय और प्रवेश दिशानिर्देशों को पूरा करने वाले अनुसूचित जनजाति के विद्यार्थी।"
+          }
+        ],
+        "documents": [
+          "अनुसूचित जनजाति प्रमाणपत्र",
+          "प्रवेश सूचना में मांगे गए आयु, कक्षा और शैक्षणिक अभिलेख"
+        ],
+        "ineligibility": [
+          "जो आवेदक अधिसूचित प्रवेश नियमों को पूरा नहीं करते या जिनके लिए सीट उपलब्ध नहीं है।"
+        ],
+        "steps": [
+          "मंत्रालय के EMRS प्रभाग में वर्तमान प्रवेश सूचना देखें।",
+          "सूचीबद्ध विद्यालय या स्थानीय जनजातीय कल्याण विभाग से संपर्क कर आवश्यक आवेदन दें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
+  },
+  {
+    "_id": "offline-mota-post-matric-st",
+    "name": "Post Matric Scholarship for ST Students",
+    "category": "Education",
+    "description": "Financial assistance to Scheduled Tribe students studying at the post-matriculation or post-secondary stage.",
+    "benefit": "Assistance toward eligible course and maintenance costs, as specified by the current scheme guidelines.",
+    "deliveredBy": "Ministry of Tribal Affairs and the concerned State or Union Territory authorities",
+    "eligibility": [
+      {
+        "criteria": "Student",
+        "condition": "Scheduled Tribe students in post-matric or post-secondary courses who meet notified income and course criteria."
+      }
+    ],
+    "documents": [
+      "Scheduled Tribe certificate and income certificate",
+      "Enrollment, course, bank, and identity details requested by the application portal"
+    ],
+    "ineligibility": [
+      "Applicants who do not meet the current course, income, or other notified scheme conditions."
+    ],
+    "steps": [
+      "Check the current application window and instructions on the National Scholarship Portal.",
+      "Submit the application and requested documents, then track its status on the portal."
+    ],
+    "officialLink": "https://scholarships.gov.in/",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      },
+      {
+        "label": "Scholarship division",
+        "url": "https://tribal.gov.in/about/divisions/scholarship"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "Student",
+      "ST"
+    ],
+    "translations": {
+      "te": {
+        "name": "షెడ్యూల్డ్ తెగల విద్యార్థుల పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్",
+        "description": "మెట్రిక్యులేషన్ తర్వాత లేదా పోస్ట్-సెకండరీ దశలో చదువుతున్న షెడ్యూల్డ్ తెగల విద్యార్థులకు ఆర్థిక సహాయం.",
+        "benefit": "ప్రస్తుత పథక మార్గదర్శకాల ప్రకారం అర్హమైన కోర్సు మరియు నిర్వహణ ఖర్చులకు సహాయం.",
+        "deliveredBy": "గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ మరియు సంబంధిత రాష్ట్ర లేదా కేంద్రపాలిత ప్రాంత అధికారులు",
+        "eligibility": [
+          {
+            "criteria": "విద్యార్థి",
+            "condition": "ప్రకటించిన ఆదాయ మరియు కోర్సు ప్రమాణాలను పాటించే పోస్ట్-మెట్రిక్ లేదా పోస్ట్-సెకండరీ కోర్సుల షెడ్యూల్డ్ తెగల విద్యార్థులు."
+          }
+        ],
+        "documents": [
+          "షెడ్యూల్డ్ తెగ ధృవీకరణ పత్రం మరియు ఆదాయ ధృవీకరణ పత్రం",
+          "దరఖాస్తు పోర్టల్ కోరే ప్రవేశ, కోర్సు, బ్యాంకు మరియు గుర్తింపు వివరాలు"
+        ],
+        "ineligibility": [
+          "ప్రస్తుత కోర్సు, ఆదాయ లేదా ఇతర ప్రకటించిన పథక నిబంధనలను పాటించని దరఖాస్తుదారులు."
+        ],
+        "steps": [
+          "నేషనల్ స్కాలర్‌షిప్ పోర్టల్‌లో ప్రస్తుత దరఖాస్తు తేదీలు మరియు సూచనలు చూడండి.",
+          "దరఖాస్తు మరియు అవసరమైన పత్రాలు సమర్పించి, పోర్టల్‌లో స్థితిని తనిఖీ చేయండి."
+        ]
+      },
+      "hi": {
+        "name": "अनुसूचित जनजाति विद्यार्थियों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+        "description": "मैट्रिक के बाद या माध्यमिक-उपरांत स्तर पर पढ़ रहे अनुसूचित जनजाति के विद्यार्थियों को वित्तीय सहायता।",
+        "benefit": "वर्तमान योजना दिशानिर्देशों के अनुसार पात्र पाठ्यक्रम और रखरखाव खर्चों के लिए सहायता।",
+        "deliveredBy": "जनजातीय कार्य मंत्रालय तथा संबंधित राज्य या केंद्रशासित प्रदेश के अधिकारी",
+        "eligibility": [
+          {
+            "criteria": "विद्यार्थी",
+            "condition": "अधिसूचित आय और पाठ्यक्रम मानदंड पूरे करने वाले पोस्ट-मैट्रिक या माध्यमिक-उपरांत पाठ्यक्रमों के अनुसूचित जनजाति विद्यार्थी।"
+          }
+        ],
+        "documents": [
+          "अनुसूचित जनजाति प्रमाणपत्र और आय प्रमाणपत्र",
+          "आवेदन पोर्टल द्वारा मांगे गए नामांकन, पाठ्यक्रम, बैंक और पहचान विवरण"
+        ],
+        "ineligibility": [
+          "जो आवेदक वर्तमान पाठ्यक्रम, आय या अन्य अधिसूचित योजना शर्तों को पूरा नहीं करते।"
+        ],
+        "steps": [
+          "राष्ट्रीय छात्रवृत्ति पोर्टल पर वर्तमान आवेदन अवधि और निर्देश देखें।",
+          "आवेदन और आवश्यक दस्तावेज जमा करें, फिर पोर्टल पर स्थिति देखें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
+  },
+  {
+    "_id": "offline-mota-pre-matric-st",
+    "name": "Pre Matric Scholarship for ST Students",
+    "category": "Education",
+    "description": "Scholarship support for Scheduled Tribe students in Classes IX and X to help reduce school drop-out.",
+    "benefit": "Pre-matric scholarship assistance under the current class, income, and scheme guidelines.",
+    "deliveredBy": "Ministry of Tribal Affairs and the concerned State or Union Territory authorities",
+    "eligibility": [
+      {
+        "criteria": "Student",
+        "condition": "Scheduled Tribe students studying in Classes IX or X who meet current scheme conditions."
+      }
+    ],
+    "documents": [
+      "Scheduled Tribe certificate and school enrollment record",
+      "Income, bank, and identity details requested by the current application process"
+    ],
+    "ineligibility": [
+      "Students who do not meet the current class, income, or other notified scheme conditions."
+    ],
+    "steps": [
+      "Check the current application instructions with the school or Scholarship division.",
+      "Apply through the notified portal and track the application with the school or authority."
+    ],
+    "officialLink": "https://scholarships.gov.in/",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      },
+      {
+        "label": "Scholarship division",
+        "url": "https://tribal.gov.in/about/divisions/scholarship"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "Student",
+      "ST"
+    ],
+    "translations": {
+      "te": {
+        "name": "షెడ్యూల్డ్ తెగల విద్యార్థుల ప్రీ-మెట్రిక్ స్కాలర్‌షిప్",
+        "description": "పాఠశాల మానివేతను తగ్గించేందుకు 9, 10 తరగతుల షెడ్యూల్డ్ తెగల విద్యార్థులకు స్కాలర్‌షిప్ సహాయం.",
+        "benefit": "ప్రస్తుత తరగతి, ఆదాయ మరియు పథక మార్గదర్శకాల ప్రకారం ప్రీ-మెట్రిక్ స్కాలర్‌షిప్ సహాయం.",
+        "deliveredBy": "గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ మరియు సంబంధిత రాష్ట్ర లేదా కేంద్రపాలిత ప్రాంత అధికారులు",
+        "eligibility": [
+          {
+            "criteria": "విద్యార్థి",
+            "condition": "ప్రస్తుత పథక నిబంధనలను పాటిస్తూ 9 లేదా 10 తరగతిలో చదువుతున్న షెడ్యూల్డ్ తెగల విద్యార్థులు."
+          }
+        ],
+        "documents": [
+          "షెడ్యూల్డ్ తెగ ధృవీకరణ పత్రం మరియు పాఠశాల ప్రవేశ రికార్డు",
+          "ప్రస్తుత దరఖాస్తు ప్రక్రియ కోరే ఆదాయ, బ్యాంకు మరియు గుర్తింపు వివరాలు"
+        ],
+        "ineligibility": [
+          "ప్రస్తుత తరగతి, ఆదాయ లేదా ఇతర ప్రకటించిన పథక నిబంధనలను పాటించని విద్యార్థులు."
+        ],
+        "steps": [
+          "పాఠశాల లేదా స్కాలర్‌షిప్ విభాగంతో తాజా దరఖాస్తు సూచనలు చూడండి.",
+          "సూచించిన పోర్టల్ ద్వారా దరఖాస్తు చేసి, పాఠశాల లేదా అధికారితో స్థితిని తనిఖీ చేయండి."
+        ]
+      },
+      "hi": {
+        "name": "अनुसूचित जनजाति विद्यार्थियों के लिए प्री-मैट्रिक छात्रवृत्ति",
+        "description": "स्कूल छोड़ने की दर कम करने के लिए कक्षा 9 और 10 के अनुसूचित जनजाति विद्यार्थियों को छात्रवृत्ति सहायता।",
+        "benefit": "वर्तमान कक्षा, आय और योजना दिशानिर्देशों के अनुसार प्री-मैट्रिक छात्रवृत्ति सहायता।",
+        "deliveredBy": "जनजातीय कार्य मंत्रालय तथा संबंधित राज्य या केंद्रशासित प्रदेश के अधिकारी",
+        "eligibility": [
+          {
+            "criteria": "विद्यार्थी",
+            "condition": "वर्तमान योजना शर्तें पूरी करते हुए कक्षा 9 या 10 में पढ़ रहे अनुसूचित जनजाति विद्यार्थी।"
+          }
+        ],
+        "documents": [
+          "अनुसूचित जनजाति प्रमाणपत्र और विद्यालय नामांकन रिकॉर्ड",
+          "वर्तमान आवेदन प्रक्रिया द्वारा मांगे गए आय, बैंक और पहचान विवरण"
+        ],
+        "ineligibility": [
+          "जो विद्यार्थी वर्तमान कक्षा, आय या अन्य अधिसूचित योजना शर्तों को पूरा नहीं करते।"
+        ],
+        "steps": [
+          "विद्यालय या छात्रवृत्ति प्रभाग से वर्तमान आवेदन निर्देश लें।",
+          "अधिसूचित पोर्टल के माध्यम से आवेदन करें और विद्यालय या अधिकारी से स्थिति देखें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
+  },
+  {
+    "_id": "offline-mota-higher-education-st",
+    "name": "National Fellowship and Scholarship for Higher Education of ST Students",
+    "category": "Education",
+    "description": "Fellowships and scholarships supporting Scheduled Tribe students in eligible higher education and research programmes.",
+    "benefit": "Fellowship or scholarship support under the applicable higher-education component and current guidelines.",
+    "deliveredBy": "Ministry of Tribal Affairs, Government of India",
+    "eligibility": [
+      {
+        "criteria": "Student",
+        "condition": "Scheduled Tribe students admitted to eligible higher-education or research programmes under the current component rules."
+      }
+    ],
+    "documents": [
+      "Scheduled Tribe certificate and admission or enrollment proof",
+      "Academic, income, bank, and identity records required by the current component"
+    ],
+    "ineligibility": [
+      "Applicants who do not meet the current programme, institution, or component-specific conditions."
+    ],
+    "steps": [
+      "Review the current component and application instructions on the Scholarship division page.",
+      "Apply through the portal named in the current notification and follow its verification steps."
+    ],
+    "officialLink": "https://tribal.gov.in/about/divisions/scholarship",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      },
+      {
+        "label": "Scholarship division",
+        "url": "https://tribal.gov.in/about/divisions/scholarship"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "Student",
+      "ST"
+    ],
+    "translations": {
+      "te": {
+        "name": "షెడ్యూల్డ్ తెగల విద్యార్థుల ఉన్నత విద్యకు జాతీయ ఫెలోషిప్ మరియు స్కాలర్‌షిప్",
+        "description": "అర్హమైన ఉన్నత విద్య మరియు పరిశోధన కార్యక్రమాల్లో షెడ్యూల్డ్ తెగల విద్యార్థులకు ఫెలోషిప్‌లు, స్కాలర్‌షిప్‌లు.",
+        "benefit": "వర్తించే ఉన్నత విద్య భాగం మరియు ప్రస్తుత మార్గదర్శకాల ప్రకారం ఫెలోషిప్ లేదా స్కాలర్‌షిప్ సహాయం.",
+        "deliveredBy": "భారత ప్రభుత్వ గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ",
+        "eligibility": [
+          {
+            "criteria": "విద్యార్థి",
+            "condition": "ప్రస్తుత భాగపు నియమాల ప్రకారం అర్హమైన ఉన్నత విద్య లేదా పరిశోధన కోర్సుల్లో ప్రవేశం పొందిన షెడ్యూల్డ్ తెగల విద్యార్థులు."
+          }
+        ],
+        "documents": [
+          "షెడ్యూల్డ్ తెగ ధృవీకరణ పత్రం మరియు ప్రవేశ లేదా నమోదు రుజువు",
+          "ప్రస్తుత భాగం కోరే విద్యా, ఆదాయ, బ్యాంకు మరియు గుర్తింపు రికార్డులు"
+        ],
+        "ineligibility": [
+          "ప్రస్తుత కోర్సు, సంస్థ లేదా భాగానికి సంబంధించిన నిబంధనలను పాటించని దరఖాస్తుదారులు."
+        ],
+        "steps": [
+          "స్కాలర్‌షిప్ విభాగం పేజీలో ప్రస్తుత భాగం మరియు దరఖాస్తు సూచనలు పరిశీలించండి.",
+          "ప్రస్తుత ప్రకటనలో పేర్కొన్న పోర్టల్ ద్వారా దరఖాస్తు చేసి ధృవీకరణ దశలను అనుసరించండి."
+        ]
+      },
+      "hi": {
+        "name": "अनुसूचित जनजाति विद्यार्थियों की उच्च शिक्षा के लिए राष्ट्रीय फेलोशिप और छात्रवृत्ति",
+        "description": "पात्र उच्च शिक्षा और शोध कार्यक्रमों में अनुसूचित जनजाति विद्यार्थियों के लिए फेलोशिप और छात्रवृत्तियाँ।",
+        "benefit": "लागू उच्च शिक्षा घटक और वर्तमान दिशानिर्देशों के अनुसार फेलोशिप या छात्रवृत्ति सहायता।",
+        "deliveredBy": "भारत सरकार का जनजातीय कार्य मंत्रालय",
+        "eligibility": [
+          {
+            "criteria": "विद्यार्थी",
+            "condition": "वर्तमान घटक नियमों के अंतर्गत पात्र उच्च शिक्षा या शोध कार्यक्रमों में प्रवेश पाने वाले अनुसूचित जनजाति विद्यार्थी।"
+          }
+        ],
+        "documents": [
+          "अनुसूचित जनजाति प्रमाणपत्र और प्रवेश या नामांकन प्रमाण",
+          "वर्तमान घटक द्वारा मांगे गए शैक्षणिक, आय, बैंक और पहचान रिकॉर्ड"
+        ],
+        "ineligibility": [
+          "जो आवेदक वर्तमान कार्यक्रम, संस्थान या घटक-विशिष्ट शर्तों को पूरा नहीं करते।"
+        ],
+        "steps": [
+          "छात्रवृत्ति प्रभाग पृष्ठ पर वर्तमान घटक और आवेदन निर्देश देखें।",
+          "वर्तमान सूचना में बताए गए पोर्टल से आवेदन कर सत्यापन चरण पूरे करें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
+  },
+  {
+    "_id": "offline-mota-pm-janman",
+    "name": "Pradhan Mantri Janjati Adivasi Nyaya Maha Abhiyan (PM-JANMAN)",
+    "category": "Welfare & Pensions",
+    "description": "Mission-mode interventions for the socio-economic development of Particularly Vulnerable Tribal Groups (PVTGs).",
+    "benefit": "Converged basic-service and livelihood interventions under approved mission components; coverage depends on identified PVTG households and habitations.",
+    "deliveredBy": "Ministry of Tribal Affairs and participating Central and State authorities",
+    "eligibility": [
+      {
+        "criteria": "Community coverage",
+        "condition": "PVTG households and habitations identified under the mission and its component guidelines."
+      }
+    ],
+    "documents": [
+      "No single common document list; the implementing authority confirms requirements for each component."
+    ],
+    "ineligibility": [
+      "Households or habitations not identified for coverage under the applicable PVTG mission component."
+    ],
+    "steps": [
+      "This is a mission for identified households and habitations, not a common individual application.",
+      "Check local coverage and component requirements with the Gram Panchayat or Tribal Welfare Department."
+    ],
+    "officialLink": "https://tribal.gov.in/about/divisions/pm-janman",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      },
+      {
+        "label": "PM-JANMAN division",
+        "url": "https://tribal.gov.in/about/divisions/pm-janman"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "ST"
+    ],
+    "citizenFacing": false,
+    "translations": {
+      "te": {
+        "name": "ప్రధాన మంత్రి జనజాతి ఆదివాసీ న్యాయ మహా అభియాన్ (PM-JANMAN)",
+        "description": "ప్రత్యేకంగా వెనుకబడిన గిరిజన సమూహాల (PVTG) సామాజిక-ఆర్థిక అభివృద్ధి కోసం మిషన్ ఆధారిత కార్యక్రమాలు.",
+        "benefit": "ఆమోదించిన మిషన్ భాగాల ద్వారా ప్రాథమిక సేవలు మరియు జీవనోపాధి సహాయం; గుర్తించిన PVTG కుటుంబాలు, నివాస ప్రాంతాల ఆధారంగా కవరేజ్ ఉంటుంది.",
+        "deliveredBy": "గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ మరియు భాగస్వామ్య కేంద్ర, రాష్ట్ర అధికారులు",
+        "eligibility": [
+          {
+            "criteria": "సమాజ కవరేజ్",
+            "condition": "మిషన్ మరియు దాని భాగాల మార్గదర్శకాల కింద గుర్తించిన PVTG కుటుంబాలు, నివాస ప్రాంతాలు."
+          }
+        ],
+        "documents": [
+          "ఒకే సాధారణ పత్రాల జాబితా లేదు; ప్రతి భాగానికి అవసరాలను అమలు అధికారి నిర్ధారిస్తారు."
+        ],
+        "ineligibility": [
+          "వర్తించే PVTG మిషన్ భాగం కింద కవరేజ్‌కు గుర్తించని కుటుంబాలు లేదా నివాస ప్రాంతాలు."
+        ],
+        "steps": [
+          "ఇది గుర్తించిన కుటుంబాలు, నివాస ప్రాంతాల కోసం మిషన్; సాధారణ వ్యక్తిగత దరఖాస్తు కాదు.",
+          "స్థానిక కవరేజ్ మరియు భాగపు నిబంధనల కోసం గ్రామ పంచాయతీ లేదా గిరిజన సంక్షేమ శాఖను సంప్రదించండి."
+        ]
+      },
+      "hi": {
+        "name": "प्रधानमंत्री जनजाति आदिवासी न्याय महा अभियान (PM-JANMAN)",
+        "description": "विशेष रूप से कमजोर जनजातीय समूहों (PVTG) के सामाजिक-आर्थिक विकास के लिए मिशन-मोड पहल।",
+        "benefit": "स्वीकृत मिशन घटकों के अंतर्गत बुनियादी सेवाओं और आजीविका की सहायता; कवरेज पहचाने गए PVTG परिवारों और बस्तियों पर निर्भर है।",
+        "deliveredBy": "जनजातीय कार्य मंत्रालय तथा भाग लेने वाले केंद्र और राज्य प्राधिकरण",
+        "eligibility": [
+          {
+            "criteria": "समुदाय कवरेज",
+            "condition": "मिशन और उसके घटक दिशानिर्देशों के अंतर्गत पहचाने गए PVTG परिवार और बस्तियाँ।"
+          }
+        ],
+        "documents": [
+          "एक साझा दस्तावेज़ सूची नहीं है; प्रत्येक घटक की आवश्यकताएँ कार्यान्वयन प्राधिकारी बताएगा।"
+        ],
+        "ineligibility": [
+          "लागू PVTG मिशन घटक के अंतर्गत कवरेज के लिए पहचाने न गए परिवार या बस्तियाँ।"
+        ],
+        "steps": [
+          "यह पहचाने गए परिवारों और बस्तियों के लिए मिशन है, सामान्य व्यक्तिगत आवेदन नहीं।",
+          "स्थानीय कवरेज और घटक की शर्तों के लिए ग्राम पंचायत या जनजातीय कल्याण विभाग से संपर्क करें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
+  },
+  {
+    "_id": "offline-mota-dajgua",
+    "name": "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (DAJGUA)",
+    "category": "Welfare & Pensions",
+    "description": "Convergent development of tribal-majority villages through schemes implemented by multiple Ministries.",
+    "benefit": "Village-level development through coordinated delivery of eligible services under participating Ministry schemes.",
+    "deliveredBy": "Ministry of Tribal Affairs and participating Central and State authorities",
+    "eligibility": [
+      {
+        "criteria": "Village coverage",
+        "condition": "Tribal-majority villages and households identified under the Abhiyan guidelines."
+      }
+    ],
+    "documents": [
+      "No common individual document list; requirements depend on the linked scheme or service."
+    ],
+    "ineligibility": [
+      "Villages or households outside the approved coverage and component criteria."
+    ],
+    "steps": [
+      "This Abhiyan selects villages and converges existing schemes; it is not a single individual application.",
+      "Ask the Gram Panchayat or Tribal Welfare Department which services cover your village."
+    ],
+    "officialLink": "https://tribal.gov.in/about/divisions/da-jgua",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      },
+      {
+        "label": "DA-JGUA division",
+        "url": "https://tribal.gov.in/about/divisions/da-jgua"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "ST"
+    ],
+    "citizenFacing": false,
+    "translations": {
+      "te": {
+        "name": "ధర్తి ఆబా జనజాతీయ గ్రామ ఉత్కర్ష్ అభియాన్ (DAJGUA)",
+        "description": "పలు మంత్రిత్వ శాఖలు అమలు చేసే పథకాల సమన్వయం ద్వారా గిరిజనులు అధికంగా ఉన్న గ్రామాల అభివృద్ధి.",
+        "benefit": "భాగస్వామ్య మంత్రిత్వ శాఖల పథకాల కింద అర్హమైన సేవలను సమన్వయంతో అందించడం ద్వారా గ్రామ స్థాయి అభివృద్ధి.",
+        "deliveredBy": "గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ మరియు భాగస్వామ్య కేంద్ర, రాష్ట్ర అధికారులు",
+        "eligibility": [
+          {
+            "criteria": "గ్రామ కవరేజ్",
+            "condition": "అభియాన్ మార్గదర్శకాల కింద గుర్తించిన గిరిజనులు అధికంగా ఉన్న గ్రామాలు, కుటుంబాలు."
+          }
+        ],
+        "documents": [
+          "సాధారణ వ్యక్తిగత పత్రాల జాబితా లేదు; అనుసంధానమైన పథకం లేదా సేవను బట్టి పత్రాలు మారుతాయి."
+        ],
+        "ineligibility": [
+          "ఆమోదించిన కవరేజ్ మరియు భాగపు ప్రమాణాల్లో లేని గ్రామాలు లేదా కుటుంబాలు."
+        ],
+        "steps": [
+          "ఈ అభియాన్ గ్రామాలను ఎంపిక చేసి పథకాలను సమన్వయం చేస్తుంది; ఇది ఒకే వ్యక్తిగత దరఖాస్తు కాదు.",
+          "మీ గ్రామానికి వర్తించే సేవల కోసం గ్రామ పంచాయతీ లేదా గిరిజన సంక్షేమ శాఖను అడగండి."
+        ]
+      },
+      "hi": {
+        "name": "धरती आबा जनजातीय ग्राम उत्कर्ष अभियान (DAJGUA)",
+        "description": "कई मंत्रालयों की योजनाओं के समन्वय से जनजातीय-बहुल गाँवों का विकास।",
+        "benefit": "भाग लेने वाले मंत्रालयों की योजनाओं के अंतर्गत पात्र सेवाओं के समन्वित वितरण से ग्राम-स्तरीय विकास।",
+        "deliveredBy": "जनजातीय कार्य मंत्रालय तथा भाग लेने वाले केंद्र और राज्य प्राधिकरण",
+        "eligibility": [
+          {
+            "criteria": "ग्राम कवरेज",
+            "condition": "अभियान दिशानिर्देशों के अंतर्गत पहचाने गए जनजातीय-बहुल गाँव और परिवार।"
+          }
+        ],
+        "documents": [
+          "कोई साझा व्यक्तिगत दस्तावेज़ सूची नहीं; जुड़े हुए योजना या सेवा के अनुसार आवश्यकताएँ बदलती हैं।"
+        ],
+        "ineligibility": [
+          "स्वीकृत कवरेज और घटक मानदंडों से बाहर के गाँव या परिवार।"
+        ],
+        "steps": [
+          "यह अभियान गाँव चुनता और मौजूदा योजनाओं का समन्वय करता है; यह एकल व्यक्तिगत आवेदन नहीं है।",
+          "अपने गाँव में उपलब्ध सेवाओं के लिए ग्राम पंचायत या जनजातीय कल्याण विभाग से पूछें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
+  },
+  {
+    "_id": "offline-mota-pmaagy",
+    "name": "Pradhan Mantri Adi Adarsh Gram Yojana (PMAAGY)",
+    "category": "Welfare & Pensions",
+    "description": "Integrated development of villages with a significant tribal population through convergence of government schemes.",
+    "benefit": "Community infrastructure and services for villages selected under current scheme guidelines.",
+    "deliveredBy": "Ministry of Tribal Affairs and participating State authorities",
+    "eligibility": [
+      {
+        "criteria": "Village selection",
+        "condition": "Villages with a significant tribal population selected under the applicable guidelines."
+      }
+    ],
+    "documents": [
+      "No common individual application documents; village selection and project records are handled by implementing authorities."
+    ],
+    "ineligibility": [
+      "Villages not selected under the current scheme guidelines."
+    ],
+    "steps": [
+      "This is a village-development programme, not an individual cash-benefit application.",
+      "Check selected-village coverage and ongoing projects with the Gram Panchayat or Tribal Welfare Department."
+    ],
+    "officialLink": "https://tribal.gov.in/about/divisions/da-jgua",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      },
+      {
+        "label": "DA-JGUA division",
+        "url": "https://tribal.gov.in/about/divisions/da-jgua"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "ST"
+    ],
+    "citizenFacing": false,
+    "translations": {
+      "te": {
+        "name": "ప్రధాన మంత్రి ఆది ఆదర్శ గ్రామ యోజన (PMAAGY)",
+        "description": "ప్రభుత్వ పథకాల సమన్వయం ద్వారా గణనీయమైన గిరిజన జనాభా ఉన్న గ్రామాల సమగ్ర అభివృద్ధి.",
+        "benefit": "ప్రస్తుత పథక మార్గదర్శకాల కింద ఎంపికైన గ్రామాలకు సమాజ మౌలిక సదుపాయాలు మరియు సేవలు.",
+        "deliveredBy": "గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ మరియు భాగస్వామ్య రాష్ట్ర అధికారులు",
+        "eligibility": [
+          {
+            "criteria": "గ్రామ ఎంపిక",
+            "condition": "వర్తించే మార్గదర్శకాల ప్రకారం గణనీయమైన గిరిజన జనాభా కలిగి ఎంపికైన గ్రామాలు."
+          }
+        ],
+        "documents": [
+          "సాధారణ వ్యక్తిగత దరఖాస్తు పత్రాలు లేవు; గ్రామ ఎంపిక, ప్రాజెక్టు రికార్డులను అమలు అధికారులు నిర్వహిస్తారు."
+        ],
+        "ineligibility": [
+          "ప్రస్తుత పథక మార్గదర్శకాల కింద ఎంపిక కాని గ్రామాలు."
+        ],
+        "steps": [
+          "ఇది గ్రామాభివృద్ధి కార్యక్రమం; వ్యక్తిగత నగదు ప్రయోజన దరఖాస్తు కాదు.",
+          "ఎంపికైన గ్రామాల కవరేజ్ మరియు ప్రాజెక్టుల వివరాలకు గ్రామ పంచాయతీ లేదా గిరిజన సంక్షేమ శాఖను సంప్రదించండి."
+        ]
+      },
+      "hi": {
+        "name": "प्रधानमंत्री आदि आदर्श ग्राम योजना (PMAAGY)",
+        "description": "सरकारी योजनाओं के समन्वय से उल्लेखनीय जनजातीय आबादी वाले गाँवों का एकीकृत विकास।",
+        "benefit": "वर्तमान योजना दिशानिर्देशों के अंतर्गत चुने गए गाँवों के लिए सामुदायिक अवसंरचना और सेवाएँ।",
+        "deliveredBy": "जनजातीय कार्य मंत्रालय तथा भाग लेने वाले राज्य प्राधिकरण",
+        "eligibility": [
+          {
+            "criteria": "ग्राम चयन",
+            "condition": "लागू दिशानिर्देशों के अनुसार उल्लेखनीय जनजातीय आबादी वाले चयनित गाँव।"
+          }
+        ],
+        "documents": [
+          "कोई साझा व्यक्तिगत आवेदन दस्तावेज़ नहीं; ग्राम चयन और परियोजना रिकॉर्ड कार्यान्वयन प्राधिकारी संभालते हैं।"
+        ],
+        "ineligibility": [
+          "वर्तमान योजना दिशानिर्देशों के अंतर्गत चयनित न हुए गाँव।"
+        ],
+        "steps": [
+          "यह ग्राम-विकास कार्यक्रम है, व्यक्तिगत नकद लाभ का आवेदन नहीं।",
+          "चयनित गाँवों की कवरेज और परियोजनाओं के लिए ग्राम पंचायत या जनजातीय कल्याण विभाग से संपर्क करें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
+  },
+  {
+    "_id": "offline-mota-pmjvm",
+    "name": "Pradhan Mantri Janjatiya Vikas Mission (PMJVM)",
+    "category": "Employment & Skill",
+    "description": "Livelihood-driven development for tribal communities, including value addition and marketing of minor forest produce and tribal products.",
+    "benefit": "Support for livelihood activities, value addition, and marketing through eligible tribal gatherers, artisans, and collectives under mission guidelines.",
+    "deliveredBy": "Ministry of Tribal Affairs through designated implementing agencies",
+    "eligibility": [
+      {
+        "criteria": "Applicant group",
+        "condition": "Tribal gatherers, artisans, and their collectives who meet the current mission and activity guidelines."
+      }
+    ],
+    "documents": [
+      "Tribal identity or community records",
+      "Group, activity, and bank details requested by the implementing agency"
+    ],
+    "ineligibility": [
+      "Applicants or activities that do not meet the current mission or implementing-agency criteria."
+    ],
+    "steps": [
+      "Review the current PMJVM information through the Ministry Livelihood division.",
+      "Contact the State Tribal Welfare Department or designated implementing agency about eligible activities and registration."
+    ],
+    "officialLink": "https://tribal.gov.in/about/divisions/livelihood",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      },
+      {
+        "label": "Livelihood division",
+        "url": "https://tribal.gov.in/about/divisions/livelihood"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "ST",
+      "Worker",
+      "Artisan"
+    ],
+    "translations": {
+      "te": {
+        "name": "ప్రధాన మంత్రి జనజాతీయ వికాస్ మిషన్ (PMJVM)",
+        "description": "చిన్న అటవీ ఉత్పత్తులు మరియు గిరిజన ఉత్పత్తులకు విలువ జోడింపు, మార్కెటింగ్‌తో సహా గిరిజన సమాజాల జీవనోపాధి అభివృద్ధి.",
+        "benefit": "మిషన్ మార్గదర్శకాల ప్రకారం అర్హమైన గిరిజన సేకరణదారులు, చేతివృత్తిదారులు మరియు సంఘాల ద్వారా జీవనోపాధి, విలువ జోడింపు, మార్కెటింగ్‌కు సహాయం.",
+        "deliveredBy": "నియమిత అమలు సంస్థల ద్వారా గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ",
+        "eligibility": [
+          {
+            "criteria": "దరఖాస్తుదారుల సమూహం",
+            "condition": "ప్రస్తుత మిషన్ మరియు కార్యకలాప మార్గదర్శకాలను పాటించే గిరిజన సేకరణదారులు, చేతివృత్తిదారులు మరియు వారి సంఘాలు."
+          }
+        ],
+        "documents": [
+          "గిరిజన గుర్తింపు లేదా సమాజ రికార్డులు",
+          "అమలు సంస్థ కోరే సమూహం, కార్యకలాపం మరియు బ్యాంకు వివరాలు"
+        ],
+        "ineligibility": [
+          "ప్రస్తుత మిషన్ లేదా అమలు సంస్థ ప్రమాణాలను పాటించని దరఖాస్తుదారులు లేదా కార్యకలాపాలు."
+        ],
+        "steps": [
+          "మంత్రిత్వ శాఖ జీవనోపాధి విభాగంలో ప్రస్తుత PMJVM సమాచారాన్ని చూడండి.",
+          "అర్హమైన కార్యకలాపాలు, నమోదు గురించి రాష్ట్ర గిరిజన సంక్షేమ శాఖ లేదా నియమిత సంస్థను సంప్రదించండి."
+        ]
+      },
+      "hi": {
+        "name": "प्रधानमंत्री जनजातीय विकास मिशन (PMJVM)",
+        "description": "लघु वनोपज और जनजातीय उत्पादों के मूल्यवर्धन तथा विपणन सहित जनजातीय समुदायों का आजीविका-आधारित विकास।",
+        "benefit": "मिशन दिशानिर्देशों के अंतर्गत पात्र जनजातीय संग्राहकों, कारीगरों और समूहों के माध्यम से आजीविका, मूल्यवर्धन और विपणन सहायता।",
+        "deliveredBy": "नामित कार्यान्वयन एजेंसियों के माध्यम से जनजातीय कार्य मंत्रालय",
+        "eligibility": [
+          {
+            "criteria": "आवेदक समूह",
+            "condition": "वर्तमान मिशन और गतिविधि दिशानिर्देश पूरे करने वाले जनजातीय संग्राहक, कारीगर और उनके समूह।"
+          }
+        ],
+        "documents": [
+          "जनजातीय पहचान या समुदाय रिकॉर्ड",
+          "कार्यान्वयन एजेंसी द्वारा मांगे गए समूह, गतिविधि और बैंक विवरण"
+        ],
+        "ineligibility": [
+          "वर्तमान मिशन या कार्यान्वयन एजेंसी के मानदंड पूरे न करने वाले आवेदक या गतिविधियाँ।"
+        ],
+        "steps": [
+          "मंत्रालय के आजीविका प्रभाग में वर्तमान PMJVM जानकारी देखें।",
+          "पात्र गतिविधियों और पंजीकरण के लिए राज्य जनजातीय कल्याण विभाग या नामित एजेंसी से संपर्क करें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
+  },
+  {
+    "_id": "offline-mota-venture-capital",
+    "name": "Venture Capital Fund for Scheduled Tribes",
+    "category": "Financial Inclusion",
+    "description": "Concessional finance to support entrepreneurship among Scheduled Tribe entrepreneurs.",
+    "benefit": "Concessional finance for eligible ST-led enterprises, subject to the fund’s current appraisal and financing criteria.",
+    "deliveredBy": "National Scheduled Tribes Finance and Development Corporation (NSTFDC)",
+    "eligibility": [
+      {
+        "criteria": "Entrepreneur",
+        "condition": "Scheduled Tribe entrepreneurs and enterprises meeting current fund and project appraisal criteria."
+      }
+    ],
+    "documents": [
+      "Scheduled Tribe and identity proof",
+      "Business plan and financial records requested by the fund or financing agency"
+    ],
+    "ineligibility": [
+      "Proposals that do not meet the fund’s current eligibility, appraisal, or financing conditions."
+    ],
+    "steps": [
+      "Review current fund details through the Ministry Livelihood division.",
+      "Contact NSTFDC or the notified channel for application requirements and submit a project proposal."
+    ],
+    "officialLink": "https://tribal.gov.in/about/divisions/livelihood",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      },
+      {
+        "label": "Livelihood division",
+        "url": "https://tribal.gov.in/about/divisions/livelihood"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "ST",
+      "Artisan",
+      "Worker"
+    ],
+    "translations": {
+      "te": {
+        "name": "షెడ్యూల్డ్ తెగల కోసం వెంచర్ క్యాపిటల్ ఫండ్",
+        "description": "షెడ్యూల్డ్ తెగల పారిశ్రామికవేత్తల వ్యాపారారంభాలకు రాయితీతో కూడిన ఆర్థిక సహాయం.",
+        "benefit": "ప్రస్తుత పరిశీలన మరియు ఆర్థిక ప్రమాణాలకు లోబడి అర్హమైన ST ఆధ్వర్యంలోని వ్యాపారాలకు రాయితీ ఫైనాన్స్.",
+        "deliveredBy": "నేషనల్ షెడ్యూల్డ్ ట్రైబ్స్ ఫైనాన్స్ అండ్ డెవలప్‌మెంట్ కార్పొరేషన్ (NSTFDC)",
+        "eligibility": [
+          {
+            "criteria": "పారిశ్రామికవేత్త",
+            "condition": "ప్రస్తుత ఫండ్ మరియు ప్రాజెక్టు పరిశీలన ప్రమాణాలను పాటించే షెడ్యూల్డ్ తెగల పారిశ్రామికవేత్తలు, వ్యాపార సంస్థలు."
+          }
+        ],
+        "documents": [
+          "షెడ్యూల్డ్ తెగ మరియు గుర్తింపు రుజువు",
+          "ఫండ్ లేదా ఆర్థిక సంస్థ కోరే వ్యాపార ప్రణాళిక, ఆర్థిక రికార్డులు"
+        ],
+        "ineligibility": [
+          "ఫండ్ ప్రస్తుత అర్హత, పరిశీలన లేదా ఫైనాన్స్ నిబంధనలను పాటించని ప్రతిపాదనలు."
+        ],
+        "steps": [
+          "మంత్రిత్వ శాఖ జీవనోపాధి విభాగం ద్వారా ప్రస్తుత ఫండ్ వివరాలు చూడండి.",
+          "దరఖాస్తు అవసరాల కోసం NSTFDC లేదా సూచించిన మార్గాన్ని సంప్రదించి ప్రాజెక్టు ప్రతిపాదన సమర్పించండి."
+        ]
+      },
+      "hi": {
+        "name": "अनुसूचित जनजातियों के लिए वेंचर कैपिटल फंड",
+        "description": "अनुसूचित जनजाति उद्यमियों के व्यवसाय को समर्थन देने के लिए रियायती वित्त।",
+        "benefit": "वर्तमान मूल्यांकन और वित्तपोषण मानदंडों के अधीन पात्र ST-नेतृत्व वाले उद्यमों के लिए रियायती वित्त।",
+        "deliveredBy": "नेशनल शेड्यूल्ड ट्राइब्स फाइनेंस एंड डेवलपमेंट कॉरपोरेशन (NSTFDC)",
+        "eligibility": [
+          {
+            "criteria": "उद्यमी",
+            "condition": "वर्तमान फंड और परियोजना मूल्यांकन मानदंड पूरे करने वाले अनुसूचित जनजाति उद्यमी और उद्यम।"
+          }
+        ],
+        "documents": [
+          "अनुसूचित जनजाति और पहचान प्रमाण",
+          "फंड या वित्त एजेंसी द्वारा मांगी गई व्यवसाय योजना और वित्तीय रिकॉर्ड"
+        ],
+        "ineligibility": [
+          "फंड की वर्तमान पात्रता, मूल्यांकन या वित्तपोषण शर्तें पूरी न करने वाले प्रस्ताव।"
+        ],
+        "steps": [
+          "मंत्रालय के आजीविका प्रभाग में वर्तमान फंड विवरण देखें।",
+          "आवेदन आवश्यकताओं के लिए NSTFDC या अधिसूचित माध्यम से संपर्क कर परियोजना प्रस्ताव जमा करें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
+  },
+  {
+    "_id": "offline-mota-article-275",
+    "name": "Grants under Article 275(1) of the Constitution",
+    "category": "Welfare & Pensions",
+    "description": "Grants to States for Scheduled Tribe welfare and for raising the level of administration in Scheduled Areas.",
+    "benefit": "Government project grants for approved tribal-welfare and Scheduled Area administration activities; this is not a direct individual payment.",
+    "deliveredBy": "Ministry of Tribal Affairs, Government of India",
+    "eligibility": [
+      {
+        "criteria": "Recipient",
+        "condition": "State Governments for projects approved under the scheme guidelines."
+      }
+    ],
+    "documents": [
+      "State project proposal and records required by the Ministry’s current guidelines"
+    ],
+    "ineligibility": [
+      "Individual applications are not accepted; projects must meet the applicable State-grant criteria."
+    ],
+    "steps": [
+      "This grant is administered through State Governments, not individual citizen applications.",
+      "State authorities should consult the ST Welfare Grant division for current guidelines and approvals."
+    ],
+    "officialLink": "https://tribal.gov.in/about/divisions/st-welfare-grant",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      },
+      {
+        "label": "ST Welfare Grant division",
+        "url": "https://tribal.gov.in/about/divisions/st-welfare-grant"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "ST"
+    ],
+    "citizenFacing": false,
+    "translations": {
+      "te": {
+        "name": "రాజ్యాంగంలోని ఆర్టికల్ 275(1) కింద గ్రాంట్లు",
+        "description": "షెడ్యూల్డ్ తెగల సంక్షేమం మరియు షెడ్యూల్డ్ ప్రాంతాల్లో పరిపాలన స్థాయి పెంపు కోసం రాష్ట్రాలకు గ్రాంట్లు.",
+        "benefit": "ఆమోదించిన గిరిజన సంక్షేమ, షెడ్యూల్డ్ ప్రాంత పరిపాలన ప్రాజెక్టులకు ప్రభుత్వ గ్రాంట్లు; ఇది వ్యక్తిగత చెల్లింపు కాదు.",
+        "deliveredBy": "భారత ప్రభుత్వ గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ",
+        "eligibility": [
+          {
+            "criteria": "గ్రహీత",
+            "condition": "పథక మార్గదర్శకాల కింద ఆమోదించిన ప్రాజెక్టుల కోసం రాష్ట్ర ప్రభుత్వాలు."
+          }
+        ],
+        "documents": [
+          "మంత్రిత్వ శాఖ ప్రస్తుత మార్గదర్శకాలు కోరే రాష్ట్ర ప్రాజెక్టు ప్రతిపాదన మరియు రికార్డులు"
+        ],
+        "ineligibility": [
+          "వ్యక్తిగత దరఖాస్తులు స్వీకరించరు; ప్రాజెక్టులు వర్తించే రాష్ట్ర గ్రాంట్ ప్రమాణాలను పాటించాలి."
+        ],
+        "steps": [
+          "ఈ గ్రాంట్ రాష్ట్ర ప్రభుత్వాల ద్వారా నిర్వహించబడుతుంది; వ్యక్తిగత పౌర దరఖాస్తు కాదు.",
+          "ప్రస్తుత మార్గదర్శకాలు, ఆమోదాల కోసం రాష్ట్ర అధికారులు ST Welfare Grant విభాగాన్ని సంప్రదించాలి."
+        ]
+      },
+      "hi": {
+        "name": "संविधान के अनुच्छेद 275(1) के अंतर्गत अनुदान",
+        "description": "अनुसूचित जनजाति कल्याण और अनुसूचित क्षेत्रों में प्रशासन का स्तर बढ़ाने के लिए राज्यों को अनुदान।",
+        "benefit": "स्वीकृत जनजातीय कल्याण और अनुसूचित क्षेत्र प्रशासन परियोजनाओं के लिए सरकारी अनुदान; यह व्यक्तिगत भुगतान नहीं है।",
+        "deliveredBy": "भारत सरकार का जनजातीय कार्य मंत्रालय",
+        "eligibility": [
+          {
+            "criteria": "प्राप्तकर्ता",
+            "condition": "योजना दिशानिर्देशों के अंतर्गत स्वीकृत परियोजनाओं के लिए राज्य सरकारें।"
+          }
+        ],
+        "documents": [
+          "मंत्रालय के वर्तमान दिशानिर्देशों द्वारा मांगे गए राज्य परियोजना प्रस्ताव और रिकॉर्ड"
+        ],
+        "ineligibility": [
+          "व्यक्तिगत आवेदन स्वीकार नहीं होते; परियोजनाओं को लागू राज्य-अनुदान मानदंड पूरे करने होंगे।"
+        ],
+        "steps": [
+          "यह अनुदान राज्य सरकारों के माध्यम से संचालित होता है, व्यक्तिगत नागरिक आवेदन नहीं है।",
+          "वर्तमान दिशानिर्देशों और स्वीकृतियों के लिए राज्य अधिकारी ST Welfare Grant प्रभाग से संपर्क करें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
+  },
+  {
+    "_id": "offline-mota-research-institutes",
+    "name": "Support to Tribal Research Institutes",
+    "category": "Education",
+    "description": "Support for Tribal Research Institutes for research, documentation, training, and preservation of tribal culture.",
+    "benefit": "Institutional support for eligible research, documentation, training, and cultural-preservation activities under current guidelines.",
+    "deliveredBy": "Ministry of Tribal Affairs through Tribal Research Institutes and designated institutions",
+    "eligibility": [
+      {
+        "criteria": "Institution",
+        "condition": "Tribal Research Institutes and eligible research organisations meeting current programme guidelines."
+      }
+    ],
+    "documents": [
+      "Institutional proposal, work plan, and financial records requested by the programme division"
+    ],
+    "ineligibility": [
+      "Individual citizen applications are not accepted; institutions must meet current programme criteria."
+    ],
+    "steps": [
+      "Review programme notices through the TRI, Research & Media division.",
+      "Eligible institutes should follow the division’s current proposal and approval process."
+    ],
+    "officialLink": "https://tribal.gov.in/about/divisions/tri-research-media",
+    "sources": [
+      {
+        "label": "Ministry of Tribal Affairs programme listing",
+        "url": "https://tribal.gov.in/schemes"
+      },
+      {
+        "label": "TRI, Research & Media division",
+        "url": "https://tribal.gov.in/about/divisions/tri-research-media"
+      }
+    ],
+    "level": "Central",
+    "lastUpdated": "2026-12-07",
+    "maxIncome": null,
+    "categories": [
+      "ST"
+    ],
+    "citizenFacing": false,
+    "translations": {
+      "te": {
+        "name": "గిరిజన పరిశోధనా సంస్థలకు సహాయం",
+        "description": "గిరిజన పరిశోధనా సంస్థలకు పరిశోధన, డాక్యుమెంటేషన్, శిక్షణ మరియు గిరిజన సంస్కృతి పరిరక్షణకు సహాయం.",
+        "benefit": "ప్రస్తుత మార్గదర్శకాల కింద అర్హమైన పరిశోధన, డాక్యుమెంటేషన్, శిక్షణ మరియు సంస్కృతి పరిరక్షణ కార్యకలాపాలకు సంస్థాగత సహాయం.",
+        "deliveredBy": "గిరిజన పరిశోధనా సంస్థలు మరియు నియమిత సంస్థల ద్వారా గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ",
+        "eligibility": [
+          {
+            "criteria": "సంస్థ",
+            "condition": "ప్రస్తుత కార్యక్రమ మార్గదర్శకాలను పాటించే గిరిజన పరిశోధనా సంస్థలు మరియు అర్హమైన పరిశోధనా సంస్థలు."
+          }
+        ],
+        "documents": [
+          "కార్యక్రమ విభాగం కోరే సంస్థ ప్రతిపాదన, కార్యాచరణ ప్రణాళిక మరియు ఆర్థిక రికార్డులు"
+        ],
+        "ineligibility": [
+          "వ్యక్తిగత పౌర దరఖాస్తులు స్వీకరించరు; సంస్థలు ప్రస్తుత కార్యక్రమ ప్రమాణాలను పాటించాలి."
+        ],
+        "steps": [
+          "TRI, Research & Media విభాగం ద్వారా కార్యక్రమ ప్రకటనలను చూడండి.",
+          "అర్హమైన సంస్థలు విభాగం ప్రస్తుత ప్రతిపాదన, ఆమోద ప్రక్రియను అనుసరించాలి."
+        ]
+      },
+      "hi": {
+        "name": "जनजातीय अनुसंधान संस्थानों को सहायता",
+        "description": "जनजातीय अनुसंधान संस्थानों को शोध, दस्तावेज़ीकरण, प्रशिक्षण और जनजातीय संस्कृति के संरक्षण के लिए सहायता।",
+        "benefit": "वर्तमान दिशानिर्देशों के अंतर्गत पात्र शोध, दस्तावेज़ीकरण, प्रशिक्षण और संस्कृति-संरक्षण गतिविधियों के लिए संस्थागत सहायता।",
+        "deliveredBy": "जनजातीय अनुसंधान संस्थानों और नामित संस्थाओं के माध्यम से जनजातीय कार्य मंत्रालय",
+        "eligibility": [
+          {
+            "criteria": "संस्थान",
+            "condition": "वर्तमान कार्यक्रम दिशानिर्देश पूरे करने वाले जनजातीय अनुसंधान संस्थान और पात्र शोध संगठन।"
+          }
+        ],
+        "documents": [
+          "कार्यक्रम प्रभाग द्वारा मांगा गया संस्थागत प्रस्ताव, कार्ययोजना और वित्तीय रिकॉर्ड"
+        ],
+        "ineligibility": [
+          "व्यक्तिगत नागरिक आवेदन स्वीकार नहीं होते; संस्थानों को वर्तमान कार्यक्रम मानदंड पूरे करने होंगे।"
+        ],
+        "steps": [
+          "TRI, Research & Media प्रभाग के माध्यम से कार्यक्रम सूचनाएँ देखें।",
+          "पात्र संस्थान प्रभाग की वर्तमान प्रस्ताव और स्वीकृति प्रक्रिया का पालन करें।"
+        ]
+      }
+    },
+    "translationStatus": "draft"
   }
 ]

@@ -1,30 +1,38 @@
-import { createContext, useContext, useState } from 'react';
-import { labels, categoryTranslations } from '../i18n/labels';
+import { createContext, useContext, useEffect, useState } from 'react';
+import { beneficiaryTranslations, categoryTranslations, labels } from '../i18n/labels';
 
 const LanguageContext = createContext(null);
+const SUPPORTED_LANGUAGES = ['en', 'te', 'hi'];
 
 export function LanguageProvider({ children }) {
   const [lang, setLang] = useState(() => {
     const saved = localStorage.getItem('janaseva_lang');
-    return saved === 'te' ? 'te' : 'en';
+    return SUPPORTED_LANGUAGES.includes(saved) ? saved : 'en';
   });
 
-  const toggleLanguage = () => {
-    setLang((prev) => {
-      const next = prev === 'en' ? 'te' : 'en';
-      localStorage.setItem('janaseva_lang', next);
-      return next;
-    });
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    document.title = `JanaSeva AI — ${labels[lang].brandSub}`;
+    const description = document.querySelector('meta[name="description"]');
+    if (description) description.setAttribute('content', labels[lang].siteDescription);
+  }, [lang]);
+
+  const setLanguage = (next) => {
+    if (!SUPPORTED_LANGUAGES.includes(next)) return;
+    localStorage.setItem('janaseva_lang', next);
+    setLang(next);
   };
 
-  const t = labels[lang];
+  const t = { ...labels.en, ...labels[lang] };
 
   const translateCategory = (cat) => {
     return categoryTranslations[cat]?.[lang] || cat;
   };
+  const translateBeneficiary = (category) =>
+    beneficiaryTranslations[category]?.[lang] || category;
 
   return (
-    <LanguageContext.Provider value={{ lang, toggleLanguage, t, translateCategory }}>
+    <LanguageContext.Provider value={{ lang, setLanguage, t, translateCategory, translateBeneficiary }}>
       {children}
     </LanguageContext.Provider>
   );
