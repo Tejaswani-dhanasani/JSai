@@ -1,0 +1,9 @@
+[33mcommit 5b33918726f2bc2eadc78758e5460caaeb3be1b9[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeat/member5-db-docker-docs[m[33m, [m[1;31morigin/feat/member5-db-docker-docs[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Tejaswani Dhanasani <tejaswanidhanasani@gmail.com>
+Date:   Mon Dec 7 15:24:25 2026 +0530
+
+    feat: expand JanaSeva scheme portal
+    
+    Add multilingual scheme discovery, eligibility, account and dashboard flows, with supporting scheme and location data.
+    
+    Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>

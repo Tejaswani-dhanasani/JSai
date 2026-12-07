@@ -20,5 +20,9 @@
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
     "mongoose": "^8.9.5"
+  },
+  "allowScripts": {
+    "protobufjs@7.6.6": true,
+    "@google/genai@1.52.0": true
   }
 }
